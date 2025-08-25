@@ -1,0 +1,1001 @@
+order_id,order_status,purchase_timestamp,order_item_id,price,freight_value,customer_unique_id,customer_city,customer_state,product_category_name
+0198e0de42189b3941d46857a87fac91,delivered,"2017-11-04 12:33:53",1,56.99,8.72,095822a49be101736ea0508b80fb827d,"sao bernardo do campo",SP,perfumaria
+07b0c48ffce8f9ad9878efed80bb428d,delivered,"2018-08-16 23:34:39",1,122.99,63.11,7c534bad6850d94161a9cf12e8171339,guaranta,SP,beleza_saude
+059511087f2394ebd55a674537a7c2cc,delivered,"2018-02-14 11:42:55",2,389.90,27.57,01726e5d6a88d1a8dffd9578872ce54e,"nova prata do iguacu",PR,informatica_acessorios
+059511087f2394ebd55a674537a7c2cc,delivered,"2018-02-14 11:42:55",1,389.90,27.57,01726e5d6a88d1a8dffd9578872ce54e,"nova prata do iguacu",PR,informatica_acessorios
+026a8d09914c519feb34944477b6bd41,delivered,"2017-08-27 12:57:14",1,35.99,19.59,9523a33b8bbf4b4f0d9b0b202ef25721,"belo horizonte",MG,moveis_decoracao
+0866d83668146dad766bf1a583207b19,delivered,"2018-06-25 09:22:58",1,29.00,22.92,c83640a3ac22a4216656d11e5281ea9d,maceio,AL,beleza_saude
+0828ce181ff4d87d201f07043986d0d2,delivered,"2018-07-15 15:09:05",1,59.90,46.72,5bf1a29b8a12a67fc3e88a85023aeca4,"porto alegre",RS,instrumentos_musicais
+09abedc2c8793fa1ef3a6eb50a9587e6,delivered,"2018-06-01 14:55:40",2,40.00,8.88,6ab4b267447ec31299594fecdf24e050,"sao paulo",SP,moveis_decoracao
+09abedc2c8793fa1ef3a6eb50a9587e6,delivered,"2018-06-01 14:55:40",1,40.00,8.88,6ab4b267447ec31299594fecdf24e050,"sao paulo",SP,moveis_decoracao
+0a4105b08aba021f690e79d8b9810885,delivered,"2018-06-19 16:09:58",1,129.00,9.06,a5325bc7a79f0f2633f961528afb93de,"sao paulo",SP,informatica_acessorios
+07ca60831e2821d9443f1a0dccecf9ca,delivered,"2017-08-13 12:48:09",1,118.99,18.08,8e0276972086a72d845ee0fe5123b9b3,"montes claros",MG,cool_stuff
+01ccfbb0ddf88340b6eed3f1370bcf0c,delivered,"2018-08-21 20:20:09",1,79.00,59.78,16e261d3a16e5ffbdf45706276e1cd40,brasilia,DF,papelaria
+065bc1a2569e7a22835b49f40208f394,delivered,"2017-11-09 13:49:13",1,199.00,10.21,df924ea3ab35a71d6b41941bbe57a3a7,sorocaba,SP,instrumentos_musicais
+045806c8806bca9909e23a1a79cfdd0c,delivered,"2017-12-10 20:49:32",1,139.90,34.25,acba7cde2891370b58876bceea6049d3,itanhaem,SP,bebes
+059d893dde97f787f2f608d5a5d13e0b,delivered,"2018-03-29 11:34:59",1,42.90,19.04,0d19ff85f8ca735106869df70411f011,brasilia,DF,bebes
+061c97a9bd7911f9d2031e1b820c344f,delivered,"2017-04-21 13:18:31",1,299.00,16.26,e411f7646017f3ade17f5db10505736b,junqueiropolis,SP,informatica_acessorios
+062bddc5be851fec2b59598cc33498cd,delivered,"2018-05-07 20:22:07",1,1520.88,28.53,4dba78a69f5fb2d5ba4bdf9696e1eb8f,"angra dos reis",RJ,telefonia
+0070092bb6004faafa287e5fc35971e9,delivered,"2017-07-25 11:42:58",1,149.00,14.06,0ee84527dd65b0a7fadd79df2fc273fe,"sao paulo",SP,brinquedos
+03dab6b77334d60ea91564ec4c7813a1,delivered,"2017-09-29 23:08:23",1,69.90,16.25,a446360b75fe8bd0dd9241a59d32b2e0,"pocos de caldas",MG,automotivo
+061ba2e2d7544790b6ed6b5b4dd9278c,delivered,"2018-05-03 22:56:36",1,110.00,0.00,b827fea57cffd3dd3389cfff90963c90,itapetinga,BA,relogios_presentes
+05e6d57ea1f64b4e9a0b37c669515cfc,delivered,"2018-07-03 23:29:36",1,42.20,44.10,69da8dafee13c5b2265db848f4f8bb94,brasilia,DF,brinquedos
+03c83b31dbc387f83f1b5579b53182fb,delivered,"2018-01-06 16:00:58",1,599.00,73.41,44a744d964ed677fa34517db79feca6f,mariana,MG,pcs
+04ef688ecd44ca2621c3f78abfdf42f9,delivered,"2017-06-04 11:21:10",1,59.99,17.73,6d787c55a39fe529ecc723fcb79ce16d,fortaleza,CE,beleza_saude
+03005a2f16aaf981d51d8ef44222444a,delivered,"2018-02-04 09:59:39",1,139.90,39.97,7e9140eac7dbded2e77e2e883da570c6,cuiaba,MT,moveis_sala
+052b00d65560313221c5692cdb22fcb3,delivered,"2018-07-11 08:54:29",1,169.99,26.17,81c6afcf67ab04e348a5f5a9643ff496,"sao paulo",SP,moveis_escritorio
+0203892ed7a2b76401830f4b82a5a34c,delivered,"2017-07-08 20:26:08",1,39.90,8.72,2c078ecf4c8eaa632660d66f124be60d,santos,SP,esporte_lazer
+03d8ac7f462c593ad4ca1fe32c20cd83,delivered,"2017-04-27 10:48:39",3,32.50,17.19,f6b78427cc4aa2ed63f9640e6a9a384b,guarulhos,SP,informatica_acessorios
+03d8ac7f462c593ad4ca1fe32c20cd83,delivered,"2017-04-27 10:48:39",2,32.50,17.19,f6b78427cc4aa2ed63f9640e6a9a384b,guarulhos,SP,informatica_acessorios
+03d8ac7f462c593ad4ca1fe32c20cd83,delivered,"2017-04-27 10:48:39",1,32.50,17.19,f6b78427cc4aa2ed63f9640e6a9a384b,guarulhos,SP,informatica_acessorios
+0084e195fbd72ae51599af47f04afede,delivered,"2018-03-14 23:57:00",1,89.90,23.13,42bb190d26c930a9e7488bf0abbe87ff,"porto alegre",RS,informatica_acessorios
+07ca34c2d97b99d913debf2866805373,delivered,"2017-09-23 00:09:48",1,110.00,21.26,5edc01207047a7a4ea56ba277d6a0f55,"rio de janeiro",RJ,cama_mesa_banho
+03d409e5b5b19ae88c43b41b503fdc5f,delivered,"2017-09-04 16:49:14",1,23.90,9.34,c15854d47adb3113dc35ae6559d4c57d,"braganca paulista",SP,utilidades_domesticas
+01cc355e35cf24d314afe6de16c38712,delivered,"2018-03-26 18:47:24",1,24.89,22.06,c90ef56a367801d33803d0a704962863,leme,SP,informatica_acessorios
+01a6ad782455876aa89081449d49c452,delivered,"2018-01-18 10:07:52",1,34.99,15.10,31c23262d79bc7e803884e37f9bc5359,"santo angelo",RS,telefonia
+016dee69b3de35a39bfccee5309307c3,delivered,"2017-01-14 16:35:59",1,45.00,17.19,65673eb10bb25611b2a9eda38b0e57ff,passos,MG,moveis_decoracao
+0505a29e827a4c609b3fd250c0313bef,delivered,"2018-06-10 11:08:15",1,99.90,42.76,690e4f9377603c9fc80f355f79f3e42d,altaneira,CE,beleza_saude
+03b70c61372aebf257ccfacc6ca0aa58,delivered,"2018-05-13 15:50:44",1,858.90,17.92,cdb8c10793ea950ad2bdc1918fdcc608,"sao paulo",SP,portateis_casa_forno_e_cafe
+04e289ce03d58b279959796d73dee219,delivered,"2017-07-28 08:29:08",1,32.90,14.10,d53f29401f59a2af7223b447958050e2,"sao paulo",SP,bebes
+062d3e3b803bd3e569cf8c165602f8f4,delivered,"2018-06-25 17:26:38",1,122.99,63.11,b26517697abc966b9d0547f53ccccbe6,fernandopolis,SP,beleza_saude
+062fb51d4257a8a7ef0bb5df1becde54,delivered,"2018-01-12 13:14:51",1,21.90,15.10,8ae811f1cb9bdf616b018c95f923b3cf,itabirito,MG,pet_shop
+09bc338a4e0ae30bcaebd7f1a2c6d3ea,delivered,"2017-12-18 08:42:33",1,57.00,25.44,d5e14045fa2b83d2fd706d2ca647a04b,"rio de janeiro",RJ,utilidades_domesticas
+011c899816ea29773525bd3322dbb6aa,delivered,"2018-04-30 15:02:34",1,99.90,0.00,6a9501d542243cbdd043c91a66795279,niteroi,RJ,relogios_presentes
+02ce7f70a5c7a6b04c29a98b061d68b7,delivered,"2017-06-05 21:47:24",1,329.90,57.59,1eec8e1bdba268aa58a4da8d95d94739,jundiai,SP,brinquedos
+04af63a78c7e84943b8377fe1b7871aa,delivered,"2018-03-28 10:37:40",1,115.00,18.69,90879b5ecd87add418bcb7e0ecb7ce1d,"juiz de fora",MG,relogios_presentes
+05a1daade893002ca3c8ec9253fbb1a0,delivered,"2017-11-15 18:57:24",1,21.00,7.78,467ecaea2e826fdd849f936ee4e713c5,diadema,SP,perfumaria
+035678e70978296fb0e7469a611c322e,delivered,"2018-01-10 05:39:45",1,179.99,23.58,8cbff6bd0d7b88c40dea8c71b9e5e28a,florianopolis,SC,ferramentas_jardim
+03053b1cb20006c7f8160754d56f4f6f,delivered,"2018-02-19 13:18:57",1,37.90,16.11,8a08977c898feecd2e101c2a27890ae9,macae,RJ,fashion_bolsas_e_acessorios
+029b2daf51dda061aeb1cf32c9306db7,delivered,"2018-08-06 16:20:23",1,29.90,18.31,a9230d79e397fb71fa526975917bf449,"praia grande",SP,pet_shop
+03dec253b6e471bd5b0653cc53b79e95,delivered,"2017-06-27 10:49:14",1,132.70,25.68,10a1ad3ff5f9d18ae0ee0f0a2d6d74b1,"rio de janeiro",RJ,cool_stuff
+085505e898297808653c70305ae11f47,delivered,"2018-01-24 12:33:01",2,260.00,30.96,b4a2566d92e7d3dd3e4b5dd74f970824,lins,SP,cama_mesa_banho
+094fe0ffb99d42aba8ca2a6b65a8921e,delivered,"2018-03-17 14:39:25",1,75.90,18.41,aa4da86cd687b4f4b040122da582369b,"sao pedro da aldeia",RJ,construcao_ferramentas_iluminacao
+0a4c05d2e1ae812a342af2f5c9a34b36,delivered,"2018-07-31 13:55:19",1,58.00,2.17,2ee7ec1f76d53708b7665e5b28a80ff1,carapicuiba,SP,relogios_presentes
+084f5caa157d28601e72b588e656e3ec,delivered,"2017-07-01 16:43:58",1,629.00,67.08,6263c619d9d052abcb21fefd9bb500d9,varginha,MG,cool_stuff
+0670e42d70788dc30446908644d4cd74,delivered,"2018-02-22 11:41:40",2,59.90,15.17,c7db8eaaaec6095c953bba3bb608553d,"bento goncalves",RS,esporte_lazer
+0670e42d70788dc30446908644d4cd74,delivered,"2018-02-22 11:41:40",1,59.90,15.17,c7db8eaaaec6095c953bba3bb608553d,"bento goncalves",RS,esporte_lazer
+05ca3bba2e4c3bc5c601b57af96cf3cf,delivered,"2017-01-27 14:24:28",1,66.99,18.00,717018d40515ebcca772cad60799b58f,tupandi,RS,brinquedos
+04a59fe46fc5aa341da5378c195ed53c,delivered,"2017-11-26 09:32:06",1,60.00,15.18,a3d335d8dd759126b58367c6053bb20a,curitiba,PR,bebes
+01835ef41c5ac66dd9ec6084fa1d0533,delivered,"2017-05-11 21:36:10",1,56.99,15.15,f64ee7b44a9c2170a0db74d6bc3d1ba8,"campos dos goytacazes",RJ,perfumaria
+008fab5602c441d51f30b1464f5d4643,delivered,"2017-02-22 10:37:41",1,49.99,15.56,7e2a8ae1e36400f3da3f99af72023648,"lagoa santa",MG,beleza_saude
+016b1af508245e59ef75d83e3fe20a92,delivered,"2017-04-06 17:19:53",1,129.99,17.65,2b883561eef84b78755217c2d06ef360,roncador,PR,cool_stuff
+05369626de3379a1a26fa24e22048214,delivered,"2018-05-10 11:18:48",2,29.99,34.42,6de06281a46d0d459dbe284683e0134c,"rio de janeiro",RJ,cama_mesa_banho
+01ba72e24cf883d74c5479c0a626c740,delivered,"2017-01-17 19:55:40",1,44.60,14.52,4cee4a02eb33c498d0ad31ff0e7f32f1,"angra dos reis",RJ,esporte_lazer
+01677846a819fff5fc22d43d61e58367,delivered,"2018-05-03 10:12:15",1,120.00,7.87,79c389f4fcc007dfbd1f317f29e85030,"rio de janeiro",RJ,esporte_lazer
+012219b6d6d034eb359fc74730a080db,delivered,"2018-05-10 00:18:33",1,189.99,27.41,91bfa4d9b218b0ba5f4bca20ab8eb63b,"teofilo otoni",MG,brinquedos
+034afd1b074e35a1d1dcf70c4a5641b5,delivered,"2017-12-01 22:42:12",2,29.00,7.78,feb3a5a11a06b144a9aee7fb0fc03453,jaguariuna,SP,relogios_presentes
+01d2fc3e47376926a97ae795036db093,delivered,"2018-06-27 21:20:18",1,34.00,13.54,8733869bc6086925c4f855b9caa09ac6,"sao paulo",SP,beleza_saude
+09bb35a3939c3181b4a5619cb3918976,delivered,"2017-11-26 03:42:06",1,99.00,17.94,99ecf7e96d410a094bc95f5d3cb9d98f,"sao paulo",SP,fashion_bolsas_e_acessorios
+08915d73ff742886f0b4c9429af3c959,delivered,"2018-04-22 21:23:13",1,89.18,8.98,d0191e354b8298f3ec37607d43ed1df9,"sao paulo",SP,utilidades_domesticas
+09fa09eaa76c4a81cfed79f5d5eb6cf0,delivered,"2017-12-03 22:28:45",1,179.99,21.17,1178acd60cf0f07b3ae8dd8836f7a6f2,"sao jose do rio preto",SP,moveis_sala
+08204559bebd39e09ee52dcb56d8faa2,delivered,"2018-01-14 07:36:54",1,87.90,15.38,004288347e5e88a27ded2bb23747066c,"nova iguacu",RJ,malas_acessorios
+08be29a19a75ae2f62a0f1250c4f67c6,delivered,"2017-05-01 23:34:00",1,99.99,13.28,ff49569c47039afb2424f276d9071368,guarulhos,SP,moveis_decoracao
+043332e857863b02677c1e075e3cc0cf,delivered,"2017-11-08 15:26:16",1,90.00,44.48,10afb8c989b931b11e486b35bc422419,quintana,SP,cool_stuff
+00a1e977cf6e672402963940db55d919,delivered,"2018-07-25 16:25:31",1,24.89,7.75,383fa1a759c0437605732a46d4f43d2c,brasilia,DF,eletronicos
+04a1e228e53006582fabe65a7767258c,delivered,"2018-05-12 19:34:22",1,59.90,14.51,1735e9de9a5693cb42ec03d585125265,holambra,SP,automotivo
+06d614f169d6f1a04c85b382d4bd462c,delivered,"2017-11-24 08:25:10",1,359.90,14.52,b7c20aacd693e0ce601eda237f43e67d,"juiz de fora",MG,perfumaria
+0a62a2ee479a419db8aebf78129b2f5e,delivered,"2017-10-01 21:45:41",1,113.57,18.04,2082c1f1219c35db8a261e39aba10df9,curitiba,PR,cama_mesa_banho
+08b4c8a8808af1f771bd9602e193f9b6,delivered,"2018-01-10 14:04:29",1,99.99,15.45,b86e8693471a3733aef5cc2ef46bae39,"santa clara d'oeste",SP,beleza_saude
+01dbd2da9b685e6d444416f7825d0931,delivered,"2017-10-04 22:21:13",1,33.60,15.10,c4384a7902deb7c5b60b480573876d9a,"porto alegre",RS,fashion_bolsas_e_acessorios
+00bcee890eba57a9767c7b5ca12d3a1b,delivered,"2017-07-22 20:51:26",1,165.50,15.80,70457f5d80967f5f4083e0cde7e89ab6,brasilia,DF,informatica_acessorios
+021363783b521e9813dd62bbcb77d1dd,delivered,"2018-02-23 11:52:46",1,559.99,19.36,519a9ea42ed875f12c879049c09e8c02,salvador,BA,beleza_saude
+016befe103ce7c9e5b1b7ef359777eea,delivered,"2017-09-03 10:11:52",1,49.00,11.85,96a9e66285108791875512fa49cab22f,"sao bento do sapucai",SP,relogios_presentes
+0a14f9fc5324099db2a5418351592675,delivered,"2018-03-03 10:30:17",1,70.00,15.24,f9cb5dc7e731ae82e0575be2255c14e3,"flores da cunha",RS,informatica_acessorios
+08accb1f1ce9ae08483229dd246b8911,delivered,"2017-07-01 20:08:46",1,19.99,14.10,61f1a493cb99e61ebb41924c15778a5c,araucaria,PR,beleza_saude
+0975d77f1213304145f61b455a53792c,delivered,"2017-06-05 11:46:52",1,129.99,18.16,2bcbce880708ca3bb8106040d0b18f9c,cacequi,RS,cool_stuff
+0803296b40e2392a6d35771832ca1d7a,delivered,"2017-03-09 10:36:58",1,42.00,14.52,42c48734de8c368e46b2c1f21101148e,"teofilo otoni",MG,casa_conforto
+024554aeb0da84476f1c31a711e0990c,delivered,"2018-04-18 14:22:18",2,17.90,17.06,887826043ad269ee33e87d1886e5ed5c,cuiaba,MT,cama_mesa_banho
+0009792311464db532ff765bf7b182ae,delivered,"2018-08-14 20:43:09",1,99.90,27.65,4987996ddcd0ddb20740fdce7c2bfbb1,alfenas,MG,esporte_lazer
+06f3401b97e4d89032cbd5ac7670247c,delivered,"2018-04-26 23:10:33",1,148.00,23.62,4211dcafb715e60bb929a44d3e4951a2,brodowski,SP,moveis_decoracao
+0572c29de369acbc110ad921d93d01a1,delivered,"2017-09-30 14:48:37",2,65.90,18.74,7289ef64c73bc18f265634e530689474,itapuranga,GO,utilidades_domesticas
+059b6e617cb9675ad8bc74b7aa750e7d,delivered,"2017-02-10 19:42:58",1,24.90,14.52,0ac6c093f86d5fddbc2bd9999e49ee72,ipatinga,MG,utilidades_domesticas
+0a32952933d2a181dfe8f11d41f9f9b2,delivered,"2017-06-19 08:37:15",1,32.90,16.79,009e70fcdd4ea3769c73210414e73c64,campanha,MG,bebes
+01e9b3d727e46edf036b0bd549c38bb4,delivered,"2018-01-20 21:14:48",1,99.90,16.46,a8d771b4e13abd8d9df3b4f6c0a38091,"laranjeiras do sul",PR,esporte_lazer
+0347e77ba3ffb1d21339231e1f882b5c,delivered,"2018-02-05 17:50:42",2,69.90,12.62,357db15188917085133588f0fd96950e,guarulhos,SP,informatica_acessorios
+0347e77ba3ffb1d21339231e1f882b5c,delivered,"2018-02-05 17:50:42",1,69.90,12.62,357db15188917085133588f0fd96950e,guarulhos,SP,informatica_acessorios
+03e2b2c32adfd7016fbdf98a70a7077c,delivered,"2018-05-13 18:33:05",1,29.99,15.16,e6e62ad03df4dc30856d12fe2c1c1366,maracanau,CE,moveis_decoracao
+048e579f89c9b3ca9a05550876740754,delivered,"2017-07-25 19:23:14",1,68.99,17.73,fcd2399004734c0e2c996479b1cdaf9d,"patos de minas",MG,beleza_saude
+06d7e8a85f5cfef576c5303ed7d7f2e5,delivered,"2016-10-07 12:06:30",1,49.00,14.72,5da3ad487547da6f4f3011269b38f324,coromandel,MG,cool_stuff
+06351d6c05e58972856f24bc50d69b23,delivered,"2018-05-08 19:38:58",2,193.90,8.23,e226254ce0c6d5b7a7ef7218c9b5b518,araras,SP,esporte_lazer
+07d08b17b3bcb01de09f8306ee0c32ca,delivered,"2018-03-17 18:48:10",1,58.99,16.73,211e24bb1acf05ce6465ac1360e4504b,"nova iguacu",RJ,beleza_saude
+03f9705f9135ccb809e74e902f19b2e8,delivered,"2017-04-25 21:15:01",1,19.33,10.96,96bb17715acbdb1da4c67b365068a634,"sao paulo",SP,esporte_lazer
+02ed129a369c56d40549270ac5900864,delivered,"2018-07-02 21:30:10",1,139.00,14.31,6c207e522015abb0a23b0daf07bbe8c7,itauna,MG,relogios_presentes
+0091a677651feaf5a08d7bb147681e14,delivered,"2018-08-24 13:27:17",1,38.00,7.53,40774d861c6ca4cc0139739a04d930a8,campinas,SP,relogios_presentes
+037540b18a708608c766355696a57467,delivered,"2017-11-28 10:46:46",1,98.90,16.45,9cc560778160e4e23be98366377d835c,videira,SC,informatica_acessorios
+01f66e58769f84129811d43eefd187fb,delivered,"2018-07-09 21:18:01",1,79.80,7.82,f63805d9c7edb84d92413af34b86a39c,"sao paulo",SP,esporte_lazer
+04e2943331164044ec43de08763717eb,delivered,"2017-12-10 17:47:21",1,23.99,7.78,fbd9ff8bb30d8d02120784083b181d22,sorocaba,SP,beleza_saude
+054316a4a3afc149108b6b1431d11274,delivered,"2017-07-21 08:50:38",1,39.90,14.10,956fd64080e46e8539eb82d1ed700b92,"almirante tamandare",PR,esporte_lazer
+01ea9d9ce4b86204f82b79184897371c,delivered,"2017-03-23 17:38:28",1,46.30,18.63,ca7304ae5735c22fa2df5803ad417ea9,"conselheiro lafaiete",MG,ferramentas_jardim
+04ac505fe152a153d8b6013eccb4086b,delivered,"2018-04-04 00:22:07",1,39.90,7.39,9bb2aefabf7d7dee2dcc022bd1277ecf,"sao jose dos campos",SP,utilidades_domesticas
+02c84deb7aa1f2e74090d56a0ec84120,delivered,"2018-03-01 22:46:34",1,18.90,15.10,404843ede841e1ba79254d10fc2c6755,japeri,RJ,eletronicos
+03d6e874e44c091359a3ad62f2bec233,delivered,"2018-05-02 13:42:27",1,57.49,11.15,9476d3ad0ab0f072a52c1b5fc5612313,"sao paulo",SP,livros_tecnicos
+0a671900301b8fcb176e26d685aa7fb2,delivered,"2017-10-31 21:42:47",1,64.90,8.72,00c31de6420048cb3f668c99153debf7,"rio claro",SP,construcao_ferramentas_construcao
+0796436a57062ff1b4a95616fdf3f2fa,delivered,"2018-08-19 18:34:21",1,349.90,17.55,b55b8421b976688d55c90683411ed21d,campinas,SP,beleza_saude
+05c163d46637e5c0c23a0075dc1c854c,delivered,"2017-07-08 10:52:02",2,18.99,8.23,0339119d431b8dd1b361567e4fc48a58,"dores do rio preto",ES,telefonia
+07c04599729da94f8aeb0974035ac307,delivered,"2017-09-30 16:53:45",1,13.90,11.85,56e96a3efb13dc66ddd7eca3c490a64f,"sao jose dos campos",SP,moveis_decoracao
+00fb055886536063afa0dbee07a0944f,delivered,"2017-05-24 09:04:32",2,11.90,16.79,696b9f2a7a5565a5b79d8490514d3f3e,"rio de janeiro",RJ,brinquedos
+00fb055886536063afa0dbee07a0944f,delivered,"2017-05-24 09:04:32",1,11.90,16.79,696b9f2a7a5565a5b79d8490514d3f3e,"rio de janeiro",RJ,brinquedos
+0708e6a0b38282fbfed40eccdaa4a597,delivered,"2018-05-09 14:37:05",1,39.90,18.23,7760f3daad9056282dcd18e57b61521e,guariba,SP,fashion_bolsas_e_acessorios
+080c5db822472f28f4193dc902b9be32,delivered,"2018-07-30 18:55:02",1,49.99,9.10,d76f9ee005dec7aaebaa8b458858595d,"sao paulo",SP,moveis_decoracao
+0343fa2096b6d04743321f9b9f62c1e0,delivered,"2018-08-22 09:43:46",1,44.99,8.49,83457c761b6c00823416ee26ae189fc4,"sao paulo",SP,fashion_roupa_feminina
+0231a1f06afc507072e11f93fa6e736b,delivered,"2018-05-08 12:44:54",1,103.90,14.33,e21de6a27b44cc95f6dc39e1ceb47cb9,salvador,BA,eletronicos
+0152f10d04554388634b75f079f069fc,delivered,"2017-09-17 09:58:40",1,610.00,37.54,83c09d2636754fee9e24a68c6abb16e7,"sao paulo",SP,cool_stuff
+06a02b60d897c8f12fb3287e9de120e3,delivered,"2018-08-14 18:33:39",1,65.00,18.56,48d379b84eef0b6d463d3c7d6f0f5eb3,vicosa,MG,relogios_presentes
+081e5884f403fbe66f3bce77c72c9230,delivered,"2017-10-31 15:09:11",1,30.21,13.37,fcd2c511d58e5bb385d0734537fcaf34,"sao paulo",SP,informatica_acessorios
+08f70652fecc748f3ab45ccaac355cb1,delivered,"2017-10-09 22:08:45",1,56.99,15.15,65c208081a82865d2ef3bea8fc98c599,lambari,MG,perfumaria
+034e23cd76658cb8d602b1f1e42be7e6,delivered,"2017-11-13 22:24:25",1,69.90,12.83,cc0f37fb9aeed171ee1ab8a8d629cd1d,lorena,SP,cama_mesa_banho
+04af00b2ad7756ba45549af1e832d8da,delivered,"2017-12-05 21:01:20",1,134.99,13.50,ddfc56800fa6a7ebf02088a3bde471c8,osasco,SP,malas_acessorios
+02346f2f5b8930a992461a607bf6bf62,delivered,"2018-03-20 16:06:52",1,89.00,17.53,82d138ae6fc1dd103c9b3eda595b61da,pindorama,SP,utilidades_domesticas
+0489818f0b5863c095a7445ee35fd7f2,delivered,"2018-03-15 20:56:24",1,81.40,23.50,947b7d5b3746bcfac61b3de83cb02c6b,"cachoeiro de itapemirim",ES,informatica_acessorios
+02cb7027f3074adf1407706d712298f7,delivered,"2018-08-07 19:33:01",1,135.90,23.67,acbb9404f912d0baf4c5dcc4de5480ee,belem,PA,papelaria
+06e4e324b83309e575442446e34377d7,delivered,"2017-06-21 22:40:33",1,99.90,22.70,f95a2fb1caacbd10edbe4afa7a5980f8,piracicaba,SP,malas_acessorios
+063f2375ecf74934d05e78a476f92cb5,delivered,"2018-07-08 10:20:36",2,28.45,18.30,68b2f280dde54a7a08e32cdc98a41caf,maristela,SP,construcao_ferramentas_jardim
+053eb07a9c8d113f338336ff5544d18d,delivered,"2018-04-19 12:24:17",1,31.90,22.85,bc4c57d80707ddb4b6ac92e88525aa6d,recife,PE,informatica_acessorios
+02623e799dcc1e41066ddfe4af591f24,delivered,"2017-12-06 08:47:32",1,52.99,15.12,46bd6118d318823084331f26dcb0ae9c,brasilia,DF,beleza_saude
+0849ccbfff0e8fd7168be6a62ca74a0d,delivered,"2018-05-08 14:38:21",1,99.90,0.00,d7c4e552ddae617205019b34bfbf5c3a,cordeiro,RJ,relogios_presentes
+05c3b5a011d47cd6cd88d4c5d6c15b90,delivered,"2017-07-03 16:21:43",1,99.00,17.94,97b656952c141330986da2cdc4d55b7d,"jandaia do sul",PR,esporte_lazer
+08fd8d3e4e30f796d703584db2e27e1a,delivered,"2018-03-05 07:59:17",1,70.00,16.93,e6dc181051e2446e7ae94acd95676489,niteroi,RJ,informatica_acessorios
+039330ccdc3eeb07d44541457391fcae,delivered,"2017-10-20 16:51:47",2,139.00,17.41,5eec660c21f69be45d572cc1ecf29aeb,garca,SP,telefonia_fixa
+039330ccdc3eeb07d44541457391fcae,delivered,"2017-10-20 16:51:47",1,139.00,17.41,5eec660c21f69be45d572cc1ecf29aeb,garca,SP,telefonia_fixa
+0132f39e8ad9b42ad2d41c847f44c0ed,delivered,"2018-07-05 14:49:56",1,28.80,8.36,25511fcf533a8ec723b46f105394da12,"sao paulo",SP,beleza_saude
+0517a3e68dac3308995edca2144db36e,delivered,"2018-04-26 18:53:02",1,99.90,0.00,87674a7a03e104c3d506f2a06108e686,aracaju,SE,relogios_presentes
+0766586a37a3ceaf9623fdedcb51240f,delivered,"2018-04-26 00:39:22",1,189.90,23.87,e3387b72b2b9ca728235879e31e3eb94,brasilia,DF,automotivo
+09475a764868b0fa004ced42388fe6c6,delivered,"2018-05-30 14:14:02",1,38.90,13.71,730cd5fcc92b39d21fa127d3e4f81024,marilia,SP,brinquedos
+07c81434b5f46c9c3eacd48e60d50747,delivered,"2018-05-09 13:23:16",1,18.90,13.47,069f5d1c227da81abb89b8568d1f9a89,itapevi,SP,eletronicos
+017dcb6892d4469a13dee34f241f8c4e,delivered,"2017-11-12 20:17:40",1,24.90,9.09,747f419f11717e7a52d1175315a2365b,"sao paulo",SP,cama_mesa_banho
+073f64b0ac2c4ba51efd4327faca2d39,delivered,"2017-08-05 17:47:16",1,139.90,16.74,16a909e83380bb2ae4676ca69ac30886,bage,RS,esporte_lazer
+0a1f877f7653fce5563de42726f033ca,delivered,"2018-05-12 18:24:44",1,13.50,18.23,9931e8eaf4e334645657eb529b1272a7,tuparece,MG,telefonia
+08d27643b4ade2434f167dc1ba237b4b,delivered,"2018-02-10 20:50:32",1,81.40,12.91,d42abb03c8796ea293a48772c24843c1,colina,SP,cama_mesa_banho
+042f96d01e1471ebf86650ae185a0746,delivered,"2018-06-17 01:28:58",1,15.90,7.39,442ec7926cde07b2c855a5e100e345c5,"sao paulo",SP,telefonia
+03e53a3c2ea313a49e89aee8f8c44970,delivered,"2017-06-15 15:24:45",1,39.90,17.63,bfca360f42d8ab1665ed2af91ac99185,fortaleza,CE,esporte_lazer
+041f09bbcd85d178903f5bb71f11a02e,delivered,"2017-04-18 11:43:48",2,109.90,29.70,2dfc1dc2371019435ae8a8f78ca4219d,parnamirim,RN,cama_mesa_banho
+041f09bbcd85d178903f5bb71f11a02e,delivered,"2017-04-18 11:43:48",1,109.90,29.70,2dfc1dc2371019435ae8a8f78ca4219d,parnamirim,RN,cama_mesa_banho
+000e562887b1f2006d75e0be9558292e,delivered,"2018-02-22 11:54:42",1,25.00,16.11,b2c72d1e9f6430603b8337d8f1394a99,cubatao,SP,cool_stuff
+0a393be90b03100dcea4aa21f2e027ec,delivered,"2017-11-18 16:04:57",1,99.99,11.73,eb60d4194a1aa2e2d0c821dcc4152c9a,formosa,GO,brinquedos
+016fbc333d66b414be541c6159576c40,delivered,"2018-05-30 18:09:10",1,84.90,18.52,eede3c924dcfa1c4340e70b50010be26,"rio de janeiro",RJ,esporte_lazer
+0113affd907a209209ab08413bb54226,delivered,"2018-07-09 20:46:49",1,122.99,63.11,ec7d40c66edb9281d1d9d58d6a974fac,araguaina,TO,beleza_saude
+0199edc5b01351df8e73a674aa473ee7,delivered,"2018-03-26 19:33:09",1,93.00,8.00,20225309debb0a9e1031b180d6133758,londrina,PR,informatica_acessorios
+0410fab6a2d13d2339283e1e2522518f,delivered,"2018-04-10 14:38:47",1,89.18,13.98,245c40546225efda96a156347eefa306,itapolis,SP,utilidades_domesticas
+0392a7fd15fc16848335cb8ff143a940,delivered,"2018-05-03 14:36:50",1,30.00,8.29,c63b4033b04cb70b044383046f268014,"sao jose dos campos",SP,automotivo
+035201c3c82a97f8a25dd6bd5244b2d5,delivered,"2017-11-10 16:54:13",1,89.99,45.09,be1401bbfd64455c798bb4683e915c61,"rio de janeiro",RJ,malas_acessorios
+0402c01cc0985160e52a67f202177b78,delivered,"2017-09-26 12:48:14",1,58.99,11.73,6a64e2cf94a5779760698c1e25a2852a,itapevi,SP,beleza_saude
+01e84dcdea7f8180214c9cf9f058f0dc,delivered,"2017-10-31 11:10:46",1,45.90,15.10,646c703dd1be852b9cee57b21b4a5a6c,"montes claros",MG,esporte_lazer
+061b13cf87863db16e1a03178285ecfe,delivered,"2018-08-11 13:33:50",1,26.88,38.46,79508a74919b6f31fedae6afd1323c6f,brasilia,DF,cool_stuff
+07adbbb19edf0b09473e75febe708354,delivered,"2017-04-26 17:09:51",1,19.99,14.52,d3d5357d956674303e2ab88b888285fe,itaguai,RJ,beleza_saude
+04d73d34ddd1f5ebc0c603615093e2a1,delivered,"2018-02-23 09:16:00",1,219.99,26.38,af75831d1982e9fd6d6820b4ad41d523,"sao sebastiao do cai",RS,cama_mesa_banho
+029c366599ce117100419a093b7f6132,delivered,"2018-06-17 20:41:20",1,99.99,11.72,15c35e5906c9714b6a7f05bf450274b6,"embu das artes",SP,utilidades_domesticas
+047ac23902ffcc68f3106db4f2e4338f,delivered,"2018-07-14 20:26:24",1,139.00,14.31,dcd6f045ec41863f1c4f923985bc4b30,uberlandia,MG,relogios_presentes
+085c1b501f2aed6dc60955055e9567bd,delivered,"2018-03-23 20:43:35",1,27.99,22.06,79444cb5bb16964eea4c5abb2d3aa023,"riachao das neves",BA,telefonia
+09023a853a37b3ccb3ca46372068748b,delivered,"2018-01-30 15:40:06",1,49.90,15.10,c5417fa0f964240f27e678c045040749,merces,MG,papelaria
+0a53c1150d1019fb4e5e6224e887011f,delivered,"2018-04-18 21:22:49",1,699.00,13.25,45ca4053806ecd0f595c633184e0ff61,sorocaba,SP,cool_stuff
+0025c5d1a8ca53a240ec2634bb4492ea,delivered,"2018-07-08 09:17:59",1,390.00,29.39,fa78b26c2fa23b2ebda98c2926305c1d,amanari,CE,esporte_lazer
+047d317db3c34ff477eee816660e44f0,delivered,"2017-09-24 08:52:18",1,134.90,12.44,61825845f32d651576361ffb0d1531b9,limeira,SP,relogios_presentes
+083a0434b4fe46096d27412266b29d36,delivered,"2018-03-29 10:47:24",1,69.80,19.46,96f71a3b61a692fe7d2bdfa2a8ff4b57,tubarao,SC,utilidades_domesticas
+078c9d6d720f254fc10c5a162169197f,delivered,"2018-05-29 20:59:27",1,89.90,13.99,bd010f70857d171233c8a51ef0bfcac7,"sao paulo",SP,cama_mesa_banho
+032a688c9db451501788d95c7f794ed6,delivered,"2017-09-18 21:18:37",1,27.30,15.10,09edd76a74b8c67c3112cf163c55329a,brasilia,DF,fashion_bolsas_e_acessorios
+040f214f2ec8be892fee452b52a96f1f,delivered,"2017-11-01 15:52:21",1,199.00,18.64,d22aa24da72728e2998df9ca9aca4b64,"sao simao",SP,cool_stuff
+00b676b01c289cc661c6f7732492771a,delivered,"2017-08-02 15:30:42",1,50.00,21.19,15b521471c36ed411359347ff8257b79,"sao paulo",SP,utilidades_domesticas
+07a26b88cc90e93f5c9401de11a60793,delivered,"2018-08-22 12:19:45",1,12.90,7.39,5d8c508f148157b5095cab78700ae2a4,"sao paulo",SP,bebes
+07b93986d3989da936b0f9dfc9ab8972,delivered,"2018-04-05 05:11:57",1,120.00,15.72,ffec10ad4229ba46818560e1c8b40a68,viana,ES,esporte_lazer
+053abf362c2b73b283a3bd5a814320ac,delivered,"2018-03-28 07:43:11",1,89.90,7.97,398dee917bb02e71f1fd9653193b2396,"sao paulo",SP,eletrodomesticos
+06743668e599a5ca8cfe58b46d058fc1,delivered,"2018-08-10 13:22:50",1,122.99,25.21,4f1dced97eedcc55e4966d0b746c2f4a,goiania,GO,beleza_saude
+063dda01b3489ce5f3bc164801e6e3e9,delivered,"2018-03-07 22:15:03",1,120.00,17.75,f9bfcc4646d0fbd4d8856870d097bab8,guarulhos,SP,relogios_presentes
+083fa2fb9d3de18eabbb3427045a1a1f,delivered,"2018-07-03 10:24:56",1,119.00,18.93,85540b3715724c97bcde884a95f8d5b7,"rio de janeiro",RJ,relogios_presentes
+04b3f8c1795246a5d14db7496d570bc9,delivered,"2018-02-08 09:54:26",1,86.60,15.36,5a7f39c25c827a1355cd76e498b3737b,jarinu,SP,informatica_acessorios
+024f8681c73783017f7cd5d5b061be3a,delivered,"2017-09-12 13:10:18",1,49.00,7.78,2f44b1531bcc638088bea8fa3415bb2b,"sao caetano do sul",SP,relogios_presentes
+025884a2189930178d9ba3b1c6d0f9ba,delivered,"2018-03-20 09:29:26",1,124.90,27.60,def9333965180d167dedac744dcde41f,catu,BA,cama_mesa_banho
+044c27c9fb6d9b51bba0efa1fd726c97,delivered,"2018-04-05 15:25:53",1,87.51,15.49,36903c46142f0d9306077f4ac0bdfc7f,"embu das artes",SP,beleza_saude
+0544030711e50ec2cb6c15764d22891a,delivered,"2018-04-12 17:36:07",1,14.30,18.23,0e850ed5adc4abe0346435eda5b1a626,niteroi,RJ,eletrodomesticos
+083ade26303c53b4aa1c779b67d44485,delivered,"2018-06-07 20:38:06",1,61.00,15.31,5d9e7d998439876056905e04fd60c5b0,"rio de janeiro",RJ,esporte_lazer
+09195dded6636223b79ba89aa778d5fb,delivered,"2018-08-14 15:42:47",1,87.99,9.37,33a419b0647279e06d968238c820a7b0,valinhos,SP,brinquedos
+090cb921c3319702919eabe80bc9f5ff,delivered,"2017-04-19 12:38:31",1,29.50,8.72,bd795d5de7a0119b5460d76f411f31e6,"sao paulo",SP,eletronicos
+04b7738ad5fbb213eeb7a2145bea8242,delivered,"2018-05-16 10:58:56",3,39.99,1.98,dd9b235dbe7d48c82caca4da097a2240,"sao carlos",SP,instrumentos_musicais
+00b47ee856118583dbec7d1f9b18d847,delivered,"2018-03-26 19:58:48",1,13.65,15.23,3e13e5843eacac8a8ec14b42e8a7174c,brasilia,DF,eletronicos
+00f6dbc6195397197ee147ee45607a2c,delivered,"2017-05-01 17:23:57",1,49.90,14.52,466a171e9af288fa7c8d2e5d90c7f672,jaboticabal,SP,telefonia
+0552997d7a7283a7761acc3a5f9bcefd,delivered,"2018-02-24 18:28:51",1,22.99,14.10,438c28e1e3970d5fa0c446a453377a33,"sao paulo",SP,instrumentos_musicais
+03eba6d9fef8f5b3e811d4b5a7cca9cd,delivered,"2018-02-08 20:09:44",1,84.99,17.84,32cbbf7b9770feb67a514300686f5485,"matias barbosa",MG,cama_mesa_banho
+04ebe10a05b6cb445e27b34f29a01c1a,delivered,"2018-08-17 09:54:22",1,122.99,30.11,02a8100f33055beec4d219c04e7d4318,"sao paulo",SP,beleza_saude
+0435404d45d367d6da14e7628c40a041,delivered,"2017-05-24 21:43:53",1,69.90,15.24,dc1dac999319e4de0009df7ad0d02104,"varzea paulista",SP,fashion_bolsas_e_acessorios
+07083f97580544bb7ba3372759150f49,delivered,"2018-03-27 16:11:29",1,18.75,17.06,7cacb8e960b2e07264dac972eb1acf29,brumadinho,MG,moveis_decoracao
+06b7229726fb71407516395c69b6172a,delivered,"2018-07-31 10:19:27",1,65.90,22.39,b9f3daaf766fa1f2d111eb6b8bf8eeba,macae,RJ,informatica_acessorios
+0886f12bc4f3770e8660c836cd58abbd,delivered,"2017-08-14 14:05:00",1,209.90,26.31,12261e84e0ef3349f9e1bfb8da48cbaf,"santa maria",RS,utilidades_domesticas
+048cc42e03ca8d43c729adf6962cb348,delivered,"2017-11-16 21:28:00",1,16.90,7.78,7139ee1d2ad919a82b6e68a29582264e,"santana de parnaiba",SP,perfumaria
+090353bbd0b20f65c374b389aa15dcf4,delivered,"2018-07-24 19:26:30",1,97.50,23.48,69eee323aa549b444026553c25e378ba,esmeraldas,MG,ferramentas_jardim
+09249f4625a56408772a45322aadd544,delivered,"2018-08-07 10:19:43",1,119.90,18.94,2d55aacf7688e281b83de3ffaa61c058,"belo horizonte",MG,beleza_saude
+0830fb3429c4807bd185a32fe5241b8a,delivered,"2017-12-12 20:21:26",1,51.49,9.94,c8f5a894f02efdbc00a61cb31570cbaa,campinas,SP,bebidas
+00fed9e582d5a3e38566872eec164ac6,delivered,"2017-09-26 14:49:01",2,179.99,26.10,b5b46581465f851df3529a30d2503f59,"santo antonio de padua",RJ,cama_mesa_banho
+00fed9e582d5a3e38566872eec164ac6,delivered,"2017-09-26 14:49:01",1,179.99,26.10,b5b46581465f851df3529a30d2503f59,"santo antonio de padua",RJ,cama_mesa_banho
+052121d17f8eab43c577497c9b1451e2,delivered,"2017-09-13 21:51:41",1,49.90,14.10,49a46a9ac7e72f7ce9e2a6007f4d33e4,"belo horizonte",MG,bebes
+041cba819a99569f87996b65b73ea82e,delivered,"2018-03-18 00:19:20",1,23.99,14.16,bbfd59135e547be5668fde7563f761ea,brasilia,DF,beleza_saude
+031a7dab65c3430d325ad35ab8a95277,delivered,"2018-06-21 22:17:19",1,109.90,18.82,803095e5d7c0d6fb29faadfbe65b8e53,"quatro barras",PR,construcao_ferramentas_construcao
+0611a79fca63467aea19ba6f75536058,delivered,"2017-07-10 11:49:42",1,39.00,7.78,ab654ea423caf4fd8644891d185c3fc9,"praia grande",SP,relogios_presentes
+055881c8e807f4d1147c2f075d51d604,delivered,"2018-04-26 23:38:08",1,39.90,8.29,4bc469b926091d01ac33aeabae48c415,"sao bernardo do campo",SP,livros_tecnicos
+049999b745ab7d4bc3ddf00181c39d56,delivered,"2017-11-06 01:15:08",1,24.99,7.78,39c27daff7dd7ad6f534c53970fe8e3b,"sao paulo",SP,telefonia
+03d0e68d9f396f3c4e69dbbb0abc3564,delivered,"2018-01-24 09:22:03",1,46.90,14.10,3c14caac61247f855866af6c65521d1a,"rio de janeiro",RJ,brinquedos
+050c32bac1e923fa3406fdedf75feb89,delivered,"2018-03-05 12:04:09",1,169.99,45.65,3370e12bbaf444a362bb56f59a28d376,jaguarao,RS,moveis_escritorio
+007beb35f98c075747e6fc4fd1c0cb73,delivered,"2017-09-23 08:32:53",1,64.90,18.69,539a46fd0fe17b457ea27dacf709c406,"rio de janeiro",RJ,cama_mesa_banho
+06c2f55902daa48386515225a766e7d1,delivered,"2017-12-08 19:02:53",1,99.90,16.46,72117da49c65cc26df0bb7246a4c16af,franca,SP,brinquedos
+012a238ab54294a3b365812ccc82b135,delivered,"2017-09-07 18:21:44",1,45.90,12.65,b1079e3544bf2cf3786e52f5f0220738,campinas,SP,moveis_decoracao
+04a5e3a44cf4310b56f1a18f38f103e6,delivered,"2018-01-19 03:33:15",1,29.00,14.10,ae362278a888614b4fc58a3f203c5f8c,"rio de janeiro",RJ,relogios_presentes
+088833da9e3a3578817cee729d4e0a97,delivered,"2017-12-26 14:14:14",1,76.90,13.56,252c0dcac11ce99e1f06fc9fd4218fd7,"sao paulo",SP,moveis_decoracao
+05d6faf8d3942006edf7cbc669faa965,delivered,"2017-09-10 18:16:43",1,40.90,17.92,7d98b79446c0ebb0efc2acd85cf76559,mantenopolis,ES,papelaria
+07441f525824bc6b31d4dc19c5d49fc9,delivered,"2018-04-21 13:07:41",1,106.90,0.00,a426efac328ac4dd7e1b94fdf72e0d33,"rio de janeiro",RJ,relogios_presentes
+06b29dbcb820a53c15525933a91ada27,delivered,"2017-10-16 22:33:02",1,96.99,13.70,4d7e6ee77e984de7603341c14791676c,osasco,SP,informatica_acessorios
+09e3a74fe474342885a70d1b2452c1e2,delivered,"2017-09-06 08:58:14",1,50.00,47.79,81e1e6fb1bbc3a061c8c5f6c9ffa9650,"miguel calmon",BA,utilidades_domesticas
+06f40352396b73ac65b6a2059d70441c,delivered,"2018-02-12 17:21:08",1,95.15,12.80,fd2ff2c0042a5578d7754cfe88dba3e1,"sao paulo",SP,informatica_acessorios
+03720fdc92032ee4abd471d172006ab0,delivered,"2018-08-05 21:34:54",1,99.00,44.49,e6fdeb2ae78e71035c9db4c86e778455,"belo horizonte",MG,moveis_sala
+045abe3dd2d7c962b78a446b053238a6,delivered,"2018-03-10 12:51:18",1,169.90,52.99,ea28cd8e9244091f759a14d15b3ebe6d,teresina,PI,bebes
+00418a49a685c6bb60633291c3fab17a,delivered,"2017-10-03 20:43:03",1,49.00,7.78,3b776563843bf7cb5adb4e65296aefae,osasco,SP,relogios_presentes
+054418a6880b7e815bf64730ef040574,delivered,"2018-05-18 01:06:11",1,878.00,24.03,f27a3cee3bcebc5b64fb804f15f4c501,canela,RS,relogios_presentes
+066a60f7b0700a942ba22b627ebff13b,delivered,"2018-07-17 22:44:42",1,119.00,18.93,a20cdc29893c82874d8609df52228828,"sao jose de uba",RJ,relogios_presentes
+0a4581df52d24b72b87ae0feb1b11d08,delivered,"2018-05-11 13:28:31",1,79.90,18.14,4148cb4b02695af300af0674b9b3a723,florianopolis,SC,moveis_decoracao
+08322b6d209359f491acb1e5f89cb371,delivered,"2018-08-22 20:16:37",1,238.00,68.72,215c346bf0164978a8725f01f7715ab4,"carmo do rio claro",MG,artes_e_artesanato
+06f539e73d3a46feae1fa4667cc82f98,delivered,"2018-01-27 16:04:30",1,49.00,7.78,037fa6e5912d98df30bb5e88df3f40b7,piracicaba,SP,relogios_presentes
+06486b73d8d1705c15e0d13f6adcbf84,delivered,"2018-01-20 18:32:47",1,56.00,7.78,2822fb97bf696ca53a1ecb48ba91d288,"sao bernardo do campo",SP,fashion_bolsas_e_acessorios
+02dcfbe3274b16820a9fca74c156dc9a,delivered,"2017-11-20 13:53:01",1,454.00,15.52,5962b3d00e5c411c4939c732442af00b,"sao jose do rio preto",SP,consoles_games
+013a98b3a668bcef05b98898177f6923,delivered,"2018-08-11 23:17:37",1,63.00,23.35,00504b68faa074d0f40adcb4f7727f71,mendes,RJ,cama_mesa_banho
+04f1689642ed3c3e45244d4f7b2fe731,delivered,"2018-08-20 12:05:01",1,259.90,20.99,c0feca9e5d043fc29634ffe766756f11,sorriso,MT,beleza_saude
+012670c73246a753cbde0a215c2b9e8f,delivered,"2018-03-02 19:01:27",1,97.90,16.94,e3ed27f7f18b9aad123fec8eb8ce027d,"rio de janeiro",RJ,eletronicos
+0a1830f41dcbe9b26dc35c0c71738796,delivered,"2017-09-13 16:18:26",1,149.90,18.33,b8044423bf5b63d164e65a0c90684788,olinda,PE,esporte_lazer
+08f5487befe25744feabb3203a4dc09b,delivered,"2018-02-27 18:26:39",1,31.90,16.79,8dff9b4552dd014ec5d661e447fbfc4f,itajai,SC,informatica_acessorios
+0576822a11b3068cce2e3c8551e4e327,delivered,"2017-11-12 00:07:59",1,133.00,43.34,6ee5a0879c4bcd71bc0ae0352effd675,natal,RN,relogios_presentes
+04d0a4d84d5dc9cc343ca4d0e4120a4d,delivered,"2017-05-20 18:34:35",1,52.90,20.86,5a83824981b849806e4d02b7c7a18950,"itau de minas",MG,brinquedos
+04d7676ae07d3a61604185998b0d51d9,delivered,"2018-01-23 16:25:47",1,169.00,18.43,dd27109e85436259744768c2450b2818,"lagoa da prata",MG,papelaria
+04993613aee4046caf92ea17b316dcfb,delivered,"2018-01-30 08:46:12",8,62.00,10.54,be09f3273b8ef531c15a9ea93d1b6280,"sao paulo",SP,cama_mesa_banho
+04993613aee4046caf92ea17b316dcfb,delivered,"2018-01-30 08:46:12",3,62.00,10.54,be09f3273b8ef531c15a9ea93d1b6280,"sao paulo",SP,cama_mesa_banho
+04993613aee4046caf92ea17b316dcfb,delivered,"2018-01-30 08:46:12",2,62.00,10.54,be09f3273b8ef531c15a9ea93d1b6280,"sao paulo",SP,cama_mesa_banho
+04993613aee4046caf92ea17b316dcfb,delivered,"2018-01-30 08:46:12",1,62.00,10.54,be09f3273b8ef531c15a9ea93d1b6280,"sao paulo",SP,cama_mesa_banho
+05d27719c66597da0628a53f6009ed67,delivered,"2017-11-01 19:01:18",2,113.57,13.81,75190022751fc37ea481648582f29503,"taboao da serra",SP,cama_mesa_banho
+05d27719c66597da0628a53f6009ed67,delivered,"2017-11-01 19:01:18",1,113.57,13.81,75190022751fc37ea481648582f29503,"taboao da serra",SP,cama_mesa_banho
+07677527dea7bbe02d91875f7764c6cd,delivered,"2017-06-05 09:11:38",1,59.90,16.79,b5447d364a6201833d7e004e22283a6c,"campo grande",MS,moveis_decoracao
+09e04558408bf0fe846b66132dc5d64a,delivered,"2018-02-23 14:47:25",1,82.80,12.71,93049ae397cd06e7dbddbf132cd2d40b,"ribeirao preto",SP,informatica_acessorios
+098899a1fca44446ebcd6eb00297d33b,delivered,"2017-07-11 11:59:31",1,209.90,26.31,3b70fbccff132949ea1bea0dcf302135,"porto alegre",RS,utilidades_domesticas
+0973b2846805e4eaacbdff441e3dbc8e,delivered,"2018-01-02 17:35:56",1,28.90,16.79,9ddf3b3f87864dc1fa52163adc2656c3,"cabo frio",RJ,eletronicos
+091119d8eee03ee2736786df622f1e81,delivered,"2018-03-07 19:17:58",1,23.99,15.23,9fa4143876580e51a6932d41442a15b8,"almirante tamandare",PR,beleza_saude
+03708181cb41c558287d1feff6df5cb6,delivered,"2017-12-12 19:01:39",1,177.99,18.82,94f6f1fee9a7e57454c1dc85ec7012f1,uberlandia,MG,utilidades_domesticas
+03181fddac1b424c893821ec539b2abf,delivered,"2018-05-05 16:35:57",1,7.90,7.87,bfb7efceb9d7151266cdbaee986d2296,guarulhos,SP,sinalizacao_e_seguranca
+03cf8d977a18ea1308ec10c0f7de2f4e,delivered,"2017-04-18 21:05:55",1,169.99,16.40,5e9f4ed4fd3fe4a3708cb355f17618b9,cachoeirinha,RS,utilidades_domesticas
+067f4abd68a2b1e0b8b158945a91680b,delivered,"2018-01-24 21:39:44",1,69.90,44.34,cfc5a054f35df6ce92631773f31ad179,"sao luis",MA,esporte_lazer
+032c9c5e050a01a77c20be3989064308,delivered,"2017-08-15 20:40:16",1,34.99,15.10,73001c351ae67a6b093462ce7a643b57,"flores da cunha",RS,informatica_acessorios
+0547acbb31f582333f75c3fca2652969,delivered,"2017-12-02 20:45:44",1,27.99,11.85,26f0dc90a386a2375a109b6975dff3c7,"sao jose do rio preto",SP,telefonia
+00af53fdc2002f5b6a8f16db648e003b,delivered,"2017-06-20 15:00:00",1,39.90,11.85,7062c39f1843312ff40c29838e4a8960,itupeva,SP,esporte_lazer
+098e78dea9fc1a1e1e49c220f27dcea4,delivered,"2018-06-16 08:33:44",1,112.94,45.56,afff0a82d666cefe84a5bbafc923f8cc,belem,PA,moveis_escritorio
+087a5caa838085de4baa54e02f8f2878,delivered,"2018-06-09 01:13:30",3,69.00,36.40,7cc783df9242724b3978ad4c65051413,"sao paulo",SP,industria_comercio_e_negocios
+087a5caa838085de4baa54e02f8f2878,delivered,"2018-06-09 01:13:30",2,69.00,36.40,7cc783df9242724b3978ad4c65051413,"sao paulo",SP,industria_comercio_e_negocios
+087a5caa838085de4baa54e02f8f2878,delivered,"2018-06-09 01:13:30",1,69.00,36.40,7cc783df9242724b3978ad4c65051413,"sao paulo",SP,industria_comercio_e_negocios
+01a75ac3dd000b7628a684be97c29234,delivered,"2018-01-23 10:32:39",1,42.90,15.10,91a7366b39d3620ce44f85fa5d116896,niteroi,RJ,utilidades_domesticas
+01946da9e2db8bab61d79296c037ee1f,delivered,"2018-01-06 17:48:40",1,97.90,16.94,3e1f5ce6a6847bac4bc3f20a2c3a58d0,"rio de janeiro",RJ,eletronicos
+0a7f55f1119615e9adba581bc94ee02c,delivered,"2018-06-25 20:26:10",1,9.00,15.23,d377c2325682d5c448f87b67ef7733f2,"fazenda rio grande",PR,eletronicos
+0877e8db9d779712c1c299b5bd8daa11,delivered,"2017-11-25 13:39:56",1,27.99,17.63,70fb0ed2f1a54b96f98763fc86199ef2,fortaleza,CE,telefonia
+0372d2e3d0ac2600aa8e08e6c46cb7dc,delivered,"2017-10-02 12:47:27",1,58.99,17.66,02d01e34105848c4f70c643817d8b904,cianorte,PR,beleza_saude
+048e6e4623dbf118c43e0f5572016faa,delivered,"2017-12-31 17:57:21",1,599.00,58.63,73c4efed8d45dab6e5e412c2f3594fe6,cuite,PB,pcs
+0348f1ca72aa738d53f585b01fc676f3,delivered,"2017-08-17 00:16:05",1,58.99,11.73,3538cf3e6c8ad661ea4ac1d27f099397,"sao paulo",SP,beleza_saude
+02058d1c3b825765a4ec45968b8a1c97,delivered,"2017-05-22 22:10:22",1,1799.00,27.34,d61c923fff01b0e448672a2159ed5757,uberlandia,MG,esporte_lazer
+055d978254ef5cedea2b841646d888f1,delivered,"2018-02-12 13:18:13",1,58.99,11.73,e6ac17748609d067cd1fb0de631adf2a,barueri,SP,beleza_saude
+0a90fd1ec2b6416cf95f9f9dbca21d9a,delivered,"2018-07-29 11:52:52",1,34.99,19.44,ca456971ad182f9d085b4f90c1590e3d,"cabo frio",RJ,cama_mesa_banho
+098a8457920d6c63f0cb10ccfbcd369d,delivered,"2018-06-07 22:58:16",1,199.90,10.13,3290c55d91fa90ad3eccc922f8174046,sorocaba,SP,perfumaria
+0a5862d87bffd3cfdc0615c7aafcf408,delivered,"2017-11-04 10:28:59",1,29.90,14.08,d6e3f8ffe22be51ff7df0880477577a9,campinas,SP,construcao_ferramentas_ferramentas
+012bea13f9a355c983efb59a3f23583a,delivered,"2017-11-24 16:17:39",1,21.99,15.10,26f8790baee110479bb7cb362e16134a,"sao vendelino",RS,telefonia
+02852b112ad108b3d2b3d4ee198d84a8,delivered,"2017-11-25 11:58:17",1,69.90,50.15,9a855ffadc7ac38bd30515d077c31fbb,salvador,BA,cama_mesa_banho
+0198c71148c2e08c7c52b860f640fa4e,delivered,"2018-05-08 06:34:07",1,148.00,15.13,482441ea6a06b1f72fe9784756c0ea75,"sao paulo",SP,esporte_lazer
+0a82501b7148667eaff8dc8811a58f06,delivered,"2017-10-20 20:46:27",1,119.90,21.68,bbfdfbd3af995f06a0da9d30e99fae15,"sao paulo",SP,esporte_lazer
+092166b50105729618cd1dfb1e7c650c,delivered,"2018-04-03 13:55:45",1,35.90,7.39,bfb5363db41e6d47d3f16a1ba3e880ab,sumare,SP,climatizacao
+0712d5a2573948df98ba556ab362ef06,delivered,"2018-08-22 16:52:17",1,104.00,18.83,79066fb583868e4fdd17fc83a96db5e8,"chapada do norte",MG,relogios_presentes
+0a082979e13de340740a9883be061fcf,delivered,"2017-11-19 08:43:10",1,169.90,17.63,0d516ca029d6a28d5cfddd80b27a26dc,"rio de janeiro",RJ,informatica_acessorios
+08f33b9700f597f74ec8fc4f1d56eda7,delivered,"2018-06-22 10:43:09",1,69.90,37.40,62113ac26ffc26f24232f838fe2befbb,"sao paulo",SP,automotivo
+025a244ae3d5e6c53b7f9c902643f510,delivered,"2017-08-15 14:37:16",1,27.93,14.10,7fdec9ff3ee1b114201473991d35fc8e,gravatai,RS,market_place
+0268c75309d105bb28b7523f57f46a69,delivered,"2018-03-31 17:15:42",2,99.90,25.05,2e3b427dc09d7b4f7430f92956b0f3e6,canoas,RS,cama_mesa_banho
+097dcfb34c6a0d697daa747d943dc1e8,delivered,"2018-03-18 17:44:13",1,179.00,9.20,99eb07ae933cee8b3f53b7a7d2d6facb,"nova iguacu",RJ,esporte_lazer
+010061e3aa0c6ed5e393dda0652bbee8,delivered,"2017-11-13 09:49:19",1,299.00,10.29,038301b43811478e1a8dc0e476eaf52e,"sao paulo",SP,perfumaria
+03211eda276999d5eaa8a167a4b6286a,delivered,"2018-06-22 18:47:50",1,479.00,38.70,01a17507586f0f10f52e7e86ac73e1f7,"rio grande",RS,agro_industria_e_comercio
+0292fb46a5e22715459cb9a7b96e7aae,delivered,"2018-04-18 21:43:22",1,71.30,11.15,f36011def8af6cc9a2ee59eeebb2eb00,piracicaba,SP,esporte_lazer
+0a8e3f635501e67cdbd29e6ae3bda9ba,delivered,"2018-03-12 14:18:38",1,17.90,15.23,10a99cf69bda51b0311212059b8acb51,"rio de janeiro",RJ,utilidades_domesticas
+0736d2c28616a3c87bb2f53f71c94575,delivered,"2018-05-18 18:32:07",1,47.90,8.88,a65a35902ab470c0ad93c391e5249794,"sao paulo",SP,cama_mesa_banho
+00a77f9cc25b05b2004752593d7b8888,delivered,"2017-06-22 19:53:24",1,177.90,18.50,87dff19086a1aa321cf06195ab40631c,"rio de janeiro",RJ,casa_conforto
+02d273267575a29864f552b2de598580,delivered,"2018-05-28 17:31:20",2,40.00,21.49,6d06d8848091c6055d728ba3ec366536,brasilia,DF,moveis_decoracao
+02d273267575a29864f552b2de598580,delivered,"2018-05-28 17:31:20",1,150.00,9.67,6d06d8848091c6055d728ba3ec366536,brasilia,DF,moveis_decoracao
+03229ded9d99164ee8bac7116050dd23,delivered,"2017-06-03 10:35:15",1,37.90,15.10,28d542491b651898135c4c7bae5b9a08,sarzedo,MG,beleza_saude
+022e34b10acb0f74f51f03b3bf8d996d,delivered,"2018-01-11 16:15:43",1,89.99,16.39,b78e0d82fdaed1ede44af275fab7a57b,itabira,MG,beleza_saude
+0240c9d87266e4cabc3bacdcdc6e77e4,delivered,"2018-06-12 08:40:31",1,129.00,34.98,8e3524c27a1d5110baf073cb148b005c,"sao paulo",SP,ferramentas_jardim
+09dbda42baac941ca241f8cea65b2306,delivered,"2018-01-14 09:20:37",1,45.90,15.11,9872a2bdbd74e9119d07931639cd60b2,"rio de janeiro",RJ,cama_mesa_banho
+067c29bb966641e04d1d7a924aa3157c,delivered,"2017-10-02 20:56:12",1,59.90,17.67,bf0946e76392aad41db35b92d53f223c,"espera feliz",MG,automotivo
+0758015124a0c9af755d31a7bf0efedc,delivered,"2017-09-16 14:51:37",2,109.90,9.37,e585519b42291f931a5ec37c75cdb7ee,malacacheta,MG,cama_mesa_banho
+084080266521db39cd371403f8534271,delivered,"2018-03-23 01:42:47",1,89.00,19.59,3043914bf53bb5e45145e20111fb76fc,palhoca,SC,brinquedos
+077abb7d4f87719b0a5cce22295eb775,delivered,"2017-11-05 13:10:25",1,45.90,15.11,8faf7d578c01ac864da5b942a4a0a3c7,"rio de janeiro",RJ,cama_mesa_banho
+04eafa8a91ba0d51dc0c193bb67afc87,delivered,"2017-11-26 01:02:57",1,259.90,19.10,7d19f93ed7e2ea8211975b68525b0598,brasilia,DF,brinquedos
+05f3fc274d71ebbd552966d716c9039d,delivered,"2018-05-11 18:36:13",1,159.99,7.98,2abd0f22de522dbcc7adc9ba8982e406,guarulhos,SP,automotivo
+0a10c45a73c3213a1499c3989973849b,delivered,"2018-01-15 23:47:57",1,89.90,12.33,bef011642da0e7fe4c7c73a939dd3cd6,guarulhos,SP,cama_mesa_banho
+061abe3150d5be34c25d2d6055a88575,delivered,"2017-07-30 19:43:25",1,159.90,29.52,041ecd93f392ac99f53809f2fc47c7fb,redencao,PA,esporte_lazer
+072500f428180f8c177181dd1e027d5b,delivered,"2018-02-22 14:14:10",1,70.00,17.77,49fa4cfc9a4eeac981257524ffa29816,"rio de janeiro",RJ,bebes
+09ddda124332d6c2489fba71284be7b6,delivered,"2018-07-25 16:40:23",1,69.50,18.59,e233eb06f8147fe715a5e7a632e2f36a,"campo grande",MS,relogios_presentes
+0132d77609dd6e1867515ec57d898c10,delivered,"2017-09-27 01:15:38",1,78.00,21.35,4465b5c91c87e80f405456b8c3fef46c,"sao luis",MA,moveis_decoracao
+013aa6ba5077072401773f83f1ee6408,delivered,"2018-07-25 11:31:15",1,159.00,19.21,289bc385e927d2777efdd16b74040d1c,joinville,SC,beleza_saude
+0008288aa423d2a3f00fcb17cd7d8719,delivered,"2018-02-13 22:10:21",2,49.90,13.37,9e4159995424971423b98c4a8bc11529,jandira,SP,ferramentas_jardim
+0008288aa423d2a3f00fcb17cd7d8719,delivered,"2018-02-13 22:10:21",1,49.90,13.37,9e4159995424971423b98c4a8bc11529,jandira,SP,ferramentas_jardim
+0332758ed6bf8f4c1ffa5b6bf5b5725d,delivered,"2018-03-01 18:43:02",2,79.99,26.88,0213fe7fbaa0a7e81c16350785e367e6,loanda,PR,moveis_escritorio
+0332758ed6bf8f4c1ffa5b6bf5b5725d,delivered,"2018-03-01 18:43:02",1,79.99,26.88,0213fe7fbaa0a7e81c16350785e367e6,loanda,PR,moveis_escritorio
+08d4e83325f02f000d2ba37961c0b8b3,delivered,"2018-06-18 15:57:14",1,110.32,15.87,29e3147b17a5d1433ebdf21942b3806e,contagem,MG,beleza_saude
+0812eb902a67711a1cb742b3cdaa65ae,delivered,"2017-02-12 20:37:36",1,6735.00,194.31,dc4802a71eae9be1dd28f5d788ceb526,"campo grande",MS,utilidades_domesticas
+069448c08929653f9280f77f9d746ee1,delivered,"2018-06-29 16:34:07",1,69.90,17.62,bb75eb5911ea412b2df5b1fdf6655230,itu,SP,esporte_lazer
+0a505a7b63a33e72ba4159e3db1208c9,delivered,"2017-10-29 13:10:02",1,24.00,15.10,7c18f06cdaacde99a863e1dc7a37bf9e,guapimirim,RJ,cool_stuff
+02608b91ec6070ff5fcd4b63dd964232,delivered,"2018-02-23 14:59:08",1,30.50,7.78,9438aac4d0e7d43bf01d7c06b704c286,"sao paulo",SP,brinquedos
+0424f6bc3d0829eb2829bf77fb01e60f,delivered,"2018-01-30 17:08:44",1,50.00,11.85,de5f6712ccc81b109504d3abcf6ec094,santos,SP,bebes
+035da499656c96f8f1cf920dd57ddc49,delivered,"2017-04-06 13:02:52",2,18.99,14.52,1270b69469b516c18f61138f16cda7aa,"rio das ostras",RJ,telefonia
+0489c7b710f3ebccafbd087c3c53bc2d,delivered,"2017-10-10 09:21:38",1,69.00,12.61,b1c5805ecb66dbad5a2c91b650df929d,anapolis,GO,brinquedos
+02951078a21a2d9341ea16089a4d5031,delivered,"2017-03-16 15:16:53",1,235.00,22.10,6d841360f19534b806b7ff157b2a54de,neopolis,SE,consoles_games
+0184d4ddb259e1a4cfc2871888cf97b8,delivered,"2017-09-01 20:04:28",1,75.00,16.16,10c573ba276f9857dc6820e0dde57fb8,araraquara,SP,utilidades_domesticas
+09d3f9f1be63c067456cc619076685a1,delivered,"2017-08-23 15:40:22",1,52.00,11.86,d3940a0df7ce0786ee2c5a68f8149f91,conchas,SP,informatica_acessorios
+05d61bb749461f4805dbda51f767fa47,delivered,"2017-08-29 19:04:05",1,1200.00,20.00,3e45a109987cde39a119cd1a7eade7ea,"cedro de sao joao",SE,pcs
+09575d6ffa589cae127ff0e6c1b974ed,delivered,"2018-04-24 14:23:18",1,18.98,14.58,7937be50771f5a064440463094da5820,leopoldina,MG,telefonia
+0a13aec53ae766fb150be89f7c93a73f,delivered,"2017-10-01 20:40:19",1,19.90,15.10,6a5c06a4a835cf487f19e1d2fa1d0acc,curitibanos,SC,eletronicos
+0846185a9dfd578106358936887eb8a5,delivered,"2018-01-02 12:29:58",1,180.49,35.06,73228153dc0dc40a069e765134e8217b,natal,RN,esporte_lazer
+084051935208c688c8cd5fae3d15810d,delivered,"2017-02-24 15:46:49",1,44.90,17.78,37cc3e75e39bb11d75a1982ac0d07c17,"porto seguro",BA,automotivo
+038b8c914a94247880b6a34413e74a34,delivered,"2018-06-01 12:14:03",1,17.90,15.23,4842d52fa081691dd553c0a4639258f7,"sao caetano do sul",SP,brinquedos
+05f99bfc5053a88e0955bea396422a81,delivered,"2017-10-25 23:21:21",1,159.00,30.15,ccd67a1271a7014317f809a362a9c343,"rio de janeiro",RJ,eletrodomesticos_2
+04398fd8d888a4857774d982da494987,delivered,"2017-05-15 14:14:21",1,39.90,17.60,37f8072da4c5026bb739a2c2f34fa9c3,ipatinga,MG,brinquedos
+023dced8c25f743c5fdcf14edabac7a8,delivered,"2018-03-25 23:03:22",1,12.25,7.39,4af447cbcb836009ce836d9d775d306c,"sao paulo",SP,eletronicos
+08ccf73c206d15fd2668cdb6f32b5e04,delivered,"2018-01-15 12:50:15",1,18.90,16.79,f2e715b2da62fd0d1cd7e41f80ae48f7,"belo horizonte",MG,eletronicos
+05a2d609ab3024701d66a27590ea1d68,delivered,"2018-03-17 12:46:56",1,99.90,14.47,e4ac584ace8736ac1ea923ba3475f719,fernandopolis,SP,beleza_saude
+08f27a5ffb706cb79c10365101fe6791,delivered,"2018-06-24 17:35:50",1,129.90,51.78,5bcdcc1c2a38bef9849a2c446f0047f7,"feira de santana",BA,bebes
+070f532c26f2505352210937089dfc79,delivered,"2017-09-14 07:12:52",1,119.90,28.22,3b4996aac9f52d741bc5d4df7da45070,tatui,SP,esporte_lazer
+00b7174ea52bb811ebe2663add51afc0,delivered,"2018-05-16 09:57:53",1,69.90,23.07,0d51e04ae0b1d341e4f49812d1f4fbe2,votuporanga,SP,automotivo
+010d6db2f77220b394f147836c94f27b,delivered,"2018-07-11 16:56:46",1,14.90,15.23,68b985a24263e49feebb66ab492145e7,"nova iguacu",RJ,consoles_games
+034bc91b27d0de97e2ffa04946137764,delivered,"2017-09-18 00:48:00",1,10.50,15.10,2f9f2831e2f23274802ef653e9840b78,"rio de janeiro",RJ,fashion_bolsas_e_acessorios
+0a77b770428bccbea7f9dbf8aec5d6ae,delivered,"2017-02-17 13:53:06",1,69.99,23.36,3ad4f7f719b511802d7a94093d055e72,vilhena,RO,moveis_decoracao
+03167be79e12e9d70dc67d864eea2300,delivered,"2017-12-07 21:32:35",1,89.99,9.44,f3ec7fe1b723815ea67103324912e409,"braganca paulista",SP,beleza_saude
+01ba495d945c6a1c5b198bbad63e61c6,delivered,"2018-01-31 11:22:27",1,109.90,25.61,2477493cd0ffd29ef87933e32466fb8e,"rio de janeiro",RJ,cama_mesa_banho
+034733b9cacb3d55bce1e49c422ae3e7,delivered,"2017-03-19 12:41:44",1,99.99,20.00,2ab7fad20e1c4c7747dfc91137b862cf,"sao paulo",SP,moveis_escritorio
+070a62ae87136bfbe6ef6d0e2883cda5,delivered,"2018-06-23 19:34:03",1,299.00,44.37,a1d6418fe32f5acbc6780e5840df0408,cuiaba,MT,cool_stuff
+0572c29de369acbc110ad921d93d01a1,delivered,"2017-09-30 14:48:37",1,59.90,15.15,7289ef64c73bc18f265634e530689474,itapuranga,GO,utilidades_domesticas
+07294ed0ece67bb004a4813c77dfc3e3,delivered,"2018-07-17 20:20:46",1,45.97,19.51,31e2a2013f74538d3ca08b0c24e7e62b,indaial,SC,construcao_ferramentas_construcao
+07156fa55794dec196d72e6d8b07339a,delivered,"2018-08-18 13:32:36",1,120.49,13.14,3b8b040e02598a340cb390713891f895,santos,SP,beleza_saude
+01b241fa1421c8284e8c1029a503360f,delivered,"2017-11-29 23:32:52",1,59.00,17.66,328dd6e3fed7a5e91ed7d9aa558f0bd0,"abelardo luz",SC,ferramentas_jardim
+0132158c30672a8c52997a2492613ec2,delivered,"2017-03-13 23:23:23",1,399.90,13.41,520a88dae0fd97b3230c7d36aea4196b,"rio de janeiro",RJ,perfumaria
+0a280a8b4ce3fd3a61a076492e5d6b00,delivered,"2017-12-26 13:27:01",1,54.90,12.51,e1f9621df240662ea3fa4d3c8c26c161,"sao jose do rio pardo",SP,moveis_decoracao
+055bef2dbc886956379d21a556e11ff9,delivered,"2018-01-10 11:40:26",1,139.90,13.53,b7ec4ff317e1a7bd2c48e86db67105f9,"sao roque",SP,utilidades_domesticas
+01b4dfef1c8848e8c0431ce17f5f72ea,delivered,"2018-08-04 13:58:22",1,25.89,22.98,2683999c7b3dc785684105f447db1f6a,ipora,GO,esporte_lazer
+09d8753e77ffa5e71ba4137166a3b6ad,delivered,"2017-11-05 17:41:50",1,379.00,74.50,9c77ef5c10eb297b09aa326cadd6b4e8,seringueiras,RO,construcao_ferramentas_construcao
+03ddab02775c66c855ad41424ae356e3,delivered,"2018-02-06 17:01:53",1,99.99,19.94,5e809f39163aadeda694b51606b02d49,cambui,MG,informatica_acessorios
+0425635629d7b1e1aefedf34bd15e289,delivered,"2018-08-27 11:16:19",1,44.90,8.47,9f185e9464c467679ef8793bd665b3b1,campinas,SP,cama_mesa_banho
+044496e055fca9c2f17e1309e77a48b6,delivered,"2017-09-13 07:59:23",1,131.00,25.23,407a6773db6e845737d04a6e27e653b4,assis,SP,utilidades_domesticas
+014176e9538672a32d2a9b73bf53a31f,delivered,"2017-12-01 11:01:28",1,139.90,16.74,0fd8ff3aed86ac28b280a2b352cd7689,"ouro fino",MG,brinquedos
+0a32c98faaa09357e357a60d02704a3c,delivered,"2017-12-14 09:36:10",1,45.90,9.34,9c9c09ee9270bcacbcf4adec6aa1452c,osasco,SP,cama_mesa_banho
+074eb2398def4038d7fc4fb8a5aeb0bf,delivered,"2017-12-03 01:35:22",1,143.80,14.68,4fcf56f1cf3d583a0cec41f7f523a852,guarulhos,SP,automotivo
+076ae5516316ecf9f17dc3cc78437eac,delivered,"2018-02-15 19:28:04",1,27.90,16.79,718c0ba297f759cd4b62e7d4f43584b3,salvador,BA,automotivo
+078f6e79012194cd9eb77b10f6753d77,delivered,"2018-08-05 15:07:09",2,69.99,15.59,1b4f9a1919551dbf3bb3d0151557ad73,"belo horizonte",MG,pet_shop
+078f6e79012194cd9eb77b10f6753d77,delivered,"2018-08-05 15:07:09",1,69.99,15.59,1b4f9a1919551dbf3bb3d0151557ad73,"belo horizonte",MG,pet_shop
+04ad6306c963b60d59a354f6cb9a3e13,delivered,"2018-03-19 13:21:27",1,219.00,13.97,c2c785acf52254d060c43d2573f3c5e0,cunha,SP,esporte_lazer
+03286323ba721edf10e38e1abeb159be,delivered,"2018-03-07 19:30:53",1,230.00,18.52,e4a37948479bc5b38ab66ebc6d9e89a5,aracatuba,SP,moveis_decoracao
+011667ae100a333a3051c9a23e3f0283,delivered,"2017-11-29 10:42:47",1,27.99,14.10,1c721d062a04d51d8d3887dca3571cf4,contagem,MG,telefonia
+010fadb12341d8253d920362fc8f7a16,delivered,"2018-02-09 17:28:05",1,39.90,14.10,de15baf007da0ecdb27570fb46fddef9,"santana de parnaiba",SP,malas_acessorios
+09ff9d4a5ba285dcea027de9e7c3adba,delivered,"2017-07-04 10:38:22",1,84.00,12.93,3390b0d3b5cb38937f742d16e3dc343e,boituva,SP,beleza_saude
+075a1f22c075396feebed8c71f5ccdb2,delivered,"2018-01-29 21:35:35",1,169.90,17.44,defe641055e73bd49be86650babb31ae,"sao paulo",SP,esporte_lazer
+0923b9182325b77894f97a1a532c7102,delivered,"2017-10-12 19:42:09",1,228.00,22.09,d11224a9cec2b14dc7aaf43ddcaf4313,curitiba,PR,esporte_lazer
+0786c4c0e6cac26fe4f5c558b232e392,delivered,"2017-08-17 13:19:30",1,62.00,16.06,cf9361b262c970fa55e3ae170ace4c84,aracatuba,SP,cama_mesa_banho
+055eb7e5645d86bd278fc4f419622e8d,delivered,"2017-01-26 13:14:02",1,139.99,16.09,a427a6c44aec3df75fbbf7da7ce3b178,"teofilo otoni",MG,automotivo
+05f18c930e9961675a68af3b18efaf6b,delivered,"2018-08-03 14:06:35",1,29.99,14.51,2e95d6f7cfe39bf5a98e4e6ab34b732f,"belo horizonte",MG,bebes
+08f016204423b6b70f37abfa64ecbc64,delivered,"2017-05-27 01:55:51",1,176.90,19.13,70d124547c506488cd8cab8da1639752,itanhaem,SP,automotivo
+0094d4660e323945f84f5c29eb348aae,delivered,"2018-01-24 22:05:42",1,269.99,39.41,576a1f3bd1b073f5a84b23075a37b90e,papanduva,SC,esporte_lazer
+05cb96d379b1a3df48333ecaa572bf26,delivered,"2018-08-22 13:49:40",1,55.90,8.55,48988315c344c6964a309c67916e250e,"praia grande",SP,construcao_ferramentas_construcao
+072d46cbc49c2ee26ddde8f25d22f617,delivered,"2017-09-12 21:58:21",1,129.00,36.98,bd32064dc20647a566342828eded6fd6,hortolandia,SP,ferramentas_jardim
+00337fe25a3780b3424d9ad7c5a4b35e,delivered,"2017-09-25 17:39:29",1,59.90,9.94,3c857a6f7828bfb70fb712e2393cfd1b,"sao paulo",SP,cama_mesa_banho
+01dfa7b5bb8dcd546273e480c27043bc,delivered,"2018-04-27 10:01:33",1,51.40,14.59,ea94f7a5177a14fde12ff625b03dcd7a,"coronel martins",SC,perfumaria
+028f5779c98e7df5dc803824bdaae40b,delivered,"2017-10-30 10:44:09",1,74.90,25.04,b07770dba1794e80044414e50db25d32,"sao jose dos campos",SP,ferramentas_jardim
+04f2e46bdb0ab9fb67a417100fb3ca71,delivered,"2017-10-06 00:03:50",1,37.50,17.60,8070c6ae2ed8b9f41c812cc31be08ad5,"rio de janeiro",RJ,moveis_decoracao
+068d6b1cc2388cb0c5dcff8815760818,delivered,"2018-07-16 13:14:48",1,15.90,15.23,5885c1e845a8398976fd1da05de50463,"campo grande",MS,utilidades_domesticas
+07f6c3baf9ac86865b60f640c4f923c6,delivered,"2018-03-02 17:47:40",1,34.30,15.10,14843983d4a159080f6afe4b7f346e7c,niteroi,RJ,fashion_bolsas_e_acessorios
+01af7745a283aeb0f0754495c4b51ac7,delivered,"2018-02-28 13:28:49",1,465.00,34.69,436da367462528f45b3f6a919ae08b9b,goiania,GO,agro_industria_e_comercio
+02605c218285d02df75a255f13396f1e,delivered,"2017-01-31 17:43:09",1,34.99,24.84,12886ac2b88df7aa159e84b19b58a414,timbauba,PE,telefonia
+0181409c6498f79e161dde79c2a7dc59,delivered,"2018-08-01 15:05:14",1,43.90,18.41,747c1b1b035efbd0ccfc9e704382f6a1,"rio de janeiro",RJ,esporte_lazer
+008819c6d5f6da6fa5cd9d50ca927cf4,delivered,"2018-08-04 21:40:35",1,55.00,7.65,f3591ae7686317e84ebbf646bedf3e24,"sao paulo",SP,relogios_presentes
+03477f5f6bd5656e0e847d3a17e67efa,delivered,"2018-04-13 14:44:50",1,45.00,22.06,9d3f764f542dbd2d48bdd7f447261886,"rio de janeiro",RJ,esporte_lazer
+03d9d682de9c41158e00e17ee26d9070,delivered,"2018-08-11 01:10:24",1,199.90,10.53,59683b9b04171ba51cf17632a8e8a9ce,"rio branco do sul",PR,esporte_lazer
+010c995323bc17d8156fbe2c37fed63e,delivered,"2017-03-25 19:18:00",1,42.00,14.12,29bf728e7c1b9d7b19f9f617f56c5349,guapiacu,SP,eletronicos
+033be53bbe3f76953bada81a6a40d3b6,delivered,"2017-11-14 11:10:14",1,159.00,27.43,abd040213a6fa647e62a971f7a59de6c,ubatuba,SP,eletrodomesticos_2
+0775e96080c552251cd76472d32e0c83,delivered,"2017-09-06 01:29:21",1,59.90,12.55,3a1702d4226eed2058871760d94c99a2,"sao paulo",SP,esporte_lazer
+0810ae0fa88d7880bf3d2fa5fa172f60,delivered,"2018-01-21 20:43:26",1,159.00,18.36,53483554cde88b1803f9df736ed2252d,"trajano de moraes",RJ,cama_mesa_banho
+0a8c76aaf89178fd0f7655214a6b5223,delivered,"2017-11-22 09:00:02",1,60.00,14.17,9126d839ce08dd0b29b02d13dac33b14,curitiba,PR,esporte_lazer
+00946f674d880be1f188abc10ad7cf46,delivered,"2017-12-09 19:11:22",2,99.90,14.35,1d74273c053909be057f50f65b48522f,osasco,SP,pet_shop
+00c842d0ae6462afc1d38fc055b02c75,delivered,"2017-11-08 17:36:48",1,59.90,17.67,9065112d8c6b59afef09c2fc67c5025e,"rio de janeiro",RJ,ferramentas_jardim
+010efe60bdadc9261d1902f3c1dda5f3,delivered,"2018-06-07 16:46:09",1,110.00,18.65,ef6f8fd740ae1fe88a80a321306bac50,"entre rios de minas",MG,informatica_acessorios
+08a5a57f90304e3e736623cdd8eb0166,delivered,"2018-06-05 10:26:59",1,49.90,17.26,9fdcbc70784e835736b2fc6034707c18,diadema,SP,ferramentas_jardim
+0921c97280957af14f02d430cac48a5c,delivered,"2017-09-27 12:57:31",1,109.00,21.56,3fedde6a647a5e0894c004f7b1526369,teresina,PI,eletronicos
+03fa3f4dec4b3647d00532079f723fec,delivered,"2018-02-26 14:18:54",1,144.41,17.45,10867a902e32dd54061b2cda9c55b0b6,"tres coracoes",MG,informatica_acessorios
+0480beb27028f701542a144a9882a0f4,delivered,"2017-08-29 12:27:04",1,169.99,15.94,05821b648f491ae7a04b5038de685585,"sao gabriel da palha",ES,telefonia
+08158c9f50214fc5872aba47814160e7,delivered,"2017-03-15 14:37:37",1,219.90,89.87,7630fbd37e0acf91129ec3f07deb81ea,"bento goncalves",RS,informatica_acessorios
+08432abcf785878edf1221a0611960ea,delivered,"2017-01-26 20:37:39",1,29.99,17.19,c29fa3544a4e3c96964055e4c1a45138,"porto alegre",RS,esporte_lazer
+04287a84357d7a29361c0948ee9bb4b4,delivered,"2018-06-24 17:55:27",1,42.97,23.10,e7928873aa29a8b16ac777ce228c92cb,betim,MG,construcao_ferramentas_construcao
+0229bc966620f05d9d8fc29c704aa6ff,delivered,"2018-07-21 19:10:05",1,45.97,13.90,08de67bdeb6f90e74f025279510dbca2,poa,SP,construcao_ferramentas_construcao
+03dce1563339e3dddb4cff9acda06d1a,delivered,"2018-02-23 18:54:33",1,169.99,15.95,fd6114e7642803497bc0c827fe847f64,"belo horizonte",MG,automotivo
+01b2dd042de98a15b6a9a141bf71c344,delivered,"2018-03-11 17:17:41",1,79.90,15.41,76b656dd5912b7792c709003c19c6d32,"assis chateaubriand",PR,utilidades_domesticas
+0a6e242b5cf18e140304453da637866b,delivered,"2017-12-10 10:15:54",1,32.00,25.63,4f36b8f2e592e796ecf4c62f299b7a66,"dom eliseu",PA,fashion_bolsas_e_acessorios
+08733fad8b29896d4920d381cd3f7cf1,delivered,"2018-01-20 13:23:02",1,36.90,33.24,803f32a3dc54fccf006d57d5f2df9b2b,"sao luis",MA,informatica_acessorios
+066f62cf2a2ba7b1d0012bf6d4f5f0b3,delivered,"2018-06-22 19:47:47",1,27.90,18.30,b40f6064ebe740442578721fd3f0e91d,"porto alegre",RS,automotivo
+02725851051698269253f0823e7824b6,delivered,"2017-09-04 21:54:22",1,18.90,7.78,448f663622338f4cb25c75f16aa9ef95,osasco,SP,perfumaria
+09903d25ea3d162aeb40057420caa5bb,delivered,"2017-11-24 13:26:15",1,95.00,30.20,e6bce3bae4ce9bba358e56e51d9e005a,fortaleza,CE,relogios_presentes
+08ab4cd4d921b31bd7719eec989aee97,delivered,"2018-02-24 18:22:14",1,324.50,61.18,8194a6cea93c5c653e7956f0b962b5f7,"sao paulo",SP,ferramentas_jardim
+090c8122737bb94ca7fcbbf412be42d0,delivered,"2018-02-05 00:38:46",1,119.90,14.59,737adc1728fcd66b6e66cbe336ab0f9c,aruja,SP,brinquedos
+09e78337fade609c785bdc87f287a535,delivered,"2018-03-31 11:09:58",1,34.30,18.23,07945f8606e69cb0e43700b586524050,varginha,MG,fashion_bolsas_e_acessorios
+087b9476284aab4d762f05d8c0181aab,delivered,"2018-08-12 20:52:56",1,100.00,53.05,27bbdb1c8c1324bfb03ad56475bbfb83,"cunha pora",SC,bebes
+08db644c231a8d55a618af8c9f1280f0,delivered,"2018-08-15 16:55:14",1,22.99,12.82,938638b4e8e194db5e20e3deb15a975f,"sao paulo",SP,cama_mesa_banho
+0a178d660889f4e9ef1087483fd6ce9d,delivered,"2017-03-23 16:34:16",1,29.99,10.96,71f5d6c0cf885d0b2b52836a4c469bc3,"sao bernardo do campo",SP,moveis_decoracao
+090e9f5faaeef6a858eb1663e67c0838,delivered,"2017-02-04 16:31:24",1,176.90,18.53,8ef11e4f3a4cd4c99e6d177b52f6703e,bauru,SP,automotivo
+01c2c8708930c4fb8ed278dfe7ec93c7,delivered,"2017-11-26 20:19:15",1,239.99,17.44,c81989ee0fd7cd1cfb866a27f8b796b1,"balneario camboriu",SC,informatica_acessorios
+032d1a95f9e146c92cf349805c5e1293,delivered,"2018-07-26 19:35:13",1,196.80,13.68,e0468285c330baa856e1ce75f8c55a37,"santa isabel",SP,moveis_decoracao
+039681a3b797611f717a3232e87f60ef,delivered,"2017-12-01 09:10:28",1,66.50,18.71,745c617eae511cb90924075d841e7b95,"campo grande",MS,papelaria
+02bd584dedf7373cb07b6540cadf9a76,delivered,"2018-08-04 21:43:05",1,54.00,23.18,1b347d3fb70074212eea755ab9adf0df,goiania,GO,beleza_saude
+05c60320bb28437325f2d6d67467d93c,delivered,"2017-11-28 16:07:15",1,229.00,106.31,e05757dc57fc38f5156c82e9e4444f8f,"rio de janeiro",RJ,moveis_cozinha_area_de_servico_jantar_e_jardim
+08a9634db941b72179ed30feeaac2541,delivered,"2017-02-27 15:07:11",1,42.00,11.73,925384b320baf4ebc25693e871529794,"sao paulo",SP,eletronicos
+00a174dbf11967d260033fa6ab711493,delivered,"2017-11-27 10:29:23",1,249.90,41.53,898106ec3d6efd802c031b7e7bbcc1fb,"barra mansa",RJ,moveis_decoracao
+098a986ddd350e605574040b04554267,delivered,"2018-01-10 13:21:34",1,259.90,35.62,7f08c03efa1d0b682c4cc4dc4d5afe56,"feira de santana",BA,brinquedos
+057cb6913750cc04b72dbeb174afb208,delivered,"2018-08-18 09:08:48",1,42.89,13.60,5eb351044bd6b55c52e33510a8529bc3,"sao paulo",SP,brinquedos
+0a2a2670426b66ba24372c7d03da2ca7,delivered,"2017-11-29 18:50:57",1,32.90,16.79,1cace92677005980e761908bb1d4c43b,divinopolis,MG,utilidades_domesticas
+07efb6b65a21feb31a7567eb0dbd2476,delivered,"2017-07-13 09:45:31",1,56.99,21.20,b97240a478be2e61d5bd467d51eaff2c,"sao luis",MA,perfumaria
+089842dfdfa1f3826df7d96896c49653,delivered,"2017-12-12 13:21:01",1,199.99,16.15,ca1df6733ab15682f6307b55ee280634,ituiutaba,MG,automotivo
+0a2ea907b178650afcfcab07e55b70f6,delivered,"2018-04-11 15:36:32",1,53.90,21.35,0dc1fdfbb056ae8f79c53bfe3f2bb173,"porto alegre",RS,ferramentas_jardim
+0341b60065c49221a27293793f11b117,delivered,"2018-04-22 14:26:17",1,102.90,22.43,98af3235f3dc55bc74cb8932c64b3523,salvador,BA,relogios_presentes
+04730e3327a051a939ae815e14e482e1,delivered,"2017-11-24 21:44:07",1,599.00,17.94,3e0ec51549acef5abeb76a89812e834c,marica,RJ,relogios_presentes
+068b0c2c80a022b71db91e7f44f5917a,delivered,"2017-03-03 19:15:35",1,159.99,67.82,ec0779db0eb278ebead59ea3fd0acfb1,"rio de janeiro",RJ,utilidades_domesticas
+07d2babcd3c3d273aee2781512cc5904,delivered,"2017-12-20 23:34:29",1,69.90,18.38,62e6cf2a8a490d522f97090b316745fa,"presidente prudente",SP,artigos_de_natal
+065f2124da64e6bddb1120142f2ad73a,delivered,"2018-04-05 10:17:48",1,517.99,107.87,ac38c74aeb019552b01767cd6e3dd5ea,teresina,PI,informatica_acessorios
+04db86e3493b3724ac4bd3c9a397e23c,delivered,"2017-08-28 12:12:38",3,28.90,11.85,28a1eefd99d5c12b18c9e601df9e811f,"sao jose do rio preto",SP,cama_mesa_banho
+04db86e3493b3724ac4bd3c9a397e23c,delivered,"2017-08-28 12:12:38",2,28.90,11.85,28a1eefd99d5c12b18c9e601df9e811f,"sao jose do rio preto",SP,cama_mesa_banho
+04db86e3493b3724ac4bd3c9a397e23c,delivered,"2017-08-28 12:12:38",1,28.90,11.85,28a1eefd99d5c12b18c9e601df9e811f,"sao jose do rio preto",SP,cama_mesa_banho
+03c765107c8fc34c68a82bbd6c686856,delivered,"2017-04-09 20:15:45",1,112.00,14.95,1443b4d9d053e73721c7ae1f5afe5f69,"paraiba do sul",RJ,ferramentas_jardim
+00d85bfe0e28c91b69d0fe1f29255a31,delivered,"2018-05-09 10:52:37",1,189.90,13.77,b218733357b8317b5738bf9fe3c77b07,barueri,SP,moveis_decoracao
+074a6843b445107d87cbfaa88e2e642f,delivered,"2018-07-22 14:13:44",1,28.90,12.86,39e5c3959933167d14a989edd3b125a1,valparaiso,SP,utilidades_domesticas
+01c0514b1f2a7375948323b959cc5682,delivered,"2017-07-25 20:38:52",1,15.90,16.79,165da6d1832da52e2e9de79d562975b1,caetite,BA,cama_mesa_banho
+037ce5266460af220f19d497b130e737,delivered,"2018-07-27 09:25:33",1,110.32,8.03,4985c6f86aaf1460d9b6fdc74465a5a5,campinas,SP,beleza_saude
+0a1e9a535a370a7613939cdf2196c089,delivered,"2018-05-03 21:15:47",1,12.49,13.47,90055272cfcd6e5513388ee9d98e8da8,tocantins,MG,ferramentas_jardim
+071be1c98f3a6f467d8e472d94350db8,delivered,"2018-08-07 01:19:24",1,199.90,50.36,df69205330ca51a4f5312b0ac01918f3,pitangui,MG,papelaria
+0a68b93a3fda1e48b30171c8db35b938,delivered,"2018-05-13 09:52:51",1,330.99,50.18,9d73d8f25f88429a758525f465ca627d,salvador,BA,utilidades_domesticas
+057134090fb19405548e54bbcf377f59,delivered,"2017-07-06 00:02:22",1,160.00,26.40,08056efaf8c9775d8e5472281e9001b8,custodia,PE,telefonia
+0307d42d9c781d32f86cdf1fa5c8670b,delivered,"2017-03-16 10:03:18",1,80.00,9.57,786df84733884f34d941092d794dcee7,"rio de janeiro",RJ,cool_stuff
+02fab07a655ce404330d65b508f32d9e,delivered,"2017-05-19 14:41:31",1,122.99,164.98,d2b5dbb06b988b0d6d95c772f1d6dbad,serranopolis,GO,automotivo
+03e533f76e0f8827796f3d0a45c61dc0,delivered,"2018-04-01 19:53:37",1,18.90,13.47,c82e52cd65104e9b85f0eb9e1ecd886e,guaruja,SP,eletronicos
+066bb47ddf11dd2a74faed2b3d4d53ea,delivered,"2017-04-22 20:30:16",1,230.00,18.61,628c378c96b96728dff8f63d112bbd27,vitoria,ES,beleza_saude
+01d5897e2c8a23b37ec65e0e72fbe956,delivered,"2018-04-06 11:45:09",1,52.00,15.21,4f0f7bcd320ea05f9af566b80f092095,uberaba,MG,eletronicos
+04ac671da9c58d9111811d06df6d2513,delivered,"2018-04-22 19:30:11",1,53.90,13.46,33d32e24685b7eb8a64f475c476af5e8,"sao paulo",SP,ferramentas_jardim
+056a1317ffaefaa2dff2d9ecb54fc7bc,delivered,"2018-02-22 15:08:29",1,47.50,20.84,aa819d3931d5810f7310bc3e322d52c0,vinhedo,SP,bebes
+091ac0791556275533697b36e2b00ff4,delivered,"2017-01-26 14:29:25",3,35.00,20.43,c0701622a849e0f0e05461f9c2c427f0,"sao roque",SP,bebes
+091ac0791556275533697b36e2b00ff4,delivered,"2017-01-26 14:29:25",2,35.00,20.43,c0701622a849e0f0e05461f9c2c427f0,"sao roque",SP,bebes
+091ac0791556275533697b36e2b00ff4,delivered,"2017-01-26 14:29:25",1,35.00,20.43,c0701622a849e0f0e05461f9c2c427f0,"sao roque",SP,bebes
+0662642f8ec31225fd369ca4026cb610,delivered,"2017-07-22 19:21:05",1,56.99,16.84,09e359f12a226bb72603eef57008640a,"candido sales",BA,perfumaria
+02671152ed141efc95384bdd230bc544,delivered,"2017-11-26 21:33:25",1,46.40,16.11,0417c5c4535764e979a11b19edfef588,"patos de minas",MG,beleza_saude
+0103878b7ed86b6ec873cfae01379472,delivered,"2018-08-16 00:03:16",1,229.99,35.37,f93b9c409efa7e30bf05a7b528197400,"bonfim paulista",SP,cama_mesa_banho
+05cd95d42f28b378b5abde39c13473df,delivered,"2018-02-11 18:56:51",1,20.49,14.10,2c83a7adbd3c147d4fa3074a68dd2fa6,brasilia,DF,telefonia
+08273b57741a2ee2f20725323393b0a2,delivered,"2018-04-08 21:10:37",1,219.90,32.93,609696fd8317f51ea66bedeb21d71966,"sao paulo",SP,utilidades_domesticas
+09e74688e8059c85519cce1489af2e5c,delivered,"2017-04-01 12:02:13",1,184.90,13.87,cd37af667f322ebc0f8d084f0ad72c5c,guarulhos,SP,papelaria
+081bfb811c30ac2ba75d0013a7fc1d65,delivered,"2017-07-14 14:35:26",1,89.99,15.38,8f730d34613744f02c599cc33314c2f2,"nova friburgo",RJ,beleza_saude
+03515a836bb855b03f7df9dee520a8fc,delivered,"2018-01-19 13:24:38",1,89.99,16.39,159306b86e782097be9a4e29e3d294d3,"palmares do sul",RS,beleza_saude
+01614e3e58906ab6c7e2f27e9b349f1a,delivered,"2017-10-02 20:49:29",1,52.90,9.09,6c85f456bb81ba219f67b16c1e9f5bcb,santos,SP,utilidades_domesticas
+00cb9736c0b43d6c1e2fbb2b88e69f6a,delivered,"2018-01-29 10:23:47",1,99.90,26.84,d53adc63203c98ec017241bb7571b429,camaragibe,PE,automotivo
+012a238ab54294a3b365812ccc82b135,delivered,"2017-09-07 18:21:44",3,45.90,12.71,b1079e3544bf2cf3786e52f5f0220738,campinas,SP,moveis_decoracao
+012a238ab54294a3b365812ccc82b135,delivered,"2017-09-07 18:21:44",2,45.90,12.71,b1079e3544bf2cf3786e52f5f0220738,campinas,SP,moveis_decoracao
+05646cef8f5791776e224b7967607b4f,delivered,"2018-04-15 16:50:27",1,22.14,23.28,a925c3e5df82fdc6082f1383d2834998,ladainha,MG,eletroportateis
+0a8c0b59c2efaacc405838782a56c156,delivered,"2017-07-28 22:17:19",1,100.00,13.72,cb18886b90f05982e944d6c717c2e9dc,"sao paulo",SP,papelaria
+08fe21124b36efe247030b7939603f1b,delivered,"2018-05-04 11:07:13",1,19.90,7.39,43c783f99323669984a2e82bb6509030,salto,SP,bebes
+084ac8d010dca0cb81b1bd4f375a047e,delivered,"2018-02-13 14:37:04",4,59.00,16.17,7e1681f9bb31800364869a2cdbe289db,"rio de janeiro",RJ,moveis_decoracao
+084ac8d010dca0cb81b1bd4f375a047e,delivered,"2018-02-13 14:37:04",3,59.00,16.17,7e1681f9bb31800364869a2cdbe289db,"rio de janeiro",RJ,moveis_decoracao
+084ac8d010dca0cb81b1bd4f375a047e,delivered,"2018-02-13 14:37:04",2,59.00,16.17,7e1681f9bb31800364869a2cdbe289db,"rio de janeiro",RJ,moveis_decoracao
+084ac8d010dca0cb81b1bd4f375a047e,delivered,"2018-02-13 14:37:04",1,59.00,16.17,7e1681f9bb31800364869a2cdbe289db,"rio de janeiro",RJ,moveis_decoracao
+01c95de6d0852189b4d6b6d32a3c8e0c,delivered,"2017-08-03 23:13:48",1,19.99,7.78,0f2489905219a85efa84d4e6f873367e,barueri,SP,telefonia
+0359008adff4c1def5a09bb92f7a5aa8,delivered,"2018-03-15 13:17:11",1,239.99,70.54,671446536e718375a0d10d2af3562788,"capela do alto",SP,moveis_escritorio
+072b97d5244a16a4573ad547ea7d15b4,delivered,"2018-04-22 20:07:53",1,49.99,23.07,2530578c7db988c97b4afd8a3d44cfd2,taubate,SP,utilidades_domesticas
+0152de20f6e09fb1133847df8babd490,delivered,"2018-08-07 22:42:13",1,211.05,14.14,a984dc73180e58d6b3520c7e32dd33c9,"sao paulo",SP,telefonia
+06b2c7035561ef12b16045ef4bf459e2,delivered,"2017-07-05 07:54:14",1,52.90,15.12,630331e73a79ae9a2ba821bd326ea298,forquilhinha,SC,utilidades_domesticas
+09b748b3799286e3df820f2d5528abbc,delivered,"2017-05-11 17:15:48",1,249.00,25.12,5f5fdb9bc306b91204388b0b8da5ed6c,"sao paulo",SP,informatica_acessorios
+04210d64e3bdb5a0cd44eb156294991e,delivered,"2017-08-04 11:05:40",3,66.00,21.26,a24b992eef004eb002488fce9e3be44e,"joao pessoa",PB,moveis_decoracao
+04210d64e3bdb5a0cd44eb156294991e,delivered,"2017-08-04 11:05:40",2,66.00,21.26,a24b992eef004eb002488fce9e3be44e,"joao pessoa",PB,moveis_decoracao
+04210d64e3bdb5a0cd44eb156294991e,delivered,"2017-08-04 11:05:40",1,66.00,21.26,a24b992eef004eb002488fce9e3be44e,"joao pessoa",PB,moveis_decoracao
+030f7abd700a4ceae9a8c4cff4b3dc95,delivered,"2017-10-18 18:07:13",1,399.99,19.05,6b55f7157c72d5b59efdcce5669d1c62,indaiatuba,SP,automotivo
+032b42b17fe9daa676ba9447f3dbbd0a,delivered,"2018-08-06 22:30:04",1,49.00,13.00,91f75e89e981ef7304d0c1fb35e503b6,"sao paulo",SP,relogios_presentes
+0373227125997244e6f59bd76e717abf,delivered,"2018-08-10 15:26:47",1,90.00,17.76,d77d246d1ed9af082bde1ff40827675f,"sao vicente",SP,artigos_de_festas
+02014f2495eef0e869616829d481d743,delivered,"2018-08-22 10:53:16",1,1240.00,102.63,46d2e80a1ca0ee7a62db0ab302e8b4b7,uberaba,MG,beleza_saude
+0755fe651d86dd2feb3c6fff952d81e8,delivered,"2018-07-19 18:01:16",1,129.99,19.01,177046a5910ce6dcbebb14997a36fb18,"tres lagoas",MS,alimentos
+092dd56170a9fa63acf80b11ef09f095,delivered,"2018-08-21 22:02:04",1,55.90,7.65,e922cef65c84977f14c662eb2ab386ae,"sao paulo",SP,construcao_ferramentas_construcao
+0132451f29a10b66a5cf1bacc85f9afe,delivered,"2017-11-08 17:08:56",1,89.90,17.88,aaff146bd210808c7d004a05966472a7,"sao goncalo",RJ,cama_mesa_banho
+0334c2700a7e8ac0f3efeb36b4a91e68,delivered,"2017-09-06 22:41:34",1,55.00,16.15,36c2f8a28196fc5987d669d8e043178a,gravatai,RS,brinquedos
+036ff362f1e7465c0ecad8f54b2e6c06,delivered,"2017-12-22 15:26:51",1,179.00,15.00,81ede855f58f99b76014d66d161e7a23,"sao paulo",SP,esporte_lazer
+0a7af36dc9b46e0920a68a9e2ee2198e,delivered,"2018-01-11 20:21:08",1,73.50,25.06,0204f3da94dadaf3fa21305413e02d63,altos,PI,bebes
+0919371859b3150228068cde3b07c122,delivered,"2018-06-04 20:59:42",1,109.00,39.71,1bcb0d37872e0be7a8dd956b475523dd,londrina,PR,esporte_lazer
+0580cfd05da4901cede805697f39a632,delivered,"2018-03-10 16:31:22",1,59.90,34.19,bc5d56db41d085a187b0e6e1dfbfbb4d,"santo andre",SP,pet_shop
+0a59027d2270c523a10d1c29e6c53a71,delivered,"2017-02-06 15:02:59",1,55.50,17.13,319b9cc9f7adaf36ce7835621c30248c,itapira,SP,cama_mesa_banho
+0081ce648af7d6a7bac2a93b6035d1e3,delivered,"2017-11-08 13:38:11",1,99.90,17.95,83ae47dedb34563d71d7a406f282d2eb,"santa cruz do sul",RS,cama_mesa_banho
+03c8468d3001db38cadd59ac670341cc,delivered,"2018-07-22 16:21:23",1,24.53,15.27,653be8468290908dd1c11327eb9dd8a7,vitoria,ES,esporte_lazer
+075434afaadfb0809ecf3f095a372340,delivered,"2017-11-24 11:05:50",1,42.99,9.34,7fffeaabaebb943851910c8d04210e00,"sao paulo",SP,cama_mesa_banho
+019d444bd00f1ccb4643de466f9a1525,delivered,"2018-03-26 21:51:15",1,138.00,29.23,bcec9b9aa5e994638f1eb6c2e5f449aa,fortaleza,CE,industria_comercio_e_negocios
+051d564ccb0a1e50070ac26704a2ba72,delivered,"2018-08-23 23:05:07",1,585.00,37.86,1e887ea4fea3832176079f70db143f08,"sao paulo",SP,beleza_saude
+036f684797c77d9beffa596570e198bd,delivered,"2017-12-11 12:48:03",1,32.00,14.10,582413ee5c9cf48218666c6fd967a221,"porto alegre",RS,fashion_bolsas_e_acessorios
+0a9578b7213cdc97d31f2e5b5a359bdf,delivered,"2018-05-01 18:47:44",1,60.00,22.13,b525e356a742ac8d016275a217de225b,paranagua,PR,consoles_games
+0a327f9c209a8317bacc1f86dda65f52,delivered,"2018-07-31 12:54:10",1,49.90,8.51,6cc728d3c22ad303f53b4a3bba9e8248,"sao paulo",SP,bebes
+098a083175759c53525b6288a6e46119,delivered,"2018-03-20 11:24:34",1,17.99,8.29,9d34aa833ed346023947cea5264ba747,"sao paulo",SP,eletronicos
+071251fe3b3493294536f03737a8a679,delivered,"2017-10-26 12:26:44",2,12.49,15.10,2a9671898590b884d3b740014991a33d,campinas,SP,ferramentas_jardim
+071251fe3b3493294536f03737a8a679,delivered,"2017-10-26 12:26:44",1,12.49,15.10,2a9671898590b884d3b740014991a33d,campinas,SP,ferramentas_jardim
+039ec885e36627ae6353cfd42a41c5da,delivered,"2018-02-22 12:45:26",1,100.00,25.25,9c36eedc9de64614cf76d7212fe1c919,salvador,BA,moveis_decoracao
+032de52b21013e176ee997c8f210dd66,delivered,"2017-12-07 09:32:16",1,50.00,15.10,3648f9e5f51f679ed24deff1f031a093,erechim,RS,bebes
+042e14b2dcf81a8468a49c14d28036c9,delivered,"2018-03-07 21:08:18",2,53.90,14.47,a9e7ef3d62f583d305fccfcc632f45df,"sao paulo",SP,ferramentas_jardim
+042e14b2dcf81a8468a49c14d28036c9,delivered,"2018-03-07 21:08:18",1,53.90,14.47,a9e7ef3d62f583d305fccfcc632f45df,"sao paulo",SP,ferramentas_jardim
+08d862895d238cb8405dffe9b981df25,delivered,"2018-06-01 19:57:06",1,105.00,23.31,7f77e7790a5b56e40a0ba156506a517c,"volta redonda",RJ,moveis_decoracao
+098e78dea9fc1a1e1e49c220f27dcea4,delivered,"2018-06-16 08:33:44",2,112.94,45.56,afff0a82d666cefe84a5bbafc923f8cc,belem,PA,moveis_escritorio
+07ac486a7e139e73d66011849fa5779d,delivered,"2018-07-28 15:34:10",1,44.90,18.41,74084085261435e53305c2b031007d88,contagem,MG,cama_mesa_banho
+05147da86ae779803eaa2a5480010af9,delivered,"2018-06-09 01:44:40",1,9.90,7.39,eec986cd55c7e9216de6c9cbe49979d3,osasco,SP,utilidades_domesticas
+00f33ee62c15223679d3550e751c37cd,delivered,"2017-11-25 16:17:29",1,39.50,15.11,7d70830062fb69cd2b3f095aa6ad8fd0,brasilia,DF,cama_mesa_banho
+04e16f3c151ad9fb3100eda6ac3a61b7,delivered,"2017-04-04 18:01:45",1,269.00,17.09,d4c01fb33a50efe02b5f7ed95f566389,guaxupe,MG,esporte_lazer
+0013503b13da1eac686219390b7d641b,delivered,"2017-12-05 23:40:59",1,119.90,17.32,1544f85dff3797491b60f2a5241d14c1,osasco,SP,moveis_decoracao
+013bc5ce14f856d31efc8bebdc3a278f,delivered,"2017-02-06 19:12:50",1,23.89,8.72,511ac552669ae0bea0aa5e724f69f28d,"sao paulo",SP,beleza_saude
+0989631de28d3313632d2c5f34a71f57,delivered,"2017-08-01 20:25:36",2,29.90,9.94,b777081ff33037f313eb83b79ca3c19b,"sao paulo",SP,brinquedos
+0989631de28d3313632d2c5f34a71f57,delivered,"2017-08-01 20:25:36",1,29.90,9.94,b777081ff33037f313eb83b79ca3c19b,"sao paulo",SP,brinquedos
+02852b112ad108b3d2b3d4ee198d84a8,delivered,"2017-11-25 11:58:17",1,69.90,50.15,9a855ffadc7ac38bd30515d077c31fbb,salvador,BA,cama_mesa_banho
+017499de14d22ef9e9a83ca54727480e,delivered,"2017-07-11 15:58:41",1,71.00,10.70,da42590d5fb158dedc2996e0cdf95a58,curitibanos,SC,utilidades_domesticas
+0198c71148c2e08c7c52b860f640fa4e,delivered,"2018-05-08 06:34:07",1,148.00,15.13,482441ea6a06b1f72fe9784756c0ea75,"sao paulo",SP,esporte_lazer
+0a82501b7148667eaff8dc8811a58f06,delivered,"2017-10-20 20:46:27",1,119.90,21.68,bbfdfbd3af995f06a0da9d30e99fae15,"sao paulo",SP,esporte_lazer
+0712d5a2573948df98ba556ab362ef06,delivered,"2018-08-22 16:52:17",1,104.00,18.83,79066fb583868e4fdd17fc83a96db5e8,"chapada do norte",MG,relogios_presentes
+0a082979e13de340740a9883be061fcf,delivered,"2017-11-19 08:43:10",1,169.90,17.63,0d516ca029d6a28d5cfddd80b27a26dc,"rio de janeiro",RJ,informatica_acessorios
+016c6bb57a9de6b4e8f938fa6dde61b3,delivered,"2017-11-27 09:27:08",1,129.90,16.67,804eb66464db178ab95f5f4ced1f4a9a,"frederico westphalen",RS,papelaria
+0136390286be8a34efdc801ed150568f,delivered,"2017-07-16 12:26:05",2,3.49,16.79,4e65032f1f574189fb793bac5a867bbc,"sao caetano do sul",SP,automotivo
+0136390286be8a34efdc801ed150568f,delivered,"2017-07-16 12:26:05",1,3.49,16.79,4e65032f1f574189fb793bac5a867bbc,"sao caetano do sul",SP,automotivo
+00c47fefb9a49baec12ab3654d7f548e,delivered,"2017-12-06 00:08:49",1,199.00,67.69,c555d42202667b1e09e50e7667b6a663,macapa,AP,automotivo
+0a6c8aa5c12b86c6f96308839eb7417b,delivered,"2018-02-27 23:55:01",2,47.70,15.10,a757d6fab4dc255079371d4673dcfac7,"sao paulo",SP,papelaria
+0a6c8aa5c12b86c6f96308839eb7417b,delivered,"2018-02-27 23:55:01",1,47.70,15.10,a757d6fab4dc255079371d4673dcfac7,"sao paulo",SP,papelaria
+099a55045696dde09f58f62e8e82a542,delivered,"2018-05-27 18:29:11",1,169.00,22.89,d06273369ff5483c3f75f49d621eccbe,alagoinhas,BA,utilidades_domesticas
+053996f442ec9eb8666d97d3b911a15c,delivered,"2017-07-30 15:28:27",1,28.99,14.10,66a1f64b5e311487845a8884dfb803d4,brasilia,DF,utilidades_domesticas
+045d2b8e16b8512db26e4d3d1a3e5198,delivered,"2018-05-15 16:20:48",1,34.99,12.79,40531f4f22cbbc7e1b43af10f140697b,franca,SP,informatica_acessorios
+01882618ede11253381513166b49429e,delivered,"2018-06-24 10:53:21",1,29.90,18.31,ad0a5744b9ef9ec052eb092d894edab1,"antonio carlos",MG,eletrodomesticos
+06d991e11738ba4a916a39cafdc75bff,delivered,"2018-02-28 12:07:29",1,535.90,37.55,75401aaff51443612bab3796255b1d82,cuiaba,MT,beleza_saude
+0930362b6f24dc06ace9869ac3d05a72,delivered,"2017-11-24 10:16:53",1,98.90,14.09,a755962e94b9e839b75ea07b3bc8b46c,"vargem grande paulista",SP,esporte_lazer
+0514e4dbba025db4265c73bfb7371261,delivered,"2018-04-11 19:29:01",1,37.00,22.06,b2a3befd6bbdb910fdebc1622aedf626,"rio de janeiro",RJ,utilidades_domesticas
+0573f0fe44a09808d06e716ae1a478ed,delivered,"2018-06-23 16:55:16",1,118.89,18.63,cb957f961fd2d8502b97aaeee4dfc5f3,"belo horizonte",MG,construcao_ferramentas_construcao
+0438fc3e115633e11a93c878a1591016,delivered,"2018-08-11 20:58:44",1,249.00,15.22,1acfddcc366d45e07b84eedc46282cdc,andorinha,BA,telefonia
+00042b26cf59d7ce69dfabb4e55b4fd9,delivered,"2017-02-04 13:57:51",1,199.90,18.14,64b576fb70d441e8f1b2d7d446e483c5,"varzea paulista",SP,ferramentas_jardim
+0098dbda25722a3f019fe252a0cd10b3,delivered,"2017-09-19 18:05:34",1,143.54,21.49,8c81d87b1a876ac44f968c7f112501f5,"sao joao d'alianca",GO,cama_mesa_banho
+01b6d15407d425529cbf0ec96258cb84,delivered,"2018-03-12 21:47:09",1,29.99,12.79,88416d14ecec06185dcb5a24a1258c14,rancharia,SP,moveis_decoracao
+04093e1c2379ed67d202eb2914ded68f,delivered,"2018-05-04 23:20:54",1,98.81,13.81,1041984947244b4e40b8582d864190b2,santos,SP,informatica_acessorios
+04b7bd5687bbcc2087d9af68fe7302b3,delivered,"2018-03-24 03:39:41",1,76.89,15.39,fd91c7c081aee2cfbc2571043f08946c,uberlandia,MG,malas_acessorios
+00faa6afcde74aaa630e1d2fda2bb0f7,delivered,"2018-08-01 13:24:27",1,22.50,18.26,95b1cb35aa91d54d59bc51c85b4de0a6,"sao gabriel da palha",ES,artigos_de_festas
+031096cba2ef517ed59888ecb13d69e2,delivered,"2018-01-11 20:48:11",1,159.99,10.13,e858e00347cac2f2077fe621c3d37306,petropolis,RJ,brinquedos
+016a6dbc80aea6e2d217d2bedbc7b59e,delivered,"2017-04-13 01:39:11",1,99.99,12.09,9c0d3116a3594b1d4d2b28b871ac22fd,guaruja,SP,cool_stuff
+052b35671e2bdd45aa889c5fa09e2809,delivered,"2017-12-21 17:21:44",1,388.00,15.27,a52ac631c202bdc67ee904e0a6eebaf5,"sao paulo",SP,bebes
+004eab0fd8f28adaf8d488976f77febe,delivered,"2017-08-02 15:32:46",1,21.50,11.98,5b861df2503dbc8ca307dfb7e18b300b,"rio de janeiro",RJ,esporte_lazer
+003d804eef0e1b856881cd18e0cc0d4c,delivered,"2017-11-17 19:43:10",1,277.00,35.74,3f7fe16073dbdd44c23f327bab3def2c,imperatriz,MA,relogios_presentes
+05c32785b5245ab31eb5bc6b0d41f698,delivered,"2018-05-12 22:16:52",1,1990.00,125.05,87566fe4966777f59b86e1313f177587,araujos,MG,instrumentos_musicais
+04b9ffa87087a2450449da3911146316,delivered,"2018-04-04 08:59:16",1,49.90,19.32,63eef04cea80cd9c94b9cbea99e5324a,"sao sebastiao do paraiso",MG,cool_stuff
+012e93f8170eb75b2f2f650629d04517,delivered,"2018-02-01 23:27:28",1,50.00,15.10,6463b8a3ff77bb42c87e658a99f9e1ae,vitoria,ES,fashion_bolsas_e_acessorios
+0179a3003c894f1dd3b1ddda5d1f8a12,delivered,"2017-05-23 16:23:30",2,76.90,15.34,449f3747769bdc5e6bdf1a49c26fc8c1,"aguas formosas",MG,casa_conforto
+0179a3003c894f1dd3b1ddda5d1f8a12,delivered,"2017-05-23 16:23:30",1,89.90,15.33,449f3747769bdc5e6bdf1a49c26fc8c1,"aguas formosas",MG,casa_conforto
+09c10d01ea598b37493ee93aa01cb066,delivered,"2018-07-14 19:38:54",1,9.90,15.23,788f3b2f3dabc5a23775cebd48d96dfc,goiania,GO,eletronicos
+070492c570207c7d9207ed0eb2254ec7,delivered,"2018-05-03 10:16:09",1,138.00,18.85,7475cd4be944c03f1352957c8ad4b993,tupa,SP,relogios_presentes
+03c939fd7fd3b38f8485a0f95798f1f6,delivered,"2018-02-25 21:01:08",1,26.00,16.11,25f3cf83109f636d52d288fa4e797111,"rio de janeiro",RJ,eletrodomesticos
+00d50baf1bc56a3c59de1810a6b84b0d,delivered,"2017-05-23 21:55:24",2,59.90,34.22,c3cce848055be6edcdf13a5509930333,"belo horizonte",MG,construcao_ferramentas_jardim
+00d50baf1bc56a3c59de1810a6b84b0d,delivered,"2017-05-23 21:55:24",1,59.90,34.22,c3cce848055be6edcdf13a5509930333,"belo horizonte",MG,construcao_ferramentas_jardim
+000576fe39319847cbb9d288c5617fa6,delivered,"2018-07-04 12:08:27",1,810.00,70.75,fda4476abb6307ab3c415b7e6d026526,"praia grande",SP,ferramentas_jardim
+040729c8c0dc6288b3fb10ca9da26f72,delivered,"2018-05-09 13:38:37",1,89.90,19.60,39c7d04d7aafef5be4c534747e64fdd2,"sao paulo",SP,pet_shop
+06b0687cad7d69a9dc347dccb3cbe169,delivered,"2018-02-02 22:10:33",1,45.90,15.98,f8ac33a389db55f4e3ef433b5367aaf8,"sao paulo",SP,moveis_decoracao
+061f2692f309a270bc04537e0a2508bb,delivered,"2017-12-05 19:03:15",1,89.90,12.33,37d0b647301742b1b17d627e4c10aeae,"sao paulo",SP,cama_mesa_banho
+08e4ccc1239f87c9220cd6a87996d455,delivered,"2017-08-21 16:14:39",5,29.90,22.16,8af17078122640cfb1a03b9514b1b971,"rio de janeiro",RJ,fashion_calcados
+08e4ccc1239f87c9220cd6a87996d455,delivered,"2017-08-21 16:14:39",3,27.90,9.69,8af17078122640cfb1a03b9514b1b971,"rio de janeiro",RJ,fashion_calcados
+08e4ccc1239f87c9220cd6a87996d455,delivered,"2017-08-21 16:14:39",2,27.90,12.46,8af17078122640cfb1a03b9514b1b971,"rio de janeiro",RJ,fashion_calcados
+08e4ccc1239f87c9220cd6a87996d455,delivered,"2017-08-21 16:14:39",1,29.90,22.16,8af17078122640cfb1a03b9514b1b971,"rio de janeiro",RJ,fashion_calcados
+09efb7cd51fbc54c89edb7aff4a3f637,delivered,"2017-05-09 23:38:35",1,99.99,15.46,8b071492904201b500fd79962f197043,contagem,MG,cool_stuff
+06be68018b6226b425f2a633f053b282,delivered,"2018-01-14 10:14:35",2,159.00,21.60,80debb23c8fbff2e722f424d81c6c07a,blumenau,SC,cama_mesa_banho
+06be68018b6226b425f2a633f053b282,delivered,"2018-01-14 10:14:35",1,159.00,21.60,80debb23c8fbff2e722f424d81c6c07a,blumenau,SC,cama_mesa_banho
+0510b3fb25b0b62b1221ec1cd2e495ee,delivered,"2017-06-08 20:39:27",1,135.30,44.80,f041d0ca4717eab95d05b412e6aaea17,bataipora,MS,consoles_games
+068254dc0ecdb91d62f52c658b4dd09a,delivered,"2018-04-04 12:00:37",3,39.99,19.32,6b7c6ef4d91a0cadb24d7f1df90158fe,imbe,RS,construcao_ferramentas_iluminacao
+0648c919c26e4ed9eae8879a4c17796e,delivered,"2017-04-27 16:06:35",1,849.00,174.95,9835d36e16d2102ba67f493776a52e96,inhumas,GO,cool_stuff
+08d551ca6776789b820288466888bc3a,delivered,"2018-08-19 18:23:33",1,43.99,19.50,d624da6fd3772c199160626a7e33d2b6,"rio de janeiro",RJ,cama_mesa_banho
+05cb67bde9e73ef4ed72519d1497e006,delivered,"2017-03-20 09:54:19",1,289.00,19.45,4b99bc966b8a9c4975ad78e20d619f1c,brasilia,DF,esporte_lazer
+03b9f7dff4b5e742b0593472f28ee9b0,delivered,"2018-07-25 11:32:31",1,44.50,19.50,e8ee87639752424dce21f6b829a650d8,jarinu,SP,beleza_saude
+010ef5b0279d7512e7343cb775e423c0,delivered,"2018-04-17 11:28:08",1,59.90,14.51,293aacb301c260f3bdeadf8e108f9c8f,barueri,SP,automotivo
+004ca5ae248069d68e8594df8abf6ce0,delivered,"2018-06-06 18:30:20",1,159.90,61.18,7af7a47d87d53e6db00e70790bba0370,belem,PA,perfumaria
+00254baeb6c932b0a8aeead91fbd02b5,delivered,"2018-05-08 21:45:54",1,149.90,43.11,f99edeaa8a00f9866fd8fce5a0b83d4f,fortaleza,CE,bebes
+056857abb03503b756f596e42d86e10b,delivered,"2017-10-05 13:04:05",1,79.90,11.76,f579f765f88484e7f0873d8fd68682bf,"sao paulo",SP,brinquedos
+07a97e5f41dfa29925b661eee8e73c26,delivered,"2017-08-16 10:11:06",1,59.00,25.69,1fe0c3bcd0086ad7fe437508c22d93c2,araguaina,TO,informatica_acessorios
+09a83ffe176e7f00f3b93584ee9fb07c,delivered,"2018-04-03 17:07:28",2,151.97,17.97,7a4cf849f0283d3806f2dcb1acd85776,"sao paulo",SP,beleza_saude
+09a83ffe176e7f00f3b93584ee9fb07c,delivered,"2018-04-03 17:07:28",1,151.97,17.97,7a4cf849f0283d3806f2dcb1acd85776,"sao paulo",SP,beleza_saude
+0626a1c665314a1d0bf29ab063d5af74,delivered,"2018-06-06 10:58:21",1,29.99,12.79,6f0bde330b4cfd106b6c77c053f8a238,palestina,SP,telefonia
+00bcee890eba57a9767c7b5ca12d3a1b,delivered,"2017-07-22 20:51:26",2,175.91,52.69,70457f5d80967f5f4083e0cde7e89ab6,brasilia,DF,informatica_acessorios
+030bc9dbf75985f16a84a296363fda3f,delivered,"2018-02-17 08:28:29",2,149.00,40.37,77570428461c3b2bcdc9934f069f2692,"paraiba do sul",RJ,informatica_acessorios
+030bc9dbf75985f16a84a296363fda3f,delivered,"2018-02-17 08:28:29",1,149.00,40.37,77570428461c3b2bcdc9934f069f2692,"paraiba do sul",RJ,informatica_acessorios
+04464191f1b76f60684eac5609f3bdda,delivered,"2018-07-30 15:03:10",1,478.00,12.10,88f994e308b037460dd6f7e4cae770eb,"sao paulo",SP,relogios_presentes
+00c62d05602c1ca8164b98746d127fa8,delivered,"2018-06-03 11:10:53",1,110.00,18.35,74e18f891a58daf76d6bc822b0dec66f,goiania,GO,industria_comercio_e_negocios
+00c8bfbb0a1224dcdb0180a544247159,delivered,"2018-05-06 21:33:24",1,158.00,15.20,8396c03f207f8a7b155a99fc1e56a98e,cafelandia,SP,utilidades_domesticas
+00cf2b04c59f0ecaf822bf3f334d5c3b,delivered,"2018-03-28 09:20:37",1,320.00,14.68,07296cfef11b5e2ee8ea429920c26e0a,"sao paulo",SP,relogios_presentes
+04bef5ebaab368e72d66decdad88fddf,delivered,"2017-07-06 16:54:03",1,69.90,16.74,0bc9c245cd69735af23eefdd89d74e7e,"sao bernardo do campo",SP,utilidades_domesticas
+075a544c5f4ed4bb75f82b160465fe76,delivered,"2018-02-22 15:17:38",1,197.80,22.22,c385f43894ac5ac31c50339ccf16e8f0,"sao paulo",SP,moveis_decoracao
+0a77b770428bccbea7f9dbf8aec5d6ae,delivered,"2017-02-17 13:53:06",3,81.80,20.18,3ad4f7f719b511802d7a94093d055e72,vilhena,RO,cama_mesa_banho
+059f8a8f4a2c52a1969278f9f484fca6,delivered,"2018-02-13 22:32:11",1,58.50,11.91,c8a570e2d2d8959c5c23f3da2cf23080,jundiai,SP,automotivo
+08935d5052c6414b1960eb67796d01f5,delivered,"2017-08-25 23:51:38",1,79.00,38.39,433d1adfd69fefdb5dff7a06bea549d9,resende,RJ,construcao_ferramentas_construcao
+06588330ec63ae7132289b092c148ec8,delivered,"2018-01-23 18:28:59",1,49.00,15.10,c8ae50cb383faa9141cd8f792aec5f4b,"campo grande",MS,telefonia
+097255cccb9ac174d481479fae72556d,delivered,"2018-06-28 03:08:38",1,189.90,8.59,c253aade0522598f2381d711dd97fadf,"sao paulo",SP,eletronicos
+09c2b130b47b0d77f2217277de5fd140,delivered,"2017-11-23 10:42:29",1,119.90,17.00,9fc716781b36d8707774167a7b8b634f,"rio de janeiro",RJ,esporte_lazer
+052b102ad85bbd141261bbb4ad13edfc,delivered,"2017-06-14 23:43:18",1,26.00,16.11,bb58670190dba4e9b320f84cb98317a3,saquarema,RJ,eletrodomesticos
+0413fe9eb0eb4aee51ef3065e9c91aa3,delivered,"2017-06-30 11:27:34",1,89.90,19.87,813a625a578851760225edaedaac92be,"belo horizonte",MG,utilidades_domesticas
+043e7f7cfe1fdc68f4ba3dc83504db83,delivered,"2018-07-02 22:03:59",1,120.00,20.03,249bd5d40e52b5e10280890b693bc49b,"nova trento",SC,brinquedos
+0055b77cca3186676c147f532dd2547b,delivered,"2018-02-19 21:47:44",1,149.00,40.37,ec462378011c63f79ec53a2365d8e71b,"rio de janeiro",RJ,informatica_acessorios
+032de54ca8e40cca1098da6c68ba92b3,delivered,"2017-09-26 07:58:27",1,39.90,13.37,8886966f79ad4b54b06c2fbbd66b6b5e,prudentopolis,PR,bebes
+03183d4abec30f2231280b2746c66d06,delivered,"2018-02-21 15:14:58",1,39.99,14.10,13efaadea9b2ad1a425fe9fc132ac1a9,curitiba,PR,telefonia
+0583457e98d0d734222af5237cd8fa94,delivered,"2018-04-10 15:25:53",1,49.00,19.04,bd45cc3d978aa1deea0c23ca2d60c54e,belem,PA,fashion_bolsas_e_acessorios
+055bdb24d39579d9c7b5d26176d05573,delivered,"2018-03-12 12:41:06",1,97.90,15.57,381921f3ea2ec775d9d53052e88b6365,viana,ES,relogios_presentes
+066fbbe8fc3345df85f0f1dc2ad03bce,delivered,"2018-01-04 09:44:46",1,26.90,14.10,d25711e6f3996d2b04ddaa8fb0f57b08,campinas,SP,bebes
+0476f6eca64ad7ce1bef51f7308871bd,delivered,"2017-03-27 10:50:53",1,99.00,17.43,7dcb7cb0d7e5d27759fcfe1e969f9725,"almirante tamandare",PR,informatica_acessorios
+076b2c2ebef1ce8600aec810d3bf6286,delivered,"2018-02-06 13:50:32",1,235.00,18.09,0749df484e601a0519f9e24e2bc4b38b,buique,PE,telefonia
+05a5446738fb49ff21e44d318df1189d,delivered,"2018-07-22 20:44:34",2,89.90,35.53,a393318d105b41e17b2b04716731d17e,recife,PE,cama_mesa_banho
+05a5446738fb49ff21e44d318df1189d,delivered,"2018-07-22 20:44:34",1,79.00,26.72,a393318d105b41e17b2b04716731d17e,recife,PE,cama_mesa_banho
+0260b4ed1d24feacffa9d9783016a467,delivered,"2017-03-21 17:14:02",1,59.90,15.63,3e970efbd0047e980e384bbc61ab1341,"sao paulo",SP,climatizacao
+041aa5c38550649d5b51f38ba03a29a4,delivered,"2018-02-06 09:17:35",1,33.90,15.10,ca3865ab988451f1544dad3910217f29,ilhabela,SP,beleza_saude
+02145cbff48d443165378d41c0e49e48,delivered,"2017-12-22 15:43:22",2,38.40,19.84,7ee4672fed0ac16825e6d4b2a2149833,serra,ES,moveis_decoracao
+02145cbff48d443165378d41c0e49e48,delivered,"2017-12-22 15:43:22",1,38.40,19.84,7ee4672fed0ac16825e6d4b2a2149833,serra,ES,moveis_decoracao
+0627a80d6b5c65e9b212271f845e34da,delivered,"2017-10-30 22:57:51",1,33.80,42.38,bb9e3b6a4a25010f208120cf009c9d9b,castanhal,PA,esporte_lazer
+05e2ab8de37670d9d0524473585092ec,delivered,"2017-11-25 10:37:51",1,149.99,23.85,7f9e8bc7f56a1129270582130b878ef4,"pouso alegre",MG,informatica_acessorios
+06f38dfd220e723c33a775d36f5d2756,delivered,"2018-07-02 11:01:16",1,299.99,29.05,d96f7f37c8a55ecd16f83ff475b5d4da,petropolis,RJ,moveis_decoracao
+00a0116ff15ff973ea16bee881208ae7,delivered,"2018-02-18 16:22:23",1,149.00,45.12,c7e193525b2825ccfe5c65875c0db1dc,"campo grande",MS,informatica_acessorios
+03b93d42401e436cb00a2dd82a3975f7,delivered,"2017-06-22 17:01:40",1,34.90,16.60,7a97fbc49ea9b07595d7d808b4bcd2eb,"porto alegre",RS,cama_mesa_banho
+0136bcc7370d7fdf44bd916a6dd583c6,delivered,"2018-05-20 19:31:30",1,29.99,16.32,0921f17ea370fa9de5ff832bf9cad923,"sao paulo",SP,brinquedos
+0917636d789ce3b3eac37895935af5c2,delivered,"2017-11-24 22:09:42",1,69.90,15.24,4829d76fd44a6f080411fdd7d81df23e,serra,ES,tablets_impressao_imagem
+09e21d9c7aee6884dbb1ac35cf2dfc70,delivered,"2017-12-22 11:02:13",1,149.99,23.85,268323bb57cba6b9911147a93f90cab8,ipatinga,MG,informatica_acessorios
+0517ba063462fdd36525fd7e9ef72cee,delivered,"2018-03-14 23:52:35",2,129.00,58.76,51995289103e754340801c8fe45f2f81,"volta redonda",RJ,informatica_acessorios
+0517ba063462fdd36525fd7e9ef72cee,delivered,"2018-03-14 23:52:35",1,129.00,58.76,51995289103e754340801c8fe45f2f81,"volta redonda",RJ,informatica_acessorios
+00cfabbe2a93b70beeec4894f86712a8,delivered,"2017-06-10 07:56:30",1,29.99,15.11,ea2aebf6103bf1a7588746b16238eb4d,palhoca,SC,moveis_decoracao
+02a96c679e6086ecd026c42a83136068,delivered,"2017-12-19 09:55:01",1,67.90,11.98,a48e72c1e72f374d9aa8279da964a782,"sao carlos",SP,esporte_lazer
+07e4ea9fe9fcc49b673d7d3197b5da23,delivered,"2017-05-09 10:45:54",2,129.60,14.66,c15a9c69f715ed7787cd601d2075f525,"rio de janeiro",RJ,moveis_escritorio
+07e4ea9fe9fcc49b673d7d3197b5da23,delivered,"2017-05-09 10:45:54",1,129.60,14.66,c15a9c69f715ed7787cd601d2075f525,"rio de janeiro",RJ,moveis_escritorio
+06b54aee2ec1ca4bd7a460c7d256cce1,delivered,"2018-04-17 10:16:18",1,29.10,26.43,64f26e4b6f923f6afbf4e6b49ba6a045,varginha,MG,eletronicos
+077700dcf4e3bb4128459fc825a4056c,delivered,"2017-11-20 11:46:39",1,199.90,15.15,64c28dc9ff718fe40c400931515eef4a,"belo horizonte",MG,relogios_presentes
+086d49a75db554056a171c0c706a7e18,delivered,"2017-11-06 15:04:33",1,149.94,25.56,1d9f8ceef15c2c222c7452f380371627,"sao paulo",SP,moveis_escritorio
+01074135a88ffa5978eaadfc7f482f2b,delivered,"2018-03-30 10:53:54",1,89.90,26.71,c872d5914996f4822fdd5a4a742965b0,montalvania,MG,esporte_lazer
+0787c233e9c027ebb134e0339cdc1ef2,delivered,"2017-08-20 15:32:41",1,79.90,12.69,ef600c2e7d06b98f60b9f22020b75a30,"porto ferreira",SP,informatica_acessorios
+07e2a9d486a8394f2700230396e8d5f0,delivered,"2018-02-17 22:29:16",1,209.90,61.93,3e7a68a9a380c6802aa79a54be7c2e70,"sao luis",MA,ferramentas_jardim
+05efc756dc2f2fdb4e8e914ad1a73f3c,delivered,"2017-05-25 09:31:14",1,79.90,14.31,1f8f96aa48b35fecae89ca2b52dee79a,"rio de janeiro",RJ,brinquedos
+063f2375ecf74934d05e78a476f92cb5,delivered,"2018-07-08 10:20:36",1,28.45,18.30,68b2f280dde54a7a08e32cdc98a41caf,maristela,SP,construcao_ferramentas_jardim
+00c9f7d4b0e87781465e562dc109f6aa,delivered,"2017-05-21 19:21:32",4,14.99,15.10,aed98e376f0a3685776366a2ba55e4ee,"rio verde",GO,automotivo
+00c9f7d4b0e87781465e562dc109f6aa,delivered,"2017-05-21 19:21:32",3,14.99,15.10,aed98e376f0a3685776366a2ba55e4ee,"rio verde",GO,automotivo
+00c9f7d4b0e87781465e562dc109f6aa,delivered,"2017-05-21 19:21:32",2,14.99,15.10,aed98e376f0a3685776366a2ba55e4ee,"rio verde",GO,automotivo
+00c9f7d4b0e87781465e562dc109f6aa,delivered,"2017-05-21 19:21:32",1,14.99,15.10,aed98e376f0a3685776366a2ba55e4ee,"rio verde",GO,automotivo
+0a4a2fccb27bd83a892fa503987a595b,delivered,"2017-04-20 20:42:44",1,38.50,24.84,c7a9a76a4b24a7e7b2caff982409b7ee,"santa luzia",PB,cama_mesa_banho
+08dd64e78f26024b266515d5262be17f,delivered,"2017-05-07 22:18:47",1,13.98,25.63,d8a033548dcefc0ed2fde1f45908cbc9,jaguaribe,CE,telefonia
+0700ebb6d2f93a025b6ba09074cb57c2,delivered,"2017-04-12 13:07:44",1,329.90,33.05,8d19a071f7a43b7c1bb71f878864d6e2,"rio de janeiro",RJ,moveis_sala
+091e624f9b7253204dee183a89950a4a,delivered,"2018-01-03 17:34:05",1,135.97,13.08,6081b3edd5c34496e8826160190d42c2,"conselheiro lafaiete",MG,beleza_saude
+061e6ce7ec63fcace40d4ae11584763c,delivered,"2018-03-09 11:38:44",1,210.00,18.38,2d0036e72f5077409fe62fb75d828722,birigui,SP,cool_stuff
+07d395244b58ce72bbecdafbb1b60ace,delivered,"2018-07-02 19:41:29",1,119.00,18.93,653096d4b711b381839747aa42a76b78,"campo alegre de minas",MG,informatica_acessorios
+09ce65f75711be9f04a63700ae3c5adc,delivered,"2017-11-18 16:10:29",1,198.00,12.89,5bed15735f2d1bdfb2ba8286973d1bca,itu,SP,relogios_presentes
+024d4903890a56c2e98df63a32206bd9,delivered,"2017-11-04 09:51:58",1,59.99,16.18,d1977d0dffcab41b61db477ceecc3746,"belo horizonte",MG,cama_mesa_banho
+078012a290408a687e5802ac7ad6c0aa,delivered,"2017-05-17 15:44:53",1,126.00,15.63,7f3900c3b410283fecc31825f9c4e0b6,"sao paulo",SP,beleza_saude
+0805644614eb4e79eb6e5948057e2f1b,delivered,"2018-02-14 15:08:42",1,398.00,60.58,041eb6136ede40c0bd0f31372d7f481e,"agua boa",MT,automotivo
+086cb9cd0cf7067d77fe09f31620a52b,delivered,"2018-06-20 09:09:04",1,181.01,23.20,70601471b692cc0879300373118041ff,extrema,MG,informatica_acessorios
+05f54a9f4abf370b7c655d914159ab98,delivered,"2018-04-01 22:38:07",1,53.90,13.46,2c5b5819a1ae0b137f61daff8dfe2b69,"sao roque",SP,ferramentas_jardim
+02610d88ac343ed64988d2706ce3ebfd,delivered,"2018-02-04 19:34:05",1,28.00,15.11,57aee1a8b40587831ca79a06bf0df5f7,"sao joaquim de bicas",MG,instrumentos_musicais
+0550f231a3ccfd0e87217ef2e816c7dc,delivered,"2018-06-17 01:47:19",1,59.90,18.52,1b04e17bdad15bf2b7229a940839aad7,goitacazes,RJ,esporte_lazer
+06a05e46d787299f6277bfcb590f2ef5,delivered,"2018-01-10 23:47:40",1,100.80,58.90,021109bdb16fa17c2463cab87da314f3,campinas,SP,esporte_lazer
+07f375fa02d74b14cf7562276d6932f1,delivered,"2017-11-28 10:22:52",1,69.00,25.76,ac8302986b817117d13bfec24517a5b8,igarape-acu,PA,relogios_presentes
+059cc0a6e41682f072113815225a5ff7,delivered,"2018-02-18 19:11:00",1,44.98,15.10,804703c62c1990158913e1a51535f0e2,sapiranga,RS,informatica_acessorios
+01336d091c57d8be1feca330c5f047bd,delivered,"2017-06-19 20:08:40",1,65.00,25.73,036758198b848af7b0e0211d9323a081,"belo horizonte",MG,esporte_lazer
+084aeb6e79318fd38a5129da7db217d2,delivered,"2018-03-05 12:28:59",1,129.00,44.98,1bdd27e01451d50d9d804040fe941000,aracruz,ES,informatica_acessorios
+0a31fa5371c2046d273b9fb84e3b2988,delivered,"2017-04-16 12:20:54",2,17.90,27.35,a64c408286a26048709e2fee35e9b2b6,"sao jose",SC,esporte_lazer
+0872d0faafe0cb56e6f2c594cca1522c,delivered,"2017-09-26 12:10:26",1,109.90,18.02,4a57b2a3676de278e26a50b7e60214e6,lavras,MG,cama_mesa_banho
+00d1289d5125017a90e528b5a7cee91f,delivered,"2018-03-15 11:11:52",1,160.00,19.00,68ca4469a590f62a686d835f07f91f67,"nova friburgo",RJ,beleza_saude
+0124e0c5bfae1979838a91e47df53f14,delivered,"2018-02-08 15:31:37",1,49.90,12.48,86d8261e5b348801fec7bf7ed0726e39,"sao jose do rio preto",SP,ferramentas_jardim
+02ead97e330f2220485cb34ceaf2fad9,delivered,"2017-06-25 23:06:58",1,54.90,15.13,27c98127ee77155cd5a805d8af3d60b2,canoinhas,SC,fashion_bolsas_e_acessorios
+088f428b537f8a80e52118e3e409ed50,delivered,"2017-08-27 21:04:23",2,65.00,15.20,89dedfe3145383ccc0d7be54ba4da961,guarulhos,SP,esporte_lazer
+088f428b537f8a80e52118e3e409ed50,delivered,"2017-08-27 21:04:23",1,65.00,15.20,89dedfe3145383ccc0d7be54ba4da961,guarulhos,SP,esporte_lazer
+08b4c64d698b84d3446b4198b9f27ef2,delivered,"2018-05-15 12:19:39",1,139.99,18.34,663b40289adae2333137d8db825cf81f,"rio de janeiro",RJ,moveis_escritorio
+076203a3df21fb25c8b59f881f2b37c9,delivered,"2017-07-08 10:08:30",1,79.90,15.31,68a3cfd10b2fdd755b7116ef8bdb7670,"duque de caxias",RJ,informatica_acessorios
+08915f902759876fcac1ccf9bbc966cf,delivered,"2017-08-18 20:41:08",1,26.90,26.89,f2fb6c287ced465e7d115bb02a0a1b27,belem,PA,utilidades_domesticas
+066783a7a5bfa25f21a22e17c7ec9137,delivered,"2017-04-22 14:01:05",1,49.00,16.05,d0813c57df04369487ff42ab24dd0ac7,brasilia,DF,telefonia
+05e6501cdfbd86fe9a3a788c3d411091,delivered,"2017-10-16 14:49:14",1,75.00,13.55,b5fd935fca868cbefca0c71a3010d03f,carapicuiba,SP,cama_mesa_banho
+065b60cb1eb8ac3e010b81d60ab6a5a7,delivered,"2018-04-15 17:15:31",1,189.90,13.23,61c580679c31243a6cab6513a96b1b23,"santa barbara d'oeste",SP,cama_mesa_banho
+0566f139f1d1dff8ebfb3b1233ef4dd0,delivered,"2017-10-16 12:55:19",1,44.98,16.79,006ec5b170182812131c7d9b219c036f,divinopolis,MG,informatica_acessorios
+02e7b3980e9984556bb3a764306f3e31,delivered,"2018-03-18 11:11:07",1,89.90,23.56,3ba9c1404a9c6974530ffbeb5848aa53,blumenau,SC,utilidades_domesticas
+00891ba5de66f55000ee358ceea9b345,delivered,"2017-05-14 17:19:43",1,133.00,16.69,d0cceb06b81f83e06c5cb63c3f9cb8d3,brasilia,DF,esporte_lazer
+0678d595b99f7162722e241ea36f7512,delivered,"2018-02-22 18:54:37",1,17.90,16.79,89bb292c4785e938210399dc100fcf14,"rio de janeiro",RJ,eletronicos
+05e1843fb576fb0a18a1e9bdfa3c18b0,delivered,"2018-03-13 11:21:56",1,21.99,10.49,24cd2ac13d29405aff87f625c98a0b24,"pouso alegre",MG,cama_mesa_banho
+02a4b1835e0a493657a4d3281ca249bb,delivered,"2018-03-03 17:22:36",1,129.90,27.23,40f94a38b9e0e57adccb0d0b2811e56f,"ribeirao das neves",MG,esporte_lazer
+000e906b789b55f64edcb1f84030f90d,delivered,"2017-11-21 18:54:23",1,21.99,11.85,3588484a539617d91500764822230fb6,"santa cruz do rio pardo",SP,telefonia
+03489476aad23c09fa16e1c46ad38044,delivered,"2017-08-27 13:54:23",1,109.00,18.01,b84d0234fbc20556e933bf38acbcd21f,araguari,MG,utilidades_domesticas
+091c0f9393510fe12cc5409a2601ff22,delivered,"2018-06-07 22:32:14",1,74.99,8.88,a31ef19138e1e8ddad1c8c30612a044d,sorocaba,SP,cama_mesa_banho
+04b23c68df88327f687ea03eb2f34d7e,delivered,"2018-02-09 20:41:26",1,49.70,17.60,7e593ba917a89fae306521374d488a43,brasilia,DF,moveis_decoracao
+083dcf8ec0ff8aedc0d7ad8063baad80,delivered,"2018-04-19 12:06:09",1,119.00,17.60,a55d6a572f9ed8a230f10665db325eac,petropolis,RJ,informatica_acessorios
+0a84606bdb8331708400882d2e921524,delivered,"2018-06-29 16:28:41",1,33.49,7.97,28a13c399d434c2c6d3ff1414d22b36b,"sao paulo",SP,bebidas
+0762fe35b71987563f8771eb6d14938f,delivered,"2018-01-24 18:07:59",1,75.00,12.03,a1d0117ac83976f19030f953c2ee8d0b,"sao bernardo do campo",SP,informatica_acessorios
+0307d42d9c781d32f86cdf1fa5c8670b,delivered,"2017-03-16 10:03:18",2,50.00,12.90,786df84733884f34d941092d794dcee7,"rio de janeiro",RJ,esporte_lazer
+06661c686ea79767c8ab8b8ffa3e62fd,delivered,"2017-11-06 22:25:04",1,39.90,13.37,b647de9a726557749e15366078e10172,"franco da rocha",SP,moveis_decoracao
+033b0e94801f401cd19503fec4b784d6,delivered,"2017-09-27 21:49:59",1,55.00,34.19,cef48a040edb9c64c27bc41dbd8c8131,taua,CE,relogios_presentes
+010b0f6bd323a9effd095a743e660f26,delivered,"2017-07-18 12:56:38",1,27.99,8.72,4093226671a7fef20920692b9093c6c6,"sao paulo",SP,telefonia
+09daf6c53d9fa98e18b67728b86a7848,delivered,"2018-01-22 11:57:11",1,149.97,27.59,a829f670f22dce154b3d967a5b138ce2,"julio de castilhos",RS,papelaria
+0a38b7de941db65679a11a300f782703,delivered,"2018-02-06 14:25:14",1,415.90,10.17,77c6e4c7eb28d5283d0b789216076ed8,"sao paulo",SP,consoles_games
+06c17d1278ee3d265f881df4a58f11d3,delivered,"2018-08-14 13:01:18",1,24.20,56.65,066ebf6c0b5642ed5ec6a1e7e3f03e12,"santana do livramento",RS,utilidades_domesticas
+01ac6cbac1cda667c97d35046b75668f,delivered,"2017-09-14 18:37:16",1,12.88,8.27,c4e7087fdaff6d26a9b72b4de5ffa937,"sao paulo",SP,informatica_acessorios
+01094e169d4b14edaf6954eeddb83633,delivered,"2017-09-27 13:54:33",1,79.90,28.96,d2787622df9fd933c164f7cf696a4e2a,gurupi,TO,brinquedos
+02b57854fda246aca8459d17f5ccbffa,delivered,"2017-09-28 13:18:59",1,49.99,11.73,ca87878556c542ff2b97bf6dad742fdb,"sao paulo",SP,utilidades_domesticas
+06a10466a6e3befcdcb37637948fea4a,delivered,"2017-12-07 15:26:51",1,34.00,8.27,b9746b56cf8884c9724b03900e46cf0c,natal,RN,livros_interesse_geral
+0753581dc10ba07cdb8302d6c7a40924,delivered,"2017-08-30 20:34:51",1,174.00,18.50,caac34ad2058114ddafc4e290ce7a432,brasilia,DF,telefonia
+09b216c85c7fb2105c85987be09e7ec9,delivered,"2018-04-10 14:01:14",1,109.90,27.50,fb2f6348cd915df27a50ef11fcdf9ead,"tres rios",RJ,bebes
+02e8498a91ec0e72dfaff47b27c805a3,delivered,"2017-11-03 13:40:44",1,84.90,17.84,d2e88d9c50422550ee9b0fc82c8208c4,"caxias do sul",RS,fashion_calcados
+001862358bf858722e1e2ae000cfed8b,delivered,"2018-02-06 19:11:57",1,99.99,13.72,eb2568a7ba9b2ca9bf1f818a8dea82ce,cunha,SP,cool_stuff
+03128233e78ed8ade6738f2043f4cf8d,delivered,"2016-10-04 19:01:13",1,57.90,14.61,e59e80fa326ba8d2e055c001d4053ca3,bacaxa,RJ,beleza_saude
+067e0bf1a58a53c58a1e15f5143ae36e,delivered,"2017-12-13 20:59:46",1,84.99,15.35,b0fa48301348e570d1de128c8b75e9f3,"sao leopoldo",RS,beleza_saude
+070c8ff950e077ba4948ef4db4733b74,delivered,"2018-03-30 12:57:00",1,18.90,18.23,d4fcfd610357d92c0137c5488038e6de,"campo belo",MG,eletronicos
+0978aeeb31e430bca8401306d75a8164,delivered,"2018-07-21 13:43:23",1,69.99,23.29,f6d3a127cdf442b5aae64b8af6dc8645,nilopolis,RJ,pet_shop
+00bd2cb7e9076e1ccc9f766fc01a4cfd,delivered,"2018-04-18 10:00:14",1,98.81,13.81,c5fd8c6fc581f9792cf214b22363671f,ourinhos,SP,informatica_acessorios
+04396584556ebf06343678f29cb10832,delivered,"2017-10-20 19:46:35",1,89.90,17.88,946a32d8d2929519878d10e6696c60ff,"belo horizonte",MG,casa_conforto
+071d86b8fc66cad2d0bb93775be89392,delivered,"2017-12-28 20:45:13",1,84.99,18.16,80c9360aabd15ede059a81021be4ee54,uaua,BA,beleza_saude
+04f92792b1960e9302825742e0751a5c,delivered,"2018-05-12 09:01:06",1,179.90,66.98,142ed0dad12a73d4e9eac64b4918fe2a,luziania,GO,moveis_escritorio
+06ad94997dd34a7c2186b82d8e9be6a5,delivered,"2017-06-15 16:02:23",1,59.90,16.86,c4aafd2eb2916764d0bf1acac201688a,salvador,BA,cama_mesa_banho
+00ce92d57f4f9a112bdb8a2a283e5f97,delivered,"2018-01-30 16:20:19",1,149.00,40.37,a67fecd4801b668a6f99946a13333c61,"rio de janeiro",RJ,informatica_acessorios
+095a4047965f98a409258e1db6c99e79,delivered,"2018-08-07 23:10:59",1,119.99,44.64,58a36e5c8a6ee775b3560452f7daa02e,"rio de janeiro",RJ,informatica_acessorios
+06c28b87569a91a7c96e7f62e828827b,delivered,"2017-07-24 23:21:33",1,480.00,31.74,481e14f4afa0bc51b944c7dbfd68c8fb,valinhos,SP,moveis_quarto
+088cbb32185a7be453138d87370d1fea,delivered,"2018-05-08 21:50:22",1,144.90,10.88,cf365ebefda4b1e49ecfe6a6a7c21edb,"sao paulo",SP,informatica_acessorios
+0132451f29a10b66a5cf1bacc85f9afe,delivered,"2017-11-08 17:08:56",2,89.90,17.88,aaff146bd210808c7d004a05966472a7,"sao goncalo",RJ,cama_mesa_banho
+004ba47bb589cdbc485e6025bd6d3c81,delivered,"2017-12-25 20:40:15",1,49.00,11.85,8b9c297f4874622ea42c249bba3854d7,"santa fe do sul",SP,telefonia
+028116828b6e9f2b8070f1c4f66c68f0,delivered,"2017-11-16 12:30:43",1,119.90,18.41,b9985168e18b03feef0dcfa99e65fc4e,sangao,SC,perfumaria
+0a750178e6d58c01a64d8d939cdca0c0,delivered,"2017-12-18 23:29:45",1,27.90,15.10,b068fd2fab68b996faabf91137ba8bf5,"rio de janeiro",RJ,bebes
+038297c93a230b204ceeca7e2720b464,delivered,"2018-02-10 22:17:24",1,28.99,15.10,b382326375f34d32dc6f708ae7b34691,curitiba,PR,cama_mesa_banho
+0020262c8a370bd5a174ea6a2a267321,delivered,"2017-11-28 09:32:49",1,79.50,21.05,484689f7961df6e755f6373221aff64d,guaratuba,PR,moveis_decoracao
+021397df4601b61a8bd063be9b5c54a0,delivered,"2017-11-16 17:53:31",3,109.00,8.35,150a2fc71a1324ebdf6b8ba3b8a2f884,"santo andre",SP,informatica_acessorios
+021397df4601b61a8bd063be9b5c54a0,delivered,"2017-11-16 17:53:31",2,109.00,8.35,150a2fc71a1324ebdf6b8ba3b8a2f884,"santo andre",SP,informatica_acessorios
+021397df4601b61a8bd063be9b5c54a0,delivered,"2017-11-16 17:53:31",1,109.00,8.35,150a2fc71a1324ebdf6b8ba3b8a2f884,"santo andre",SP,informatica_acessorios
+05259e30e40e08eddb05428cb38ff248,delivered,"2018-03-18 10:07:36",1,1235.99,22.74,b1324928500c7eb187957630199b6113,bauru,SP,construcao_ferramentas_seguranca
+00b44ba3d7c4a5e9a9ebafef9150781d,delivered,"2018-08-28 21:10:46",1,59.90,7.68,77367b6fbb034ca710d4f41aad009151,"santo andre",SP,fashion_bolsas_e_acessorios
+0487b772aa23074a39079a6967041b72,delivered,"2018-07-24 12:47:13",1,28.28,13.78,3b9e02f3344d4d5f94465f05f296210f,borborema,SP,ferramentas_jardim
+05393e8d9957461611ec8c8d55b13c02,delivered,"2018-03-08 22:18:16",2,35.00,26.43,b75240cef5e5899733713fc4c9f4206c,caratinga,MG,moveis_decoracao
+05393e8d9957461611ec8c8d55b13c02,delivered,"2018-03-08 22:18:16",1,35.00,26.43,b75240cef5e5899733713fc4c9f4206c,caratinga,MG,moveis_decoracao
+070cc53897ed4829689c415f99d37c3e,delivered,"2018-05-16 16:00:21",1,19.90,16.32,43bdd205ff0d4bb2249dcc9db98da43c,"sao paulo",SP,ferramentas_jardim
+05593bfa78dd87f8fb6d212a614f4b23,delivered,"2018-08-08 13:40:41",1,49.00,18.44,4837d18df7cb3d4baf1a3959d0244554,castelo,ES,relogios_presentes
+026f3440c258a87c9f6fb9c8e1bbb6e7,delivered,"2017-10-18 12:36:14",1,38.99,8.72,7bf4f2ba9ddd4842999dd89a22d34179,"sao paulo",SP,eletronicos
+0660b9ab6d1e2653ba4395a095e58cad,delivered,"2018-02-27 23:25:30",1,124.00,15.62,e83ce5d16a04eccdf8b688a5f5c55a08,"ferraz de vasconcelos",SP,relogios_presentes
+09905fd2dc65b5998da50f11ae3ed6f0,delivered,"2017-09-12 17:50:37",1,229.99,62.35,b2132bdaf756ec51ced38891421b72d6,londrina,PR,moveis_escritorio
+08f616b964002ad1bc12de1069f82edd,delivered,"2017-11-09 21:37:39",1,39.00,17.60,96cbd91a949b5dec3a1e9493b5fc2d07,vassouras,RJ,utilidades_domesticas
+04dd5aa087f6b04e0e145fb4c4fef047,delivered,"2017-11-27 17:19:45",2,189.90,18.61,956ea737391c0ca027592dd7aeeae027,"rio de janeiro",RJ,telefonia
+04dd5aa087f6b04e0e145fb4c4fef047,delivered,"2017-11-27 17:19:45",1,189.90,18.61,956ea737391c0ca027592dd7aeeae027,"rio de janeiro",RJ,telefonia
+0220b52f0b019739726d80c64bd4bf08,delivered,"2017-12-20 08:36:49",1,24.99,15.10,895ae7e95f846cf2a68eb3e693c01950,"itapejara d'oeste",PR,telefonia
+02e4a3c7ec652c4ab1077763215580cf,delivered,"2018-03-19 17:22:02",2,19.00,8.88,163b85375071c14d070fec2d38655417,guarulhos,SP,esporte_lazer
+02e4a3c7ec652c4ab1077763215580cf,delivered,"2018-03-19 17:22:02",1,19.00,8.88,163b85375071c14d070fec2d38655417,guarulhos,SP,esporte_lazer
+015ed18d7ea7ca5c14f3c1decc55daf1,delivered,"2018-05-24 12:31:24",1,59.90,9.26,2405f1b2ab4f5660d9338425029ddb50,"sao paulo",SP,cama_mesa_banho
+010d14f76a229c295260e4ca4744acc7,delivered,"2017-12-01 19:46:28",1,27.90,16.79,258212f72c68bfd7d05ca8b3e59b5157,curitiba,PR,eletronicos
+095eb530e061e441f8ad27b2c8ca549f,delivered,"2018-02-12 21:07:19",1,12.88,8.27,97926b7776d59245d92c63644e3c6c97,carapicuiba,SP,informatica_acessorios
+081c75b9982020f01f5672792408d728,delivered,"2018-05-06 22:35:41",1,28.00,19.32,bf4223a5c5507f106829b422513301a8,"santa helena de goias",GO,instrumentos_musicais
+019636907d07b2433be000d9d6bed153,delivered,"2017-11-16 15:55:19",1,59.99,12.76,b120185218db2a74f354de194405aa77,"embu das artes",SP,cama_mesa_banho
+020c01e41104519842f8a15605af646c,delivered,"2017-02-08 13:10:22",1,29.99,21.82,f4bb8bed1c890f3eb2f65a026e8e1b07,cruzeiro,SP,pet_shop
+02cdf0f2b05845468fdf0c104e24ae17,delivered,"2018-08-17 23:24:19",2,29.30,9.99,7f8bac457c1d938d234436386853ed53,sorriso,MT,papelaria
+0281b24682fddf0c7efcaa299b066827,delivered,"2018-06-24 15:02:20",1,67.90,24.09,7d815d7246f1f071a3bfbf856543db2e,cajobi,SP,moveis_cozinha_area_de_servico_jantar_e_jardim
+00ad1a02d4d9decad15c7e8f8a9470cc,delivered,"2018-08-04 12:40:43",1,49.00,19.25,f513f0c6703eeca0a7c917c3fb6e407c,caucaia,CE,relogios_presentes
+037d59208a513ace896d132dc8c8a93d,delivered,"2018-02-26 13:01:54",1,538.90,24.17,fddb7f687eb70d51fafe165dd83c093e,palmas,TO,bebes
+01e0386aae6c6385feedb58bd4aae5c7,delivered,"2017-11-24 21:35:46",1,184.99,16.05,33e2fc41ad206b4cb58898703509d48e,"belo horizonte",MG,beleza_saude
+070f721954fa2416856b2b30e3c3c341,delivered,"2018-04-02 14:44:51",2,88.00,16.61,3af5f7534be6d2d2d81562ee1dc98af2,aurora,SC,informatica_acessorios
+09ed65e35d505a8ce95a82e5c0d1dff3,delivered,"2017-11-24 16:17:04",3,32.99,13.08,43e195ceb5ab683d2ececb21906a0bc7,"sao paulo",SP,moveis_decoracao
+09ed65e35d505a8ce95a82e5c0d1dff3,delivered,"2017-11-24 16:17:04",2,32.99,13.08,43e195ceb5ab683d2ececb21906a0bc7,"sao paulo",SP,moveis_decoracao
+09ed65e35d505a8ce95a82e5c0d1dff3,delivered,"2017-11-24 16:17:04",1,32.99,13.08,43e195ceb5ab683d2ececb21906a0bc7,"sao paulo",SP,moveis_decoracao
+0a9290cec2889b113c83f052547448f1,delivered,"2018-01-06 15:32:11",1,89.90,11.83,14cd2a6afa543e633f7ef344caafbc9c,maua,SP,brinquedos
+01ec6affa239058ac384542eb9f6920c,delivered,"2017-12-12 22:18:58",1,114.60,18.52,a1588c8835d1e73d889f5e116bbaa967,"ferraz de vasconcelos",SP,moveis_escritorio
+068027bd6fbd44e949cfb70acad89b55,delivered,"2017-08-14 13:26:46",1,179.00,9.45,c70f7100f8daa28992b8c2816d68ef98,guarulhos,SP,perfumaria
+0a7d898c6305101e69e9f5a05cd0130d,delivered,"2018-06-12 16:38:43",1,196.00,19.47,36fecee96b47a599e59f6ac3565b1fab,"cabo frio",RJ,relogios_presentes
+086d8c0d2740866ee3d4730987640d4c,delivered,"2018-04-04 13:50:43",1,49.95,12.79,7f1efc6850b3545f8e011092447e664d,"taboao da serra",SP,cama_mesa_banho
+08869d221628341d81a9dd18a07f625a,delivered,"2018-05-06 22:31:38",1,99.99,14.78,f7b9e927cea804da838f1e6875bb6675,iturama,MG,beleza_saude
+02332b54c758506809fd87d9c2748086,delivered,"2017-11-06 12:48:43",1,32.99,21.15,9ef4905006f939a993f4794df18564c7,teresina,PI,beleza_saude
+0136390286be8a34efdc801ed150568f,delivered,"2017-07-16 12:26:05",2,3.49,16.79,4e65032f1f574189fb793bac5a867bbc,"sao caetano do sul",SP,automotivo
+0136390286be8a34efdc801ed150568f,delivered,"2017-07-16 12:26:05",1,3.49,16.79,4e65032f1f574189fb793bac5a867bbc,"sao caetano do sul",SP,automotivo
+00c47fefb9a49baec12ab3654d7f548e,delivered,"2017-12-06 00:08:49",1,199.00,67.69,c555d42202667b1e09e50e7667b6a663,macapa,AP,automotivo
+066e583c1ef730d7f1685807bc618cf7,delivered,"2017-05-28 08:42:18",1,39.90,21.15,b0f47d39f0e55621071ec1e93ca6b74d,"sao luis",MA,fashion_bolsas_e_acessorios
+005b49de51a4e006055e8487a50ad8e4,delivered,"2017-04-09 13:35:38",1,46.86,14.52,8797820f6554668a5b835ff74cd077df,bage,RS,informatica_acessorios
+019886de8f385a39b75bedbb726fd4ef,delivered,"2018-02-10 12:52:51",1,159.90,28.50,d29ede26cd3e2817b314005a88bd28a8,"campo grande",MS,utilidades_domesticas
+03a3628434dd670dd5b9896337451c86,delivered,"2017-07-20 19:26:06",2,179.90,17.02,47bd939e378c0ae8734c7c4194f52cfd,"belo horizonte",MG,ferramentas_jardim
+03a3628434dd670dd5b9896337451c86,delivered,"2017-07-20 19:26:06",1,179.90,17.02,47bd939e378c0ae8734c7c4194f52cfd,"belo horizonte",MG,ferramentas_jardim
+024ab991361d48e491b7dad2f172b43f,delivered,"2018-05-17 17:25:10",1,79.98,34.04,6e0c910d67dc3a55add6f66632b33fb6,teresina,PI,moveis_escritorio
+0441f678672cdd5323a2cdf79004ed48,delivered,"2018-06-15 00:52:01",1,39.99,12.94,2e5b5e44efa832c60072aeb33027cd65,osasco,SP,cama_mesa_banho
+0371bb519b3c4b04bed0460608ce6c59,delivered,"2017-08-06 16:50:28",1,19.95,11.85,96e136c1e84c06e4f46fbabcbc3f918d,guarulhos,SP,automotivo
+0a8fa135a7aa265638024d7c4af050f7,delivered,"2018-04-25 21:40:21",1,64.90,18.33,ece8fc191a00edb90d32f45d67a3a178,"santa rita do araguaia",GO,informatica_acessorios
+0739104e30e20de6c0956c0889a9b9dc,delivered,"2018-08-17 19:00:16",1,369.90,24.41,227dee340139e8c2f57bf05bcb1246f8,"sao paulo",SP,climatizacao
+045b201c094804e3fa5e542994c79f09,delivered,"2017-12-07 09:02:57",1,96.00,29.07,071e7fc86eca6e99dc71e6db8cc3bc64,paracuru,CE,beleza_saude
+0527142b56f235b4936a8573f33b020b,delivered,"2017-07-18 08:49:48",1,189.99,16.08,f73e3c901fc73a2576be1f5c1b8e229e,medina,MG,relogios_presentes
+03d9b0241efc2b1690172701f6800f21,delivered,"2018-07-01 22:44:13",1,37.90,12.93,15ee07403c7aa3b0e895def363cc4a55,tarabai,SP,pet_shop
+0a2de338241b69893fc167f8d0970349,delivered,"2018-06-18 11:53:54",1,95.00,23.82,75898dc1ca87f9f9eb28c60bc3132e07,macae,RJ,esporte_lazer
+059a35c89cb9ee5ba740d4ac2eb8a805,delivered,"2017-09-08 13:30:44",1,119.34,17.09,6d2b579b7b3c4848bfbf213c6e0050a4,"rio de janeiro",RJ,esporte_lazer
+04323742e042716e4427a5b3536ea08f,delivered,"2018-04-23 00:34:50",2,18.99,7.39,e559969619d1a0922477a2d8cfaf50d9,"sao paulo",SP,telefonia
+04323742e042716e4427a5b3536ea08f,delivered,"2018-04-23 00:34:50",1,18.99,7.39,e559969619d1a0922477a2d8cfaf50d9,"sao paulo",SP,telefonia
+019ccfeea1ea9afbebdad57d65f2e36f,delivered,"2017-11-27 15:31:56",1,152.00,15.81,53d1cdbad1f545453eb373aa2d834609,"rio claro",RJ,fashion_underwear_e_moda_praia
+05086b5a715c97d1971784b6ae899a6d,delivered,"2018-06-26 13:01:38",2,110.32,8.03,133b813228f02ac54e2c90a91f73f179,"sao paulo",SP,beleza_saude
+0852d26c3b55f84aca9d256f91a44bea,delivered,"2017-08-18 15:44:29",1,18.99,15.10,b949a7e00de1059f8c4ffc85b0b72864,"pato branco",PR,telefonia
+05bc55c2402923914487bf644d917ad5,delivered,"2017-12-01 15:17:48",1,99.99,16.95,e97b18fc8c6d72975f8689f4a1829080,"sao paulo",SP,brinquedos
+0452092bf08cf43ddab32ebec9e75d2d,delivered,"2017-02-21 10:53:34",1,29.90,20.40,4af923ab1facb0d2b0511746cffa138d,recife,PE,telefonia_fixa
+00c9d9e61ed13f5bf2f0344da1aa4775,delivered,"2017-02-24 13:13:49",1,44.55,11.74,d69dd0996ca6a4f85b132eca6f19ef3d,maua,SP,moveis_decoracao
+00e7aeced1d61792368ec7bf8b967a90,delivered,"2017-04-13 02:11:17",1,36.85,21.85,c76c0ebec1c44b44dca88e42b23149f1,salvador,BA,beleza_saude
+039749cde6a67a679fa5602f776cefa4,delivered,"2017-06-27 18:44:31",1,159.90,14.14,96d632934b150c3792258765ff85ec21,"sao paulo",SP,cama_mesa_banho
+0904fb2c91a18099a0b7315f1ac9501b,delivered,"2018-02-13 20:10:23",1,385.00,21.23,925d26d2589c983d6e2c33ca7da030d0,brasilia,DF,perfumaria
+01422b2c3c27fa3bc464e72eaed9676b,delivered,"2018-04-09 10:11:17",1,28.49,18.23,bb81df0a218bab2667f272adf597a188,macae,RJ,automotivo
+06a1cb50e0911f3b04b4f43fc7beb5a7,delivered,"2018-08-20 14:16:35",1,39.90,19.19,3fad6653f88bd60e670e9b21e98a2d4e,"sao paulo",SP,perfumaria
+09836dd0df8891bd6cc20b9e651a6f23,delivered,"2018-06-04 22:49:09",1,18.90,13.47,edd8b65865389a453e6d20c69b046ec5,guarapuava,PR,eletronicos
+00324b3eda39ba5ecce3945823e3594c,delivered,"2018-04-10 01:14:18",1,76.00,34.07,137b3b977306da3cbeb1b552378f08e2,toledo,PR,industria_comercio_e_negocios
+0a79d1506c2e0249c9aff8723bcf51e9,delivered,"2018-05-18 12:35:01",1,99.99,12.03,e093c00d1a7972c2a479ed40e648ee00,itu,SP,artes
+008c3a655c66f4d92370d0d422732f69,delivered,"2018-03-04 23:15:49",1,90.00,9.44,2b40d79d838a6fa4022ee7f7070bcd6d,sorocaba,SP,informatica_acessorios
+040c71e2bb944537100baa9dfff8e2ac,delivered,"2018-02-22 12:44:10",1,55.90,15.14,22dde33dda11551ecfd0973eeeab36f6,curitiba,PR,perfumaria
+03d61f050de69049f4153f164c6f78b5,delivered,"2018-07-12 21:38:13",1,276.99,14.60,926258ab92c018c03e0329ea7ffdd037,guarei,SP,informatica_acessorios
+0714c5e5a4887535cbf5a60cbab73fe4,delivered,"2018-03-24 18:20:15",1,29.90,7.71,7804384addbe34ce87aabfc43ad63e9e,"sao paulo",SP,beleza_saude
+058af2b14bd6831bf3350cc96b0f4822,delivered,"2018-05-22 17:19:24",1,84.58,11.22,115030e27b9970683ad81cb05679157c,jundiai,SP,casa_construcao
+0829f68cdf3850bb5977ac321e0fb8d5,delivered,"2017-10-18 08:41:11",1,13.65,15.98,bc743cd53a5407b5c428a19062a82d17,"presidente venceslau",SP,esporte_lazer
+035da499656c96f8f1cf920dd57ddc49,delivered,"2017-04-06 13:02:52",1,18.99,14.52,1270b69469b516c18f61138f16cda7aa,"rio das ostras",RJ,telefonia
+04f15733e3974c4127cb066cb835cdc9,delivered,"2018-02-05 14:04:53",2,130.00,18.16,5b443105e33ee411be7c0f5a5e630366,"sao marcos",RS,bebes
+04f15733e3974c4127cb066cb835cdc9,delivered,"2018-02-05 14:04:53",1,130.00,18.16,5b443105e33ee411be7c0f5a5e630366,"sao marcos",RS,bebes
+02742159d4c85a23b993b6f11ae044ea,delivered,"2018-01-15 13:37:28",1,139.99,14.37,4dbcc784af3e9cff899f8e7b72ac5ce3,piracicaba,SP,artes
+02447024ad7cd72fab1af9b28bebb901,delivered,"2018-04-11 22:43:32",1,73.90,11.62,702aa0ece92d4c51247b7cc0daf27f6a,"sao paulo",SP,papelaria
+08e4ccc1239f87c9220cd6a87996d455,delivered,"2017-08-21 16:14:39",4,27.90,12.47,8af17078122640cfb1a03b9514b1b971,"rio de janeiro",RJ,fashion_calcados
+0396488303af9f0a78feb9ffa7e48949,delivered,"2018-07-19 08:11:02",1,129.90,47.21,94f1230c44435fe9001ce30f1fe06135,franca,SP,moveis_decoracao
+09045ce363fa81cd9f206c86b989e2ba,delivered,"2017-11-23 16:23:50",1,72.99,33.12,f499f5419a0121c20de531d64dad5ddd,altamira,PA,utilidades_domesticas
+06d8cb692ed19b092adaaf5337d01a39,delivered,"2018-08-03 10:50:18",1,199.90,27.70,ff2521c4012e1a212bbd12c9ed5acc48,"belo horizonte",MG,cama_mesa_banho
+09478c1d9dbc168c8438aa90f1be13a9,delivered,"2017-04-03 15:06:02",1,169.90,27.62,e7cb888e6948cb2c3f9347e048979fbe,brasilia,DF,utilidades_domesticas
+08ceaa7aeb0f28f7f44988d179b5452b,delivered,"2017-08-16 08:10:31",1,46.90,11.73,1a152f1802f4a2a72173a78dfb44e999,"sao paulo",SP,informatica_acessorios
+034afd1b074e35a1d1dcf70c4a5641b5,delivered,"2017-12-01 22:42:12",3,49.00,7.78,feb3a5a11a06b144a9aee7fb0fc03453,jaguariuna,SP,relogios_presentes
+05918cf24658c4ee3a67a684684305d3,delivered,"2018-05-30 11:58:32",1,259.90,68.74,7ab1135dd24d604747b44c69823c5ef0,teresina,PI,automotivo
+0009c9a17f916a706d71784483a5d643,delivered,"2018-04-25 09:10:41",1,639.00,11.34,6062db572f3ef38b7a8ff4307abbfad3,campinas,SP,consoles_games
+0281523bfda80130f35b98f38dfb279b,delivered,"2017-09-22 15:28:37",1,35.90,16.11,211b8c6507e44d69f8abb9775dcbc0de,santos,SP,brinquedos
+04bf71feb2b6d5e4c9916677d56f6b80,delivered,"2017-12-11 00:14:48",1,72.00,11.73,85d6dd7cb39a78e4d9a2d5c5abc144cb,"sao paulo",SP,utilidades_domesticas
+05c5e3014f8ec516123fd4c74f49b051,delivered,"2017-12-01 11:14:08",1,27.99,14.10,ab2cd5cfd198ddfe26f7d208905daddc,"rio de janeiro",RJ,beleza_saude
+073fa4be4665f397a289842b1053229c,delivered,"2018-01-12 16:19:27",1,250.00,35.02,dee6a650840de087ac42c4367bc9baf3,taubate,SP,moveis_decoracao
+090395e4f947097290d8bde7125fe883,delivered,"2018-02-04 10:27:10",1,21.99,15.10,033074087e0a07fb66f9552e71b141ab,"sao fidelis",RJ,bebes
+0a191803956e2748ef8dc1ed7ed5e991,delivered,"2018-06-16 19:13:42",1,69.99,9.24,de0158ffb56b0a5102cb9bd196ad6648,santos,SP,ferramentas_jardim
+08ff2ba0393c3492409f044754015f74,delivered,"2018-04-27 10:42:14",1,11.00,7.87,ab6ec178286e6a6d70e9bfe90378bd95,"sao paulo",SP,bebidas
+078c2d9bb7e5905e870838448db0d3b3,delivered,"2018-03-25 11:28:16",2,29.90,18.69,1f706bf3d8588cd35fb75513b2fcd780,"belo horizonte",MG,cama_mesa_banho
+00bcee890eba57a9767c7b5ca12d3a1b,delivered,"2017-07-22 20:51:26",3,165.50,15.80,70457f5d80967f5f4083e0cde7e89ab6,brasilia,DF,informatica_acessorios
+0355ae43910316435f24cb54605a820d,delivered,"2018-04-02 07:07:41",1,12.95,7.39,0246e728843e079b72ae99cbfe711acd,cosmopolis,SP,eletronicos
+034bc91b27d0de97e2ffa04946137764,delivered,"2017-09-18 00:48:00",2,13.30,15.10,2f9f2831e2f23274802ef653e9840b78,"rio de janeiro",RJ,fashion_bolsas_e_acessorios
+0a77b770428bccbea7f9dbf8aec5d6ae,delivered,"2017-02-17 13:53:06",4,69.99,23.36,3ad4f7f719b511802d7a94093d055e72,vilhena,RO,moveis_decoracao
+0858bbf6d922af574797281c8df8de5c,delivered,"2018-08-10 14:02:07",1,39.90,7.54,3b7860ba1d1bca8b56c192479bcbfe07,"sao paulo",SP,fashion_bolsas_e_acessorios
+0666806082c797ed8410aadc2e08f286,delivered,"2017-06-29 13:40:49",1,59.90,11.92,2767f1bba0529fe3f48378c05ea40f0f,"mogi mirim",SP,moveis_decoracao
+0420dbc50fc554e303e4b2d6b39063f6,delivered,"2017-11-17 19:49:17",3,59.90,14.72,7f4f709af2fd8fea44aacd30bca46264,"ribeirao preto",SP,bebes
+00b2d2f2b5f7b98e6b1828764660134e,delivered,"2018-08-09 08:27:54",1,146.01,13.68,2b22fac410c77b08b937809c68e7481e,"bom jesus dos perdoes",SP,relogios_presentes
+00259a44fcad3fc0474329e925d14fc3,delivered,"2017-12-27 17:52:11",1,19.99,14.10,8a04e75a04c11b76156ef03b8ea45a18,"belo horizonte",MG,informatica_acessorios
+021f26893462ec6a677baba7f06ce4c1,delivered,"2017-07-07 15:24:27",1,49.95,11.85,bc67be6e72092614068c8e3421832f54,diadema,SP,cama_mesa_banho
+0607a1c003c16725855f65d6b738028a,delivered,"2017-08-19 23:08:25",1,42.90,21.18,dbd0046b8318fb0e6ace21f6d1675337,"sao paulo",SP,utilidades_domesticas
+08b090ef007b191a5f9c454f1068be24,delivered,"2018-03-07 19:03:14",1,151.90,17.97,b32c5b76e3e653aee128dd5665549edc,"sao paulo",SP,relogios_presentes
+0a2fff457eab3cadff378f87851dac15,delivered,"2017-02-10 19:44:25",1,89.99,14.80,e70860197c087e03faa63e22638b5bac,"jaragua do sul",SC,moveis_escritorio
+055aed279e13c9571499453c260726e9,delivered,"2018-01-08 13:47:00",1,48.00,15.10,ff885973dca75f1361dd79cf033cf6fb,"protasio alves",RS,cama_mesa_banho
+09224348db675e0c2a00ebe2bd9599db,delivered,"2017-07-13 22:27:59",1,99.90,34.91,c6bb34817267e10fd97c0b59aba74ac7,guaruja,SP,cool_stuff
+049bad09d9281445edb6dd1d6ece7395,delivered,"2017-07-14 11:36:41",1,79.90,7.81,e0fc0a290b1d791ac8e3c87a44cd95ae,"sao paulo",SP,bebes
+02ae2a6d1d1f1432dc743ca4f67033df,delivered,"2018-07-30 12:20:10",1,158.00,16.21,6b672d19bb5daf36d2e500d90b753a1e,"belo horizonte",MG,bebes
+02bd92abe094825e0683bacaacb64285,delivered,"2017-11-27 15:30:19",1,59.90,25.70,543d7fbc0885b5fe85f80169c9d62a7f,palmas,TO,beleza_saude
+0283a5f1680cc866884c09960d2462e3,delivered,"2018-05-14 12:34:50",1,230.00,75.01,71f88e06eb78302859a034cd7d1877a1,"pato branco",PR,moveis_decoracao
+08a2535facf687274c238d2c9f59b7ce,delivered,"2018-01-12 09:15:42",1,623.00,23.60,c06c4cd7b04f7a00770b273e06452f6c,catalao,GO,esporte_lazer
+06f69fec6e098f6350cefea19ca51ff4,delivered,"2018-07-05 11:52:08",1,79.90,23.36,b24cfc385718a9a4400f0bce33a24e0f,brasilia,DF,cama_mesa_banho
+07da984520cb8c0de39f0b96b92c08f6,delivered,"2018-03-26 17:56:37",1,49.99,16.32,54edd9ff8221522e998fc17110f449b1,curitiba,PR,malas_acessorios
+01786fff06f2f7e8a83950c4b3b424ea,delivered,"2017-12-16 12:04:31",1,59.90,9.34,4b3b36d4ffd716cba64746c05678d5bc,campinas,SP,informatica_acessorios
+074eb2398def4038d7fc4fb8a5aeb0bf,delivered,"2017-12-03 01:35:22",2,229.04,21.34,4fcf56f1cf3d583a0cec41f7f523a852,guarulhos,SP,automotivo
+0961e67affdacb23a647b67618e2bc70,delivered,"2017-09-09 20:33:21",1,229.00,54.20,35c343f49cd9c4ef07b58a8e551d646e,"santa maria madalena",RJ,moveis_decoracao
+06a07c0ad4e1811f48e86d2c56c7b705,delivered,"2017-09-10 14:06:28",1,205.00,14.45,967df579cdc68f1dbe77842283ef4a54,jundiai,SP,esporte_lazer
+058a84184b0421a60f75fdbda47862c1,delivered,"2018-04-03 10:12:33",1,169.90,20.10,a8b09ecd3d5ef2e377010bf53001130e,guaratingueta,SP,bebes
+01e4eeac4002b2e57b7ada6bc3a3c38f,delivered,"2017-08-01 18:44:07",2,49.90,11.85,12373dc83d9c052f14c972f235f75064,"sao paulo",SP,moveis_decoracao
+01e4eeac4002b2e57b7ada6bc3a3c38f,delivered,"2017-08-01 18:44:07",1,49.90,11.85,12373dc83d9c052f14c972f235f75064,"sao paulo",SP,moveis_decoracao
+002834535f7a609a5c68266f173fa59e,delivered,"2018-07-23 17:26:00",1,37.99,19.18,457626c51309d814c33966c88a161545,recife,PE,telefonia
+08cb000ba1516a67d8d9fbbe5f9a1091,delivered,"2018-05-05 10:47:29",1,109.90,27.50,df17638af8b9944c3341af114de24226,cuiaba,MT,cama_mesa_banho
+055cf2a6f9343f99acdb5e8f70e49bd8,delivered,"2018-05-18 15:33:46",6,45.99,15.22,c12ac817e00e9afad51c327ab2fc2ec3,"pocos de caldas",MG,consoles_games
+055cf2a6f9343f99acdb5e8f70e49bd8,delivered,"2018-05-18 15:33:46",5,45.99,15.22,c12ac817e00e9afad51c327ab2fc2ec3,"pocos de caldas",MG,consoles_games
+055cf2a6f9343f99acdb5e8f70e49bd8,delivered,"2018-05-18 15:33:46",4,45.99,15.22,c12ac817e00e9afad51c327ab2fc2ec3,"pocos de caldas",MG,consoles_games
+055cf2a6f9343f99acdb5e8f70e49bd8,delivered,"2018-05-18 15:33:46",3,45.99,15.22,c12ac817e00e9afad51c327ab2fc2ec3,"pocos de caldas",MG,consoles_games
+055cf2a6f9343f99acdb5e8f70e49bd8,delivered,"2018-05-18 15:33:46",2,45.99,15.22,c12ac817e00e9afad51c327ab2fc2ec3,"pocos de caldas",MG,consoles_games
+055cf2a6f9343f99acdb5e8f70e49bd8,delivered,"2018-05-18 15:33:46",1,45.99,15.22,c12ac817e00e9afad51c327ab2fc2ec3,"pocos de caldas",MG,consoles_games
+06bc7036f4e52afa8213176211d6ebba,delivered,"2018-08-07 11:08:37",1,79.90,15.66,8ac7bb3fc186c6606dc0ef6d8ac77569,brasilia,DF,perfumaria
+02bfd16c1a67263989b258fa92e20d3b,delivered,"2018-08-16 20:02:31",1,39.89,51.00,68041dc76662fa5c940d7869f110b844,"mae d'agua",PB,telefonia
+01f9f30f42a15cb09e70666d0df18856,delivered,"2018-01-15 09:31:14",1,49.95,16.11,2e1519fbbcdce2a37aa5aa94a9076e75,brasilia,DF,cama_mesa_banho
+0893ae2dd572c400965d60fa77f45076,delivered,"2018-07-18 10:23:33",1,99.90,27.00,61bcee3f95beae3d04d367bf937703d4,andradina,SP,cool_stuff
+05e7f330b0c9d2769d5aa193ee88baa7,delivered,"2017-03-27 16:43:20",1,34.90,14.52,32966c8bf22efda5d92fce2a44c760d9,"campos dos goytacazes",RJ,informatica_acessorios
+07732c37b9e8ad65b02e545a3343f361,delivered,"2018-04-18 09:22:28",1,39.99,16.95,a636adc6e67649932de089df73f83d59,barbacena,MG,cama_mesa_banho
+0190e75feb05f78ccb1b56853ca4f6cb,delivered,"2017-11-24 20:14:55",1,129.90,38.46,37e2dd61ca0493062acccc353270f8ed,"carmo do cajuru",MG,perfumaria
+016d1bdf6efab4f6b805df1c03043113,delivered,"2017-10-04 20:26:53",1,36.90,34.15,48aee83c86f97efcbe8143093423578c,"sao luis",MA,informatica_acessorios
+040d14995ebc5de6373a0bc2b5485961,delivered,"2017-09-12 08:31:39",1,23.99,16.11,60a2f98033ef6fcf13603fd56cb0ab82,botelhos,MG,brinquedos
+0528d983de4118f6b36d55e407d24f94,delivered,"2018-07-22 17:36:00",1,69.99,14.80,d637641a3d7a5e9ad38be830922b91b9,"sao jose dos campos",SP,cama_mesa_banho
+06499dd792313ae78e92e4819ffceff9,delivered,"2017-04-26 11:30:38",1,83.90,14.76,d11dea88ee53a4f71c18b40b3d659135,vicosa,MG,utilidades_domesticas
+061b74bca735bb2c1953e40bc098101d,delivered,"2017-11-22 20:40:31",4,12.99,11.73,23a77d53d020df90a645854f07cbd8ef,"mogi das cruzes",SP,moveis_decoracao
+061b74bca735bb2c1953e40bc098101d,delivered,"2017-11-22 20:40:31",3,12.99,11.73,23a77d53d020df90a645854f07cbd8ef,"mogi das cruzes",SP,moveis_decoracao
+061b74bca735bb2c1953e40bc098101d,delivered,"2017-11-22 20:40:31",2,12.99,11.73,23a77d53d020df90a645854f07cbd8ef,"mogi das cruzes",SP,moveis_decoracao
+061b74bca735bb2c1953e40bc098101d,delivered,"2017-11-22 20:40:31",1,12.99,11.73,23a77d53d020df90a645854f07cbd8ef,"mogi das cruzes",SP,moveis_decoracao
+05ddf4cc62efcc6f34b8c693eaa2db01,delivered,"2018-07-03 18:18:34",1,69.99,18.59,5c64fc047d4115cc4be24c9c0c9503c2,brasilia,DF,consoles_games
+08bf457a7ecf8ba28efb48f0add11cca,delivered,"2018-08-06 12:03:34",1,74.00,23.32,b11752db44935c02e110c5ff2babcd54,"belo horizonte",MG,cama_mesa_banho
+04e86e883a36a0775ecb4f34f581770d,delivered,"2018-08-20 14:38:47",1,19.90,15.21,e7377e409d6dc9d17393a8fe0bfa8f17,arinos,MG,fashion_bolsas_e_acessorios
+06544096bb7077c0f701d0d6f660e11f,delivered,"2017-03-30 17:07:08",1,83.36,11.97,25303bc46489df09b03bd275c3772d19,"sao paulo",SP,cama_mesa_banho
+07884a0d48bbdae5f9a1d8582b57e09b,delivered,"2017-11-03 09:49:14",1,29.99,15.10,0cda5b1f319966523ff6f30f42fdab81,sarandi,PR,telefonia
+094e2ca5a39bcc45b4077867bf5dbdff,delivered,"2018-02-08 14:05:26",1,114.90,13.82,566920f0be4bf6f70f23ad9b263c4b6c,"ribeirao preto",SP,cama_mesa_banho
+09c103240d66c0e0d945071a9518d6ee,delivered,"2017-02-03 22:33:38",1,109.90,14.94,dc0ede71afcb9839bed5050275837159,taubate,SP,malas_acessorios
+0778921b814304f85cb9188625e50625,delivered,"2017-10-29 13:46:57",1,101.90,44.56,5e767052fceebe0be1b8ecd6eeed6d6b,ananindeua,PA,consoles_games
+02593f8472d9ab3c2620b1b46166c231,delivered,"2017-07-12 11:50:10",1,499.90,10.75,a5c565a59f333f0d8e37f2010a825538,"sao paulo",SP,brinquedos
+08090fccbb124a320054723db6201076,delivered,"2017-11-26 19:13:20",1,19.90,15.10,145e875a57ee60b324e31dd3d6b24a3d,itauna,MG,informatica_acessorios
+068b7fef63e846d22b1080f9c99f2bd4,delivered,"2018-01-08 10:00:42",1,130.00,20.15,240a0da8c894f0379001f1510d8301e4,"nova friburgo",RJ,bebes
+093a57d9efa67214acc6fd5c5e1e01ae,delivered,"2017-04-18 10:30:27",1,49.95,17.78,95b9cc03c38543424739337e55600069,goiania,GO,cama_mesa_banho
+06f0522e3c0dd8f8ea7a738176844f04,delivered,"2018-06-22 15:12:55",1,58.90,14.72,c3aa49f9e404042df76c3d495f1575db,maua,SP,automotivo
+0a70fd0f23f627d0cc1ea16cb4169393,delivered,"2017-08-25 14:51:58",1,39.90,16.79,8cd542322e6204e95494dbc887f3f237,"volta redonda",RJ,instrumentos_musicais
+02b089f5e85ee9c52935ede2207b13e7,delivered,"2018-05-13 13:15:36",1,29.90,7.71,2cd9a6019e6799e452aa91faaed447c3,"sao paulo",SP,beleza_saude
+037ded3ba29ebe9a96acb1177cc52b51,delivered,"2017-10-26 15:07:45",1,49.90,11.85,621cda1295f19fcf9e434c7ff460747f,uberaba,MG,automotivo
+063250ed406abc1e7730639c79d16a0b,delivered,"2017-09-06 20:46:22",1,339.90,17.13,cdf582422b69d4fbf906a9bb532089ce,joinville,SC,relogios_presentes
+069b0c9fca582b429e998f512a4c898f,delivered,"2017-11-29 14:47:08",1,169.90,18.44,b7dd277fdffb910b0e9d77e8494a8ebb,ipuiuna,MG,moveis_decoracao
+00946f674d880be1f188abc10ad7cf46,delivered,"2017-12-09 19:11:22",1,99.90,18.57,1d74273c053909be057f50f65b48522f,osasco,SP,pet_shop
+0467205a89711e4ec8e70ef2277e3287,delivered,"2018-07-03 10:30:52",1,109.90,8.93,f900fc2f1cd425f450ed45de58815199,"sao paulo",SP,construcao_ferramentas_construcao
+034e643b615bc5da33b1ede13e2ae803,delivered,"2017-11-05 13:45:28",2,63.99,17.03,e696aa94a87c8e7c24562a26491c2e69,"rio de janeiro",RJ,cama_mesa_banho
+064330ca980cc4023706283a3c4b89a4,delivered,"2018-07-29 21:19:49",1,58.00,7.67,99829659b11fdc940b09a440412559bc,itapevi,SP,relogios_presentes
+02e275a40a23c32f81e13045c84b5a19,delivered,"2017-11-10 21:49:33",1,196.99,35.54,6b0dd175b453231b94a184a1b97faa43,"sao paulo",SP,moveis_escritorio
+033abfda50a317e7664dc789031fbdef,delivered,"2018-06-21 17:15:17",1,117.00,21.26,f560ca3ef0df021521ff6fb537483b2f,"sao paulo",SP,brinquedos
+0420da8d50a3784011290a782f25a8a8,delivered,"2018-08-09 16:42:43",1,59.90,14.73,ab2731479851fc8019caa384772a2a0b,"sao carlos",SP,brinquedos
+0441b92c70bbdc1ae99a187e05d52621,delivered,"2018-01-11 17:08:50",1,29.10,15.11,e063ef265d53421046ccf982e627d690,cosmopolis,SP,alimentos
+028ffc48d3a4004a010e5847d7266cdb,delivered,"2017-07-27 17:28:13",1,12.97,14.10,1640860d11922b30e57f8f8a38820c86,contagem,MG,telefonia
+04e45523ce26353e6ba6a713afd77b82,delivered,"2018-02-27 14:09:55",1,24.99,14.10,a466890f787547d0e08eb3139c31ecb2,"belo horizonte",MG,telefonia
+0276bd1aea24c642af813980281af144,delivered,"2017-03-28 19:34:19",1,139.00,40.48,27259fad9054fce994a70f1d117bc402,jatoba,PE,automotivo
+058d432115cdaa3b04a19b726bdd837a,delivered,"2018-04-23 12:07:17",1,269.45,19.77,048059617701c132b5aa971d2330c2d0,brasilia,DF,beleza_saude
+028cad58dbd393e348c73435f8192919,delivered,"2018-07-02 15:42:23",1,99.99,15.01,ac0a213aef20d66edc12ccfba262c163,lins,SP,artes
+042cfa84b1415cdcea821bcbc1bb8f4c,delivered,"2017-12-17 10:49:02",1,54.49,7.78,44a22a3351d7f1bb3d337d1be11b41fb,sorocaba,SP,beleza_saude
+07c33a9470d0df2a30cc8a8ebd0288d1,delivered,"2018-05-16 18:29:24",1,83.99,11.21,8639374fa74fade3b0f3f5381297b88d,"sao paulo",SP,dvds_blu_ray
+07f400658513d45866ee381bace93793,delivered,"2017-04-20 22:31:37",1,113.00,13.37,ec4cfcaca3f0e18ec622318b39263844,guarulhos,SP,esporte_lazer
+00c47cfa491ef55779ec7557673087fc,delivered,"2018-07-23 11:36:26",1,59.00,13.07,71d5e9bcbe05f2adfa08c33a109c12e0,louveira,SP,perfumaria
+04ffe5a8a70cc5dd6a00b68fd6c905e7,delivered,"2018-02-28 23:16:18",1,20.30,8.11,5f187d7a9ce17aff3891b14692db3911,guaruja,SP,fashion_bolsas_e_acessorios
+0812b411edea2fcc36b4bc1f8e4e36aa,delivered,"2018-01-13 13:18:10",1,109.99,106.63,87b62c42f5f560474e94a6319b28599e,"sao vicente",SP,esporte_lazer
+0a03b50bb658dc86547261ba8cd5676e,delivered,"2017-10-18 20:28:58",1,169.99,27.73,965f06741901098ff2f2b542a257f308,caceres,MT,informatica_acessorios
+0519649fc6c78b0e228b6ea8e6767095,delivered,"2018-07-13 12:49:15",1,29.29,18.31,2b9a8287401c45273d732a57e2119f59,"arraial do cabo",RJ,automotivo
+03a312126d4985217afef2625df60af4,delivered,"2018-04-10 19:02:15",1,1890.00,73.14,f444ba0d223518973d2ab5ee663bfd9a,"braganca paulista",SP,instrumentos_musicais
+0745201fea5d6f4aabd42e92a7d3b3b6,delivered,"2017-08-21 11:19:48",1,179.00,18.50,6df2852275aab34523dd35a3041c9378,niteroi,RJ,papelaria
+0a2c8538b97333899a075ae94b85b037,delivered,"2018-03-12 11:37:48",1,280.00,24.28,bb8e665087c1288be40fc50737601ee1,guaruja,SP,esporte_lazer
+084420ecc28fd09f04b4d0c5fa9929e1,delivered,"2017-05-23 13:53:50",1,219.99,17.98,4d8247e1052e4c90d4f61adbba817df1,"teixeira de freitas",BA,perfumaria
+012dc9e42da722d22e32c618a2521bec,delivered,"2018-04-04 14:19:18",1,49.99,8.88,1946044620cb72ca4f9c439a67bd92f2,hortolandia,SP,malas_acessorios
+09722e140e3e1e92b67fd75e2b14b6fb,delivered,"2017-03-04 14:28:13",4,99.00,26.43,0b5da348e71b60d46741d90a45a8bc10,belem,PA,moveis_decoracao
+09722e140e3e1e92b67fd75e2b14b6fb,delivered,"2017-03-04 14:28:13",3,99.00,26.43,0b5da348e71b60d46741d90a45a8bc10,belem,PA,moveis_decoracao
+09722e140e3e1e92b67fd75e2b14b6fb,delivered,"2017-03-04 14:28:13",2,99.00,26.43,0b5da348e71b60d46741d90a45a8bc10,belem,PA,moveis_decoracao
+09722e140e3e1e92b67fd75e2b14b6fb,delivered,"2017-03-04 14:28:13",1,99.00,26.43,0b5da348e71b60d46741d90a45a8bc10,belem,PA,moveis_decoracao
+0412356b9ae3ad8db617e892afb02204,delivered,"2018-06-19 08:43:13",2,69.99,19.68,ae4a04f0b8b5b2860f4d32b1490314b8,patrocinio,MG,ferramentas_jardim
+0412356b9ae3ad8db617e892afb02204,delivered,"2018-06-19 08:43:13",1,69.99,19.68,ae4a04f0b8b5b2860f4d32b1490314b8,patrocinio,MG,ferramentas_jardim
+048beca6ccda094fb80bbc704d7c493d,delivered,"2017-04-28 13:36:30",1,159.90,13.70,fa30145b07cad8e972bea351a65216f4,campinas,SP,ferramentas_jardim
+01a1969ee54e7016bcc0cfeb4fa8c634,delivered,"2018-04-12 20:32:09",1,149.94,57.31,79ad2ad9d71899f7cf8b622f0575760f,"dom pedrito",RS,moveis_escritorio
+0918eb0a00743c2cfeb69cce4fe4fe1e,delivered,"2018-07-10 10:33:17",1,37.00,7.52,4ccc4c69b98f35700ce5544a88221a1f,paulinia,SP,cama_mesa_banho
+07357a6641ec997dc95d17a571f9ce5f,delivered,"2018-03-25 11:51:37",1,37.90,8.88,0027324a96d26a2bc7d69262f83c8403,"sao jose dos campos",SP,perfumaria
+05f9e5c577faa3a272454a2ceed5c64d,delivered,"2018-04-14 20:23:39",1,39.90,50.85,7ddfedfa64d35272464a0a4401abbe0e,areia,PB,bebes
+0401f33945d6292657d6a4d951191570,delivered,"2017-04-11 07:49:41",1,44.55,11.74,60ae910f58006f096b4d848e5df0b6f1,araraquara,SP,moveis_decoracao
+0403bed7b44fb735b6af72505c57fdd3,delivered,"2017-07-17 22:37:39",1,89.90,12.13,ade79c7610461d8dcfe7fe506c327cea,campinas,SP,cama_mesa_banho
+09a5c8d751662bfb96c5a3307619cb36,delivered,"2018-07-30 15:38:45",1,199.00,14.42,b61cd386c324cb8c071b4bd6ce7dea86,"rio de janeiro",RJ,esporte_lazer
+077a6d2bd20a77531ca2dcf84f5c5d0e,delivered,"2018-06-12 00:17:26",1,29.90,27.49,a11fab839d5f019d86ad3c2970545a5f,"porto velho",RO,papelaria
+08dae4aaedc034ee67385e739d42d0a8,delivered,"2017-10-01 17:19:18",1,85.00,7.85,ab744045d2445f5bae53b57a4b99bfbf,"santo andre",SP,relogios_presentes
+0620816b111616c1a7c0e03f8929bc4a,delivered,"2017-07-22 01:48:39",1,56.99,8.72,4f53265bfce2fdff3352fd0a0aab5b56,"sao paulo",SP,perfumaria
+065d4f458013cd9c9e716f8be1ca00d1,delivered,"2017-11-05 23:44:57",1,59.90,8.27,5e15e6aa831179d018ee6caafe4ac330,"rio de janeiro",RJ,perfumaria
+08c9aa0c0fc860ffc3ae1fbd1da5bea5,delivered,"2018-05-08 17:45:49",1,410.00,18.83,0205ecc1296100f97f4ae03e22643b8e,"rio de janeiro",RJ,agro_industria_e_comercio
+0a098ea7aca0cfbc728417697c86e807,delivered,"2018-03-10 16:24:51",1,220.00,19.42,518b0b55834d22183b3b05a5cab22ff2,"belo horizonte",MG,beleza_saude
+016e4acfc34b9f2abc69795f47c92f0e,delivered,"2017-09-15 13:53:55",1,45.00,7.78,a6d070c5bb1625afedbac4c019de0176,"sao paulo",SP,telefonia
+03ba1ceb961947c4c2945964f28cb9ed,delivered,"2017-05-18 06:54:10",1,49.90,14.10,5fa46f6e9387b360002615c36c0ae68e,brasilia,DF,fashion_bolsas_e_acessorios
+04a18000a647d0f0f842ca489dd4a464,delivered,"2018-03-21 14:03:09",2,60.00,13.78,cddc66766972c6d5da2fdd80fcefe1f0,"osvaldo cruz",SP,moveis_decoracao
+08d8f90d77d9280c2e00ee3d749c22ae,delivered,"2018-04-27 07:43:53",1,59.90,16.39,96d3ea0bcd5244480b7ff75e849274ac,"santa barbara d'oeste",SP,perfumaria
+0580802ab0d4809dc16b4c9002c01a27,delivered,"2018-01-15 17:27:31",1,121.35,34.65,cb393dbdd89179066ba265209256debe,picos,PI,beleza_saude
+06375e8bcbe64fb1da3b499fa42a7991,delivered,"2018-02-26 09:34:23",1,1899.05,82.17,237beb4b0ae00c80268b9b894ed3f65a,mandaguari,PR,eletroportateis
+05691e7046cf3a798bfce39b35377b78,delivered,"2018-06-22 15:27:17",1,169.00,15.57,92fa81dfd9136b1d242f7ba6cfe4f2f1,itaquaquecetuba,SP,construcao_ferramentas_construcao
+02fc75303e2529f036cb819168fa21a0,delivered,"2018-07-17 20:10:33",1,50.00,18.45,68f412bbb674141ab49ef13b501baf45,caratinga,MG,papelaria
+0501724b4f41a7c8ab490d4beacf4d07,delivered,"2017-11-13 17:14:17",1,65.90,12.80,8bda166f761e878cd34885f752896437,"embu das artes",SP,cama_mesa_banho
+096b267153128e0d7f9e593bba803956,delivered,"2017-06-23 08:45:21",1,69.90,15.28,81b133c3f4e30a14a6585a2f20ff150f,"sao paulo",SP,market_place
+07dba073c2b18c2c748f28ed51c87ee8,delivered,"2018-02-08 21:14:22",1,101.00,46.01,89d68ade60d5942d65fa5189c810bdab,"capivari de baixo",SC,ferramentas_jardim
+0a03ed20390f0245ab850bea4186190d,delivered,"2017-12-04 16:55:03",1,170.00,16.82,1fa5b2d41d572f019ebe025f76fd31fc,"sao paulo",SP,relogios_presentes
+0807b732c1e7621078473cec87389c8d,delivered,"2018-04-18 09:36:08",2,44.00,15.23,9eba8f4de38af7ddac17c36ffc95ed6b,"porto alegre",RS,papelaria
+03ba490d83feaba677aede829ff79db1,delivered,"2018-04-27 19:20:45",1,39.99,12.76,8530c8225469b717235c2583b209bc7e,cariacica,ES,cama_mesa_banho
+052a77ba9184a29a1a99c4129ec14c74,delivered,"2017-11-28 12:00:26",1,42.50,15.10,06d82374cfbe2ab1833779e39d91cde4,curitiba,PR,pet_shop
+02e405aa2667a116637cdb4affaf93c0,delivered,"2018-04-17 23:29:11",2,49.95,10.52,24391449252cf6db04ce271b2a208d83,"dores do indaia",MG,cama_mesa_banho
+02e405aa2667a116637cdb4affaf93c0,delivered,"2018-04-17 23:29:11",1,69.99,31.87,24391449252cf6db04ce271b2a208d83,"dores do indaia",MG,cama_mesa_banho
+076e07cd8d9c8b47dfc2fbb22c58e895,delivered,"2017-10-18 09:29:12",1,799.00,57.95,e42e5cffaa896ecca5e413413783552a,"campina grande",PB,instrumentos_musicais
+0a576c94e0a66f147bb4d6949602b85c,delivered,"2017-09-26 14:21:05",1,153.20,13.41,1a4fcb5014becfef64f70f86bd9fa0d8,"sao paulo",SP,bebes
+0504c112cd5ef9650a65748c4dc380cb,delivered,"2018-04-17 09:10:35",1,86.00,9.27,dba4ad448aa28c20665f6e71ec2a54e0,"barra mansa",RJ,cama_mesa_banho
+03ad48120321b06697272dfa53deff2b,delivered,"2018-08-22 17:42:09",1,69.90,21.13,a8e4ef0240d9bf6aeceb1fa07f98b7bb,"sao paulo",SP,utilidades_domesticas
+039fc6a7aa5527e4cf6ed3c3eca00c15,delivered,"2018-01-02 13:40:05",1,29.90,8.11,67f5420469ecf30af33c56afc4c82c68,"sao paulo",SP,beleza_saude
+08fc1aa23fef732befd3559729544a6a,delivered,"2018-04-30 12:44:31",1,108.00,15.64,077542ca1f8cb2df9a6e98c978034144,hortolandia,SP,perfumaria
+05608987284e4c496bec56c52fdb0a6c,delivered,"2017-03-15 20:21:03",1,209.50,15.64,4a06f217ed0b9f9376564219499d69b2,joinville,SC,informatica_acessorios
+0350e1e5b7265e23e84b1e467e0b6b82,delivered,"2018-02-19 10:29:23",1,29.98,7.78,4d76d18a3c2a23f3610de21232fc8bf1,"sao jose dos campos",SP,telefonia
+0029f17cf0e7640c5cb6825af681303f,delivered,"2018-05-02 11:59:06",1,94.90,18.54,83e1722d7fa45e1393a1226cd68c46b1,umuarama,PR,brinquedos
+0865bf48f1aecd458a5a2ff3211dee8c,delivered,"2018-06-17 10:20:03",1,109.00,8.92,492f1b0229ac29e6f4fc11e9753f5d79,"sao paulo",SP,telefonia
+07bec24c128f1f4047bfc582732c1d9d,delivered,"2017-12-11 08:40:19",1,79.90,7.81,592c7258a277ceae66e32188e8ef0d79,"sao paulo",SP,brinquedos
+01be661b8196707ef60f062632d6d1bd,delivered,"2017-05-17 10:26:53",2,89.90,12.13,16598a26ab52b99a6790cee0542f7d3b,"sao paulo",SP,cama_mesa_banho
+01be661b8196707ef60f062632d6d1bd,delivered,"2017-05-17 10:26:53",1,89.90,12.13,16598a26ab52b99a6790cee0542f7d3b,"sao paulo",SP,cama_mesa_banho
+048fec87f5858e3a91ce55d3a944b457,delivered,"2018-05-15 22:58:42",3,161.42,19.35,53beaaaafb7b657172c341e7f69e2ca0,florianopolis,SC,utilidades_domesticas
+048fec87f5858e3a91ce55d3a944b457,delivered,"2018-05-15 22:58:42",1,42.42,19.36,53beaaaafb7b657172c341e7f69e2ca0,florianopolis,SC,utilidades_domesticas
+01235dc626dcf13283207ba7f36a959a,delivered,"2018-07-24 09:57:43",1,25.99,5.31,40682a6bda55c041ac28f77b0818868a,"sao paulo",SP,bebes
+0a1a904fb2f51218c9c7ce314190de36,delivered,"2017-03-13 12:03:04",1,99.99,15.91,7a9f032449dce94cfadee4cdd3edb7ff,"sao joao del rei",MG,brinquedos
+076d3284be23e6c6ed0267f87775b62f,delivered,"2018-02-07 06:05:06",1,33.89,15.79,0b62bb597b77ab1ecc1da8d6cbc95b63,osasco,SP,ferramentas_jardim
+08e386991831b9e99662928af783c0ed,delivered,"2018-05-15 21:50:09",1,122.50,13.30,0821fdf6e8db71ae96742f7676440779,"sao paulo",SP,automotivo
+018cb6a10649393055c272ba2984e8bb,delivered,"2018-04-03 18:28:35",1,56.80,18.28,f55f5b958b01f7040f6f42c0abaca6f4,"rio verde",GO,beleza_saude
+0214781b6f9215eb09fb1b78de35b07e,delivered,"2018-08-12 00:34:21",1,109.90,8.93,f11173fedbf10c2913afef5844d86c9f,"sao paulo",SP,construcao_ferramentas_construcao
+009838529bb913846ab6670d22865381,delivered,"2018-06-14 09:08:47",1,129.00,47.40,062238d27c69d03c3cf38b199d6a17a4,"juiz de fora",MG,cama_mesa_banho
+02624f7cd7272b3e027320023dbdc99b,delivered,"2017-10-10 09:37:51",1,31.90,16.79,69d53f96fa1fd127565c68e0c98bb4fd,peritiba,SC,informatica_acessorios
+00526a9d4ebde463baee25f386963ddc,delivered,"2018-08-07 22:03:44",4,33.89,8.40,7e59d854b9bb4cbb2c85fcd93877c694,"ferraz de vasconcelos",SP,alimentos
+00526a9d4ebde463baee25f386963ddc,delivered,"2018-08-07 22:03:44",3,33.89,8.40,7e59d854b9bb4cbb2c85fcd93877c694,"ferraz de vasconcelos",SP,alimentos
+00526a9d4ebde463baee25f386963ddc,delivered,"2018-08-07 22:03:44",2,33.89,8.40,7e59d854b9bb4cbb2c85fcd93877c694,"ferraz de vasconcelos",SP,alimentos
+00526a9d4ebde463baee25f386963ddc,delivered,"2018-08-07 22:03:44",1,33.89,8.40,7e59d854b9bb4cbb2c85fcd93877c694,"ferraz de vasconcelos",SP,alimentos
+07242ddf6ad8487cbbb700fd9ca45906,delivered,"2018-02-25 19:54:16",1,28.49,16.79,6f72c9a82fdcca4fde09203391d2a8cb,salvador,BA,automotivo
+0381dc399ab9a6c55f83eca96907a034,delivered,"2018-02-26 18:53:26",1,74.90,16.96,027a37fed88effa55ddc5e961a48575c,"chapadao do sul",MS,informatica_acessorios
+0006ec9db01a64e59a68b2c340bf65a7,delivered,"2018-07-24 17:04:17",1,74.00,23.32,7ed0ea20347f67fe61d1c99fdf8556ae,"rio de janeiro",RJ,cama_mesa_banho
+019d79b37e56c6d56d6323fed0c54d70,delivered,"2017-05-21 14:17:05",1,51.00,15.11,3839e1a64b6474690abb49e150b1eb43,"nova america",GO,informatica_acessorios
+0263464225bdea582f602c369c2b6061,delivered,"2018-04-04 22:23:19",1,39.99,16.95,7b2561d9d15389bae6d2c4e97a2d0621,florianopolis,SC,cama_mesa_banho
+02754590c907eb40ac34ed9b446970f6,delivered,"2017-08-20 11:09:18",1,49.90,17.63,f224c968e69ed64cf5332f1cd4a3507c,eusebio,CE,brinquedos

@@ -1,0 +1,7 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore empty directories from previous structure
+dashboard/
+sql_scripts/
